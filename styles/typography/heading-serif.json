@@ -1,0 +1,38 @@
+{
+    "$schema": "https://schemas.wp.org/wp/6.7/theme.json",
+    "version": 3,
+    "slug": "typography-serif",
+    "title": "Serif Headings",
+    "styles": {
+        "typography": {
+            "fontFamily": "var(--wp--preset--font-family--inter)"
+        },
+        "elements": {
+            "heading": {
+                "typography": {
+                    "fontFamily": "var(--wp--preset--font-family--system-serif)",
+                    "fontWeight": "600",
+                    "letterSpacing": "-0.01em",
+                    "lineHeight": "1.15"
+                }
+            }
+        },
+        "blocks": {
+            "core/site-title": {
+                "typography": {
+                    "fontFamily": "var(--wp--preset--font-family--system-serif)"
+                }
+            },
+            "core/pullquote": {
+                "typography": {
+                    "fontFamily": "var(--wp--preset--font-family--system-serif)"
+                }
+            },
+            "core/quote": {
+                "typography": {
+                    "fontFamily": "var(--wp--preset--font-family--system-serif)"
+                }
+            }
+        }
+    }
+}

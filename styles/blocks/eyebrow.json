@@ -1,0 +1,45 @@
+{
+    "$schema": "https://schemas.wp.org/wp/6.7/theme.json",
+    "version": 3,
+    "slug": "eyebrow",
+    "title": "Eyebrow",
+    "blockTypes": [
+        "core/paragraph",
+        "core/post-terms",
+        "core/post-date",
+        "core/breadcrumbs",
+        "core/query-title",
+        "woocommerce/product-results-count",
+        "woocommerce/breadcrumbs"
+    ],
+    "styles": {
+        "typography": {
+            "fontSize": "var(--wp--preset--font-size--x-small)",
+            "fontWeight": "600",
+            "lineHeight": "1.5",
+            "letterSpacing": "normal",
+            "textTransform": "uppercase"
+        },
+        "color": {
+            "text": "var(--wp--preset--color--foreground-light)"
+        },
+        "elements": {
+            "link": {
+                "color": {
+                    "text": "var(--wp--preset--color--foreground-light)"
+                },
+                "typography": {
+                    "textDecoration": "none"
+                },
+                ":hover": {
+                    "color": {
+                        "text": "var(--wp--preset--color--primary)"
+                    },
+                    "typography": {
+                        "textDecoration": "underline"
+                    }
+                }
+            }
+        }
+    }
+}

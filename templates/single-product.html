@@ -1,0 +1,100 @@
+<!-- wp:template-part {"slug":"header","area":"header"} /-->
+
+<!-- wp:group {"tagName":"main","style":{"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60"}}},"layout":{"type":"constrained"}} -->
+<main class="wp-block-group" style="padding-top:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--60)">
+
+    <!-- wp:woocommerce/breadcrumbs {"align":"wide","className":"is-style-eyebrow","fontSize":"xx-small","style":{"spacing":{"margin":{"bottom":"var:preset|spacing|50"}}}} /-->
+
+    <!-- wp:woocommerce/store-notices {"align":"wide"} /-->
+
+    <!-- wp:columns {"align":"wide","style":{"spacing":{"blockGap":{"left":"40px"},"margin":{"bottom":"var:preset|spacing|70"}}}} -->
+    <div class="wp-block-columns alignwide" style="margin-bottom:var(--wp--preset--spacing--70)">
+
+        <!-- wp:column {"width":"50%"} -->
+        <div class="wp-block-column" style="flex-basis:50%">
+            <!-- wp:woocommerce/product-image-gallery /-->
+        </div>
+        <!-- /wp:column -->
+
+        <!-- wp:column {"width":"50%"} -->
+        <div class="wp-block-column" style="flex-basis:50%">
+
+            <!-- wp:post-title {"level":1,"__woocommerceNamespace":"woocommerce/product-query/product-title","style":{"typography":{"fontSize":"32px"},"spacing":{"margin":{"top":"0","bottom":"var:preset|spacing|30"}}}} /-->
+
+            <!-- wp:woocommerce/product-rating {"isDescendentOfSingleProductTemplate":true,"style":{"spacing":{"margin":{"bottom":"var:preset|spacing|30"}}}} /-->
+
+            <!-- wp:woocommerce/product-price {"isDescendentOfSingleProductTemplate":true,"style":{"typography":{"fontSize":"20px","fontWeight":"600"},"color":{"text":"var:preset|color|foreground"},"spacing":{"margin":{"bottom":"var:preset|spacing|40"}}}} /-->
+
+            <!-- wp:post-excerpt {"__woocommerceNamespace":"woocommerce/product-query/product-summary","excerptLength":100,"style":{"spacing":{"margin":{"bottom":"var:preset|spacing|40"}}},"textColor":"foreground-light"} /-->
+
+            <!-- wp:separator {"className":"is-style-wide"} -->
+            <hr class="wp-block-separator has-alpha-channel-opacity is-style-wide"/>
+            <!-- /wp:separator -->
+
+            <!-- wp:woocommerce/add-to-cart-form /-->
+
+            <!-- wp:separator {"className":"is-style-wide"} -->
+            <hr class="wp-block-separator has-alpha-channel-opacity is-style-wide"/>
+            <!-- /wp:separator -->
+
+            <!-- wp:woocommerce/product-meta -->
+            <div class="wp-block-woocommerce-product-meta">
+                <!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|20"}},"layout":{"type":"flex","orientation":"vertical"}} -->
+                <div class="wp-block-group">
+                    <!-- wp:woocommerce/product-sku /-->
+                    <!-- wp:post-terms {"term":"product_cat","prefix":"Categories: ","className":"is-style-eyebrow"} /-->
+                    <!-- wp:post-terms {"term":"product_tag","prefix":"Tags: ","className":"is-style-eyebrow"} /-->
+                </div>
+                <!-- /wp:group -->
+            </div>
+            <!-- /wp:woocommerce/product-meta -->
+
+        </div>
+        <!-- /wp:column -->
+
+    </div>
+    <!-- /wp:columns -->
+
+    <!-- wp:woocommerce/product-details {"align":"wide","className":"is-style-minimal"} /-->
+
+    <!-- wp:spacer {"height":"var:preset|spacing|70"} -->
+    <div style="height:var(--wp--preset--spacing--70)" aria-hidden="true" class="wp-block-spacer"></div>
+    <!-- /wp:spacer -->
+
+    <!-- wp:woocommerce/product-collection {"align":"wide","queryId":1,"query":{"perPage":4,"pages":1,"offset":0,"postType":"product","order":"asc","orderBy":"title","search":"","exclude":[],"inherit":false,"taxQuery":{},"isProductCollectionBlock":true,"featured":false,"woocommerceOnSale":false,"woocommerceStockStatus":["instock","onbackorder"],"woocommerceAttributes":[],"woocommerceHandPickedProducts":[],"filterable":false,"relatedBy":{"categories":true,"tags":true}},"tagName":"div","displayLayout":{"type":"flex","columns":4,"shrinkColumns":true},"dimensions":{"widthType":"fill"},"collection":"woocommerce/product-collection/related","hideControls":["inherit"],"style":{"spacing":{"blockGap":"30px"}},"queryContextIncludes":["collection"]} -->
+    <div class="wp-block-woocommerce-product-collection alignwide">
+
+        <!-- wp:heading {"level":2,"style":{"typography":{"fontSize":"20px"},"spacing":{"margin":{"top":"0","bottom":"var:preset|spacing|40"}}}} -->
+        <h2 class="wp-block-heading" style="margin-top:0;margin-bottom:var(--wp--preset--spacing--40);font-size:20px">Related products</h2>
+        <!-- /wp:heading -->
+
+        <!-- wp:woocommerce/product-template -->
+
+            <!-- wp:group {"style":{"spacing":{"blockGap":"10px"}},"layout":{"type":"default"}} -->
+            <div class="wp-block-group">
+
+                <!-- wp:woocommerce/product-image {"showSaleBadge":false,"imageSizing":"thumbnail","scale":"cover","isDescendentOfQueryLoop":true,"style":{"dimensions":{"aspectRatio":"4/3"},"border":{"radius":"var:custom|border|radius"},"spacing":{"margin":{"bottom":"10px"}}}} -->
+                    <!-- wp:woocommerce/product-sale-badge {"isDescendentOfQueryLoop":true,"align":"left"} /-->
+                    <!-- wp:woocommerce/product-stock-indicator {"isDescendentOfQueryLoop":true} /-->
+                <!-- /wp:woocommerce/product-image -->
+
+                <!-- wp:post-title {"level":3,"isLink":true,"__woocommerceNamespace":"woocommerce/product-collection/product-title","style":{"typography":{"fontSize":"17px","lineHeight":"1.5","fontWeight":"600","letterSpacing":"normal"},"spacing":{"margin":{"top":"0","bottom":"10px"}}}} /-->
+
+                <!-- wp:woocommerce/product-price {"isDescendentOfQueryLoop":true,"style":{"spacing":{"margin":{"top":"0","bottom":"10px"}}}} /-->
+
+                <!-- wp:post-terms {"term":"product_cat","className":"is-style-eyebrow","style":{"spacing":{"margin":{"top":"0","bottom":"0"}}}} /-->
+
+                <!-- wp:woocommerce/product-button {"isDescendentOfQueryLoop":true,"textAlign":"left"} /-->
+
+            </div>
+            <!-- /wp:group -->
+
+        <!-- /wp:woocommerce/product-template -->
+
+    </div>
+    <!-- /wp:woocommerce/product-collection -->
+
+</main>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer","area":"footer"} /-->

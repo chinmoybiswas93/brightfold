@@ -1,0 +1,21 @@
+{
+    "$schema": "https://schemas.wp.org/wp/6.7/theme.json",
+    "version": 3,
+    "slug": "typography-system",
+    "title": "System Sans",
+    "styles": {
+        "typography": {
+            "fontFamily": "var(--wp--preset--font-family--system-sans)"
+        },
+        "elements": {
+            "heading": {
+                "typography": {
+                    "fontFamily": "var(--wp--preset--font-family--system-sans)",
+                    "fontWeight": "700",
+                    "letterSpacing": "-0.02em",
+                    "lineHeight": "1.2"
+                }
+            }
+        }
+    }
+}
