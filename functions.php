@@ -107,24 +107,100 @@ function rivoframe_enqueue_styles() {
         );
     }
 
-    /*
-     * WooCommerce styles. Loaded only when Woo is active, and last in the
-     * cascade so it overrides whatever Woo itself still enqueues.
-     */
+    // WooCommerce styles on the store screens; other Woo blocks are covered by
+    // rivoframe_enqueue_woocommerce_for_blocks().
     if (
-        class_exists( 'WooCommerce' )
-        &&
-        file_exists( RIVOFRAME_DIR . '/assets/css/woocommerce.css' )
+        wp_style_is( 'rivoframe-woocommerce', 'registered' )
+        && ( is_woocommerce() || is_cart() || is_checkout() || is_account_page() )
     ) {
-        wp_enqueue_style(
-            'rivoframe-woocommerce',
-            RIVOFRAME_URI . '/assets/css/woocommerce.css',
-            array( 'rivoframe-custom' ),
-            rivoframe_asset_version( '/assets/css/woocommerce.css' )
-        );
+        wp_enqueue_style( 'rivoframe-woocommerce' );
     }
 }
 add_action( 'wp_enqueue_scripts', 'rivoframe_enqueue_styles' );
+
+/**
+ * Register the WooCommerce stylesheet.
+ *
+ * Registered on `init`, not `wp_enqueue_scripts`: a block theme renders its
+ * template before `wp_head` runs, and rivoframe_enqueue_woocommerce_for_blocks()
+ * needs the handle to exist by then. Last in the cascade (it depends on
+ * `rivoframe-custom`) so it overrides whatever Woo itself still enqueues.
+ */
+function rivoframe_register_woocommerce_style() {
+    if ( ! class_exists( 'WooCommerce' ) || ! file_exists( RIVOFRAME_DIR . '/assets/css/woocommerce.css' ) ) {
+        return;
+    }
+
+    wp_register_style(
+        'rivoframe-woocommerce',
+        RIVOFRAME_URI . '/assets/css/woocommerce.css',
+        array( 'rivoframe-custom' ),
+        rivoframe_asset_version( '/assets/css/woocommerce.css' )
+    );
+}
+add_action( 'init', 'rivoframe_register_woocommerce_style' );
+
+/**
+ * Enqueue the WooCommerce stylesheet when a Woo block renders outside the
+ * store screens — a product collection on the home page, a Mini Cart added
+ * to the header, store notices in a custom template.
+ *
+ * A block theme renders the whole template before `wp_head`, so a style
+ * enqueued while a block renders still prints in the head.
+ *
+ * @param string $block_content Rendered block markup.
+ * @param array  $block         Parsed block.
+ * @return string Unchanged block markup.
+ */
+function rivoframe_enqueue_woocommerce_for_blocks( $block_content, $block ) {
+    if (
+        ! empty( $block['blockName'] )
+        && 0 === strpos( $block['blockName'], 'woocommerce/' )
+        && wp_style_is( 'rivoframe-woocommerce', 'registered' )
+        && ! wp_style_is( 'rivoframe-woocommerce', 'enqueued' )
+    ) {
+        wp_enqueue_style( 'rivoframe-woocommerce' );
+    }
+
+    return $block_content;
+}
+
+if ( class_exists( 'WooCommerce' ) ) {
+    add_filter( 'render_block', 'rivoframe_enqueue_woocommerce_for_blocks', 10, 2 );
+}
+
+/**
+ * Give grid product images a `sizes` attribute that matches the grid.
+ *
+ * WordPress describes the image as up to 1024px wide, so browsers fetch a far
+ * larger file than the card shows. The card is at most 300px wide and the
+ * grid steps 4 / 3 / 2 / 1 columns at the breakpoints in woocommerce.css §17,
+ * so the srcset's 600w candidate is picked instead. Only images inside a
+ * product grid (`isDescendentOfQueryLoop`) are touched.
+ *
+ * @param string $block_content Rendered block markup.
+ * @param array  $block         Parsed block.
+ * @return string
+ */
+function rivoframe_product_image_sizes( $block_content, $block ) {
+    if ( empty( $block['attrs']['isDescendentOfQueryLoop'] ) || false === strpos( $block_content, 'sizes=' ) ) {
+        return $block_content;
+    }
+
+    $tags = new WP_HTML_Tag_Processor( $block_content );
+
+    while ( $tags->next_tag( 'img' ) ) {
+        if ( null !== $tags->get_attribute( 'sizes' ) ) {
+            $tags->set_attribute( 'sizes', '(max-width: 689px) 100vw, (max-width: 999px) 50vw, (max-width: 1199px) 33vw, 300px' );
+        }
+    }
+
+    return $tags->get_updated_html();
+}
+
+if ( class_exists( 'WooCommerce' ) ) {
+    add_filter( 'render_block_woocommerce/product-image', 'rivoframe_product_image_sizes', 10, 2 );
+}
 
 /**
  * Add the category eyebrow to legacy product-grid cards.
@@ -339,6 +415,14 @@ function rivoframe_register_pattern_categories() {
         'rivoframe-cards',
         array(
             'label' => __( 'Cards & Grids', 'rivoframe' ),
+        )
+    );
+
+    register_block_pattern_category(
+        'rivoframe-pages',
+        array(
+            'label'       => __( 'Page Layouts', 'rivoframe' ),
+            'description' => __( 'Complete page layouts built from RivoFrame sections.', 'rivoframe' ),
         )
     );
 }

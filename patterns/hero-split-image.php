@@ -34,10 +34,10 @@ if ( ! defined( 'ABSPATH' ) ) {
                         <!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"layout":{"type":"default"}} -->
                         <div class="wp-block-group">
                             <!-- wp:image {"aspectRatio":"1","scale":"cover","sizeSlug":"large","style":{"border":{"radius":"var:custom|border|radius"}}} -->
-                            <figure class="wp-block-image size-large has-custom-border"><img src="" alt="<?php echo esc_attr_x( 'Studio collage photo placeholder', 'Image alt text', 'rivoframe' ); ?>" style="border-radius:var(--wp--custom--border--radius);aspect-ratio:1;object-fit:cover"/></figure>
+                            <figure class="wp-block-image size-large has-custom-border"><img src="<?php echo esc_url( get_template_directory_uri() . '/assets/images/laptop-bokeh.webp' ); ?>" alt="<?php echo esc_attr_x( 'Laptop on a wooden desk', 'Image alt text', 'rivoframe' ); ?>" style="border-radius:var(--wp--custom--border--radius);aspect-ratio:1;object-fit:cover"/></figure>
                             <!-- /wp:image -->
                             <!-- wp:image {"aspectRatio":"1","scale":"cover","sizeSlug":"large","style":{"border":{"radius":"var:custom|border|radius"}}} -->
-                            <figure class="wp-block-image size-large has-custom-border"><img src="" alt="<?php echo esc_attr_x( 'Team workspace photo placeholder', 'Image alt text', 'rivoframe' ); ?>" style="border-radius:var(--wp--custom--border--radius);aspect-ratio:1;object-fit:cover"/></figure>
+                            <figure class="wp-block-image size-large has-custom-border"><img src="<?php echo esc_url( get_template_directory_uri() . '/assets/images/workspace-bright.webp' ); ?>" alt="<?php echo esc_attr_x( 'Bright workspace with a laptop, coffee and flowers', 'Image alt text', 'rivoframe' ); ?>" style="border-radius:var(--wp--custom--border--radius);aspect-ratio:1;object-fit:cover"/></figure>
                             <!-- /wp:image -->
                         </div>
                         <!-- /wp:group -->
@@ -52,10 +52,10 @@ if ( ! defined( 'ABSPATH' ) ) {
                         <!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"layout":{"type":"default"}} -->
                         <div class="wp-block-group">
                             <!-- wp:image {"aspectRatio":"1","scale":"cover","sizeSlug":"large","style":{"border":{"radius":"var:custom|border|radius"}}} -->
-                            <figure class="wp-block-image size-large has-custom-border"><img src="" alt="<?php echo esc_attr_x( 'Product detail photo placeholder', 'Image alt text', 'rivoframe' ); ?>" style="border-radius:var(--wp--custom--border--radius);aspect-ratio:1;object-fit:cover"/></figure>
+                            <figure class="wp-block-image size-large has-custom-border"><img src="<?php echo esc_url( get_template_directory_uri() . '/assets/images/orchid.webp' ); ?>" alt="<?php echo esc_attr_x( 'White orchid on a desk', 'Image alt text', 'rivoframe' ); ?>" style="border-radius:var(--wp--custom--border--radius);aspect-ratio:1;object-fit:cover"/></figure>
                             <!-- /wp:image -->
                             <!-- wp:image {"aspectRatio":"1","scale":"cover","sizeSlug":"large","style":{"border":{"radius":"var:custom|border|radius"}}} -->
-                            <figure class="wp-block-image size-large has-custom-border"><img src="" alt="<?php echo esc_attr_x( 'Client meeting photo placeholder', 'Image alt text', 'rivoframe' ); ?>" style="border-radius:var(--wp--custom--border--radius);aspect-ratio:1;object-fit:cover"/></figure>
+                            <figure class="wp-block-image size-large has-custom-border"><img src="<?php echo esc_url( get_template_directory_uri() . '/assets/images/typing.webp' ); ?>" alt="<?php echo esc_attr_x( 'Hands typing on a keyboard at a wooden desk', 'Image alt text', 'rivoframe' ); ?>" style="border-radius:var(--wp--custom--border--radius);aspect-ratio:1;object-fit:cover"/></figure>
                             <!-- /wp:image -->
                         </div>
                         <!-- /wp:group -->

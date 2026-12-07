@@ -50,7 +50,7 @@ if ( ! defined( 'ABSPATH' ) ) {
         <div class="wp-block-column is-vertically-aligned-center">
 
             <!-- wp:image {"sizeSlug":"large","style":{"border":{"radius":"var:custom|border|radius"}}} -->
-            <figure class="wp-block-image size-large" style="border-radius:var(--wp--custom--border--radius)"><img src="" alt="<?php echo esc_attr_x( 'About section image placeholder', 'Image alt text', 'rivoframe' ); ?>"/></figure>
+            <figure class="wp-block-image size-large" style="border-radius:var(--wp--custom--border--radius)"><img src="<?php echo esc_url( get_template_directory_uri() . '/assets/images/laptop-notebook.webp' ); ?>" alt="<?php echo esc_attr_x( 'Laptop and notebook on a sunlit table', 'Image alt text', 'rivoframe' ); ?>"/></figure>
             <!-- /wp:image -->
 
         </div>

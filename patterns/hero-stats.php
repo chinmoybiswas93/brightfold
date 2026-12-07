@@ -54,7 +54,7 @@ if ( ! defined( 'ABSPATH' ) ) {
             <!-- wp:group {"style":{"spacing":{"padding":"var:preset|spacing|20"},"border":{"radius":"var:custom|border|radius"}},"backgroundColor":"primary-dark","layout":{"type":"constrained"}} -->
             <div class="wp-block-group has-primary-dark-background-color has-background" style="border-radius:var(--wp--custom--border--radius);padding:var(--wp--preset--spacing--20)">
                 <!-- wp:image {"aspectRatio":"1","scale":"cover","sizeSlug":"large","style":{"border":{"radius":"var:custom|border|radius"}}} -->
-                <figure class="wp-block-image size-large has-custom-border"><img src="" alt="<?php echo esc_attr_x( 'Hero section image placeholder', 'Image alt text', 'rivoframe' ); ?>" style="border-radius:var(--wp--custom--border--radius);aspect-ratio:1;object-fit:cover"/></figure>
+                <figure class="wp-block-image size-large has-custom-border"><img src="<?php echo esc_url( get_template_directory_uri() . '/assets/images/workspace-bright.webp' ); ?>" alt="<?php echo esc_attr_x( 'Bright workspace with a laptop, coffee and flowers', 'Image alt text', 'rivoframe' ); ?>" style="border-radius:var(--wp--custom--border--radius);aspect-ratio:1;object-fit:cover"/></figure>
                 <!-- /wp:image -->
             </div>
             <!-- /wp:group -->

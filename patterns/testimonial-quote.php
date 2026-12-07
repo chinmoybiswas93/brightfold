@@ -37,9 +37,9 @@ if ( ! defined( 'ABSPATH' ) ) {
 
             <!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|20"}},"layout":{"type":"flex","flexWrap":"nowrap"}} -->
             <div class="wp-block-group">
-                <!-- wp:image {"width":"60px","height":"60px","sizeSlug":"full","linkDestination":"none","style":{"border":{"radius":"50%"}}} -->
-                <figure class="wp-block-image size-full is-resized has-custom-border"><img src="" alt="<?php echo esc_attr_x( 'Testimonial author photo placeholder', 'Image alt text', 'rivoframe' ); ?>" style="border-radius:50%;width:60px;height:60px"/></figure>
-                <!-- /wp:image -->
+                <!-- wp:paragraph {"className":"rivoframe-avatar is-large","backgroundColor":"primary","textColor":"background"} -->
+                <p class="rivoframe-avatar is-large has-background-color has-primary-background-color has-text-color has-background"><?php echo esc_html_x( 'HO', 'Avatar initials', 'rivoframe' ); ?></p>
+                <!-- /wp:paragraph -->
                 <!-- wp:group {"layout":{"type":"constrained"}} -->
                 <div class="wp-block-group">
                     <!-- wp:paragraph {"style":{"typography":{"fontWeight":"600"},"spacing":{"margin":{"top":"0","bottom":"0"}}},"fontSize":"medium"} -->
@@ -61,7 +61,7 @@ if ( ! defined( 'ABSPATH' ) ) {
             <!-- wp:group {"style":{"spacing":{"padding":"var:preset|spacing|20"},"border":{"radius":"var:custom|border|radius"}},"backgroundColor":"primary-light","layout":{"type":"constrained"}} -->
             <div class="wp-block-group has-primary-light-background-color has-background" style="border-radius:var(--wp--custom--border--radius);padding:var(--wp--preset--spacing--20)">
                 <!-- wp:image {"aspectRatio":"3/4","scale":"cover","sizeSlug":"large","style":{"border":{"radius":"var:custom|border|radius"}}} -->
-                <figure class="wp-block-image size-large has-custom-border"><img src="" alt="<?php echo esc_attr_x( 'Testimonial author portrait placeholder', 'Image alt text', 'rivoframe' ); ?>" style="border-radius:var(--wp--custom--border--radius);aspect-ratio:3/4;object-fit:cover"/></figure>
+                <figure class="wp-block-image size-large has-custom-border"><img src="<?php echo esc_url( get_template_directory_uri() . '/assets/images/laptop-notebook.webp' ); ?>" alt="<?php echo esc_attr_x( 'Laptop and notebook on a sunlit table', 'Image alt text', 'rivoframe' ); ?>" style="border-radius:var(--wp--custom--border--radius);aspect-ratio:3/4;object-fit:cover"/></figure>
                 <!-- /wp:image -->
             </div>
             <!-- /wp:group -->

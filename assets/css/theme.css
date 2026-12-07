@@ -247,3 +247,38 @@ select:focus-visible {
 a {
     transition: var(--wp--custom--transition);
 }
+
+/* Initial-circle avatars used by the social-proof, checklist and testimonial
+   patterns in place of portrait photos. A paragraph block carries the
+   initials; this turns it into a fixed circle. */
+.rivoframe-avatar {
+    display: inline-flex;
+    flex: 0 0 auto;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    width: 56px;
+    height: 56px;
+    margin-block: 0;
+    padding: 0;
+    border-radius: 50%;
+    font-size: var(--wp--preset--font-size--small);
+    font-weight: 600;
+    line-height: 1;
+    letter-spacing: 0.02em;
+}
+
+.rivoframe-avatar.is-small {
+    width: 28px;
+    height: 28px;
+    font-size: 10px;
+}
+
+.rivoframe-avatar.is-large {
+    width: 60px;
+    height: 60px;
+}
+
+.rivoframe-avatar.has-accent-ring {
+    border: 3px solid var(--wp--preset--color--accent);
+}

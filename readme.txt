@@ -69,3 +69,33 @@ GNU General Public License for more details.
   License: SIL Open Font License, Version 1.1, https://openfontlicense.org/
   Source: https://github.com/rsms/inter
   Bundled file: assets/fonts/inter-latin-wght-normal.woff2 (licence text in assets/fonts/OFL.txt)
+
+* Image: assets/images/laptop-bokeh.webp
+  Author: Free-Photos (via Pixabay)
+  License: CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/
+  Source: https://commons.wikimedia.org/wiki/File:Photo_of_an_Apple_MacBook_Air_with_strong_bokeh.jpg
+
+* Image: assets/images/laptop-notebook.webp
+  Author: www.Pixel.la Free Stock Photos
+  License: CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/
+  Source: https://commons.wikimedia.org/wiki/File:Coffee-iphone-laptop-notebook_(24030510540).jpg
+
+* Image: assets/images/orchid.webp
+  Author: El Lubo
+  License: CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/
+  Source: https://commons.wikimedia.org/wiki/File:Desk_Orchid.jpg
+
+* Image: assets/images/planning.webp
+  Author: www.Pixel.la Free Stock Photos
+  License: CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/
+  Source: https://commons.wikimedia.org/wiki/File:Desk-laptop-notebook-pen_(23958719819).jpg
+
+* Image: assets/images/typing.webp
+  Author: Ed Gregory
+  License: CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/
+  Source: https://commons.wikimedia.org/wiki/File:Hands-woman-apple-desk.jpg
+
+* Image: assets/images/workspace-bright.webp
+  Author: www.Pixel.la Free Stock Photos
+  License: CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/
+  Source: https://commons.wikimedia.org/wiki/File:Coffee-desk-laptop-notebook_(24244320481).jpg

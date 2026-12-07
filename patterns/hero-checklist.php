@@ -63,15 +63,15 @@ if ( ! defined( 'ABSPATH' ) ) {
                         <!-- wp:group {"style":{"spacing":{"padding":"var:preset|spacing|10"},"border":{"radius":"var:custom|border|radius"}},"backgroundColor":"primary-light","layout":{"type":"constrained"}} -->
                         <div class="wp-block-group has-primary-light-background-color has-background" style="border-radius:var(--wp--custom--border--radius);padding:var(--wp--preset--spacing--10)">
                             <!-- wp:image {"aspectRatio":"3/4","scale":"cover","sizeSlug":"large","style":{"border":{"radius":"var:custom|border|radius"}}} -->
-                            <figure class="wp-block-image size-large has-custom-border"><img src="" alt="<?php echo esc_attr_x( 'Client working on laptop photo placeholder', 'Image alt text', 'rivoframe' ); ?>" style="border-radius:var(--wp--custom--border--radius);aspect-ratio:3/4;object-fit:cover"/></figure>
+                            <figure class="wp-block-image size-large has-custom-border"><img src="<?php echo esc_url( get_template_directory_uri() . '/assets/images/typing.webp' ); ?>" alt="<?php echo esc_attr_x( 'Hands typing on a keyboard at a wooden desk', 'Image alt text', 'rivoframe' ); ?>" style="border-radius:var(--wp--custom--border--radius);aspect-ratio:3/4;object-fit:cover"/></figure>
                             <!-- /wp:image -->
                         </div>
                         <!-- /wp:group -->
                         <!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|10"}},"layout":{"type":"flex","flexWrap":"nowrap"}} -->
                         <div class="wp-block-group">
-                            <!-- wp:image {"width":"28px","height":"28px","sizeSlug":"full","linkDestination":"none","style":{"border":{"radius":"50%"}}} -->
-                            <figure class="wp-block-image size-full is-resized has-custom-border"><img src="" alt="" style="border-radius:50%;width:28px;height:28px"/></figure>
-                            <!-- /wp:image -->
+                            <!-- wp:paragraph {"className":"rivoframe-avatar is-small","backgroundColor":"primary","textColor":"background"} -->
+                            <p class="rivoframe-avatar is-small has-background-color has-primary-background-color has-text-color has-background"><?php echo esc_html_x( 'NF', 'Avatar initials', 'rivoframe' ); ?></p>
+                            <!-- /wp:paragraph -->
                             <!-- wp:paragraph {"style":{"typography":{"fontWeight":"600"},"spacing":{"margin":{"bottom":"0","top":"0"}}},"fontSize":"small"} -->
                             <p class="has-small-font-size" style="margin-top:0;margin-bottom:0;font-weight:600"><?php echo esc_html_x( 'Noor Farah', 'Gallery caption name', 'rivoframe' ); ?></p>
                             <!-- /wp:paragraph -->
@@ -92,15 +92,15 @@ if ( ! defined( 'ABSPATH' ) ) {
                         <!-- wp:group {"style":{"spacing":{"padding":"var:preset|spacing|10"},"border":{"radius":"var:custom|border|radius"}},"backgroundColor":"primary-light","layout":{"type":"constrained"}} -->
                         <div class="wp-block-group has-primary-light-background-color has-background" style="border-radius:var(--wp--custom--border--radius);padding:var(--wp--preset--spacing--10)">
                             <!-- wp:image {"aspectRatio":"3/4","scale":"cover","sizeSlug":"large","style":{"border":{"radius":"var:custom|border|radius"}}} -->
-                            <figure class="wp-block-image size-large has-custom-border"><img src="" alt="<?php echo esc_attr_x( 'Client reviewing site design photo placeholder', 'Image alt text', 'rivoframe' ); ?>" style="border-radius:var(--wp--custom--border--radius);aspect-ratio:3/4;object-fit:cover"/></figure>
+                            <figure class="wp-block-image size-large has-custom-border"><img src="<?php echo esc_url( get_template_directory_uri() . '/assets/images/planning.webp' ); ?>" alt="<?php echo esc_attr_x( 'Laptop, notebook and sticky notes on a desk', 'Image alt text', 'rivoframe' ); ?>" style="border-radius:var(--wp--custom--border--radius);aspect-ratio:3/4;object-fit:cover"/></figure>
                             <!-- /wp:image -->
                         </div>
                         <!-- /wp:group -->
                         <!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|10"}},"layout":{"type":"flex","flexWrap":"nowrap"}} -->
                         <div class="wp-block-group">
-                            <!-- wp:image {"width":"28px","height":"28px","sizeSlug":"full","linkDestination":"none","style":{"border":{"radius":"50%"}}} -->
-                            <figure class="wp-block-image size-full is-resized has-custom-border"><img src="" alt="" style="border-radius:50%;width:28px;height:28px"/></figure>
-                            <!-- /wp:image -->
+                            <!-- wp:paragraph {"className":"rivoframe-avatar is-small","backgroundColor":"secondary","textColor":"background"} -->
+                            <p class="rivoframe-avatar is-small has-background-color has-secondary-background-color has-text-color has-background"><?php echo esc_html_x( 'EN', 'Avatar initials', 'rivoframe' ); ?></p>
+                            <!-- /wp:paragraph -->
                             <!-- wp:paragraph {"style":{"typography":{"fontWeight":"600"},"spacing":{"margin":{"bottom":"0","top":"0"}}},"fontSize":"small"} -->
                             <p class="has-small-font-size" style="margin-top:0;margin-bottom:0;font-weight:600"><?php echo esc_html_x( 'Elias Novak', 'Gallery caption name', 'rivoframe' ); ?></p>
                             <!-- /wp:paragraph -->

@@ -24,18 +24,18 @@ if ( ! defined( 'ABSPATH' ) ) {
 
             <!-- wp:group {"style":{"spacing":{"blockGap":"0","margin":{"bottom":"var:preset|spacing|30"}}},"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"center"}} -->
             <div class="wp-block-group" style="margin-bottom:var(--wp--preset--spacing--30)">
-                <!-- wp:image {"width":"56px","height":"56px","sizeSlug":"full","linkDestination":"none","borderColor":"accent","style":{"border":{"radius":"50%","width":"3px"}}} -->
-                <figure class="wp-block-image size-full is-resized has-custom-border has-border-color has-accent-border-color"><img src="" alt="<?php echo esc_attr_x( 'Client avatar placeholder', 'Image alt text', 'rivoframe' ); ?>" class="has-border-color has-accent-border-color" style="border-width:3px;border-radius:50%;width:56px;height:56px"/></figure>
-                <!-- /wp:image -->
-                <!-- wp:image {"width":"56px","height":"56px","sizeSlug":"full","linkDestination":"none","borderColor":"accent","style":{"border":{"radius":"50%","width":"3px"},"spacing":{"margin":{"left":"-16px"}}}} -->
-                <figure class="wp-block-image size-full is-resized has-custom-border has-border-color has-accent-border-color" style="margin-left:-16px"><img src="" alt="<?php echo esc_attr_x( 'Client avatar placeholder', 'Image alt text', 'rivoframe' ); ?>" class="has-border-color has-accent-border-color" style="border-width:3px;border-radius:50%;width:56px;height:56px"/></figure>
-                <!-- /wp:image -->
-                <!-- wp:image {"width":"56px","height":"56px","sizeSlug":"full","linkDestination":"none","borderColor":"accent","style":{"border":{"radius":"50%","width":"3px"},"spacing":{"margin":{"left":"-16px"}}}} -->
-                <figure class="wp-block-image size-full is-resized has-custom-border has-border-color has-accent-border-color" style="margin-left:-16px"><img src="" alt="<?php echo esc_attr_x( 'Client avatar placeholder', 'Image alt text', 'rivoframe' ); ?>" class="has-border-color has-accent-border-color" style="border-width:3px;border-radius:50%;width:56px;height:56px"/></figure>
-                <!-- /wp:image -->
-                <!-- wp:image {"width":"56px","height":"56px","sizeSlug":"full","linkDestination":"none","borderColor":"accent","style":{"border":{"radius":"50%","width":"3px"},"spacing":{"margin":{"left":"-16px"}}}} -->
-                <figure class="wp-block-image size-full is-resized has-custom-border has-border-color has-accent-border-color" style="margin-left:-16px"><img src="" alt="<?php echo esc_attr_x( 'Client avatar placeholder', 'Image alt text', 'rivoframe' ); ?>" class="has-border-color has-accent-border-color" style="border-width:3px;border-radius:50%;width:56px;height:56px"/></figure>
-                <!-- /wp:image -->
+                <!-- wp:paragraph {"className":"rivoframe-avatar has-accent-ring","backgroundColor":"primary","textColor":"background"} -->
+                <p class="rivoframe-avatar has-accent-ring has-background-color has-primary-background-color has-text-color has-background"><?php echo esc_html_x( 'AK', 'Avatar initials', 'rivoframe' ); ?></p>
+                <!-- /wp:paragraph -->
+                <!-- wp:paragraph {"className":"rivoframe-avatar has-accent-ring","style":{"spacing":{"margin":{"left":"-16px"}}},"backgroundColor":"foreground","textColor":"background"} -->
+                <p class="rivoframe-avatar has-accent-ring has-background-color has-foreground-background-color has-text-color has-background" style="margin-left:-16px"><?php echo esc_html_x( 'MR', 'Avatar initials', 'rivoframe' ); ?></p>
+                <!-- /wp:paragraph -->
+                <!-- wp:paragraph {"className":"rivoframe-avatar has-accent-ring","style":{"spacing":{"margin":{"left":"-16px"}}},"backgroundColor":"secondary","textColor":"background"} -->
+                <p class="rivoframe-avatar has-accent-ring has-background-color has-secondary-background-color has-text-color has-background" style="margin-left:-16px"><?php echo esc_html_x( 'JS', 'Avatar initials', 'rivoframe' ); ?></p>
+                <!-- /wp:paragraph -->
+                <!-- wp:paragraph {"className":"rivoframe-avatar has-accent-ring","style":{"spacing":{"margin":{"left":"-16px"}}},"backgroundColor":"primary","textColor":"background"} -->
+                <p class="rivoframe-avatar has-accent-ring has-background-color has-primary-background-color has-text-color has-background" style="margin-left:-16px"><?php echo esc_html_x( 'LT', 'Avatar initials', 'rivoframe' ); ?></p>
+                <!-- /wp:paragraph -->
             </div>
             <!-- /wp:group -->
 

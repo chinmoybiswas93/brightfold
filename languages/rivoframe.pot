@@ -9,14 +9,14 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-07T07:15:15+00:00\n"
+"POT-Creation-Date: 2026-12-07T11:21:37+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: rivoframe\n"
 
 #. Theme Name of the theme
 #: style.css
-#: functions.php:320
+#: functions.php:396
 msgid "RivoFrame"
 msgstr ""
 
@@ -40,16 +40,24 @@ msgstr ""
 msgid "https://profiles.wordpress.org/chinmoy709/"
 msgstr ""
 
-#: functions.php:327
+#: functions.php:403
 msgid "Hero Sections"
 msgstr ""
 
-#: functions.php:334
+#: functions.php:410
 msgid "Call to Action"
 msgstr ""
 
-#: functions.php:341
+#: functions.php:417
 msgid "Cards & Grids"
+msgstr ""
+
+#: functions.php:424
+msgid "Page Layouts"
+msgstr ""
+
+#: functions.php:425
+msgid "Complete page layouts built from RivoFrame sections."
 msgstr ""
 
 #: patterns/call-to-action.php
@@ -138,11 +146,23 @@ msgid "A full-bleed dark call-to-action banner with an overlapping avatar stack 
 msgstr ""
 
 #: patterns/cta-social-proof.php:28
+msgctxt "Avatar initials"
+msgid "AK"
+msgstr ""
+
 #: patterns/cta-social-proof.php:31
+msgctxt "Avatar initials"
+msgid "MR"
+msgstr ""
+
 #: patterns/cta-social-proof.php:34
+msgctxt "Avatar initials"
+msgid "JS"
+msgstr ""
+
 #: patterns/cta-social-proof.php:37
-msgctxt "Image alt text"
-msgid "Client avatar placeholder"
+msgctxt "Avatar initials"
+msgid "LT"
 msgstr ""
 
 #: patterns/cta-social-proof.php:43
@@ -425,8 +445,14 @@ msgid "Trusted by 300+ teams who switched this year"
 msgstr ""
 
 #: patterns/hero-checklist.php:66
+#: patterns/hero-split-image.php:58
 msgctxt "Image alt text"
-msgid "Client working on laptop photo placeholder"
+msgid "Hands typing on a keyboard at a wooden desk"
+msgstr ""
+
+#: patterns/hero-checklist.php:73
+msgctxt "Avatar initials"
+msgid "NF"
 msgstr ""
 
 #: patterns/hero-checklist.php:76
@@ -436,7 +462,12 @@ msgstr ""
 
 #: patterns/hero-checklist.php:95
 msgctxt "Image alt text"
-msgid "Client reviewing site design photo placeholder"
+msgid "Laptop, notebook and sticky notes on a desk"
+msgstr ""
+
+#: patterns/hero-checklist.php:102
+msgctxt "Avatar initials"
+msgid "EN"
 msgstr ""
 
 #: patterns/hero-checklist.php:105
@@ -456,22 +487,18 @@ msgstr ""
 
 #: patterns/hero-split-image.php:37
 msgctxt "Image alt text"
-msgid "Studio collage photo placeholder"
+msgid "Laptop on a wooden desk"
 msgstr ""
 
 #: patterns/hero-split-image.php:40
+#: patterns/hero-stats.php:57
 msgctxt "Image alt text"
-msgid "Team workspace photo placeholder"
+msgid "Bright workspace with a laptop, coffee and flowers"
 msgstr ""
 
 #: patterns/hero-split-image.php:55
 msgctxt "Image alt text"
-msgid "Product detail photo placeholder"
-msgstr ""
-
-#: patterns/hero-split-image.php:58
-msgctxt "Image alt text"
-msgid "Client meeting photo placeholder"
+msgid "White orchid on a desk"
 msgstr ""
 
 #: patterns/hero-split-image.php:78
@@ -557,11 +584,6 @@ msgstr ""
 #: patterns/hero-stats.php:44
 msgctxt "Hero stats button"
 msgid "Contact Sales"
-msgstr ""
-
-#: patterns/hero-stats.php:57
-msgctxt "Image alt text"
-msgid "Hero section image placeholder"
 msgstr ""
 
 #: patterns/hero-stats.php:73
@@ -794,6 +816,96 @@ msgctxt "Logo placeholder"
 msgid "Meridian"
 msgstr ""
 
+#: patterns/page-about.php
+msgctxt "Pattern title"
+msgid "About Page"
+msgstr ""
+
+#: patterns/page-about.php
+msgctxt "Pattern description"
+msgid "A full about page: page header, story with image, team, testimonial and a call to action. Works best with the Full width, no title template."
+msgstr ""
+
+#: patterns/page-contact.php
+msgctxt "Pattern title"
+msgid "Contact Page"
+msgstr ""
+
+#: patterns/page-contact.php
+msgctxt "Pattern description"
+msgid "A full contact page: page header, address, email, phone and opening hours, and a call to action. Works best with the Full width, no title template."
+msgstr ""
+
+#: patterns/page-contact.php:26
+msgctxt "Contact section heading"
+msgid "Get in touch"
+msgstr ""
+
+#: patterns/page-contact.php:30
+msgctxt "Contact section description"
+msgid "We usually reply within one business day."
+msgstr ""
+
+#: patterns/page-contact.php:39
+msgctxt "Contact card label"
+msgid "Address"
+msgstr ""
+
+#: patterns/page-contact.php:42
+msgctxt "Contact card title"
+msgid "Visit us"
+msgstr ""
+
+#: patterns/page-contact.php:45
+msgctxt "Contact address"
+msgid "123 Example Street, Suite 400, Springfield"
+msgstr ""
+
+#: patterns/page-contact.php:53
+msgctxt "Contact card label"
+msgid "Email"
+msgstr ""
+
+#: patterns/page-contact.php:56
+msgctxt "Contact card title"
+msgid "Write to us"
+msgstr ""
+
+#: patterns/page-contact.php:59
+msgctxt "Contact email"
+msgid "hello@example.com"
+msgstr ""
+
+#: patterns/page-contact.php:67
+msgctxt "Contact card label"
+msgid "Phone"
+msgstr ""
+
+#: patterns/page-contact.php:70
+msgctxt "Contact card title"
+msgid "Call us"
+msgstr ""
+
+#: patterns/page-contact.php:73
+msgctxt "Contact phone"
+msgid "+1 (555) 010-0000"
+msgstr ""
+
+#: patterns/page-contact.php:81
+msgctxt "Contact card label"
+msgid "Hours"
+msgstr ""
+
+#: patterns/page-contact.php:84
+msgctxt "Contact card title"
+msgid "Opening hours"
+msgstr ""
+
+#: patterns/page-contact.php:87
+msgctxt "Contact hours"
+msgid "Monday to Friday, 9am to 5pm"
+msgstr ""
+
 #: patterns/page-header.php
 msgctxt "Pattern title"
 msgid "Page Header"
@@ -812,6 +924,116 @@ msgstr ""
 #: patterns/page-header.php:28
 msgctxt "Page header description"
 msgid "A brief description or tagline for this page goes here."
+msgstr ""
+
+#: patterns/page-home-business.php
+msgctxt "Pattern title"
+msgid "Business Home Page"
+msgstr ""
+
+#: patterns/page-home-business.php
+msgctxt "Pattern description"
+msgid "A business home page: split hero, logo strip, features, why choose us, testimonials and a social-proof call to action."
+msgstr ""
+
+#: patterns/page-home-startup.php
+msgctxt "Pattern title"
+msgid "Startup Home Page"
+msgstr ""
+
+#: patterns/page-home-startup.php
+msgctxt "Pattern description"
+msgid "A startup home page: hero with stats, features, plan comparison, FAQ and a call to action."
+msgstr ""
+
+#: patterns/page-home-store.php
+msgctxt "Pattern title"
+msgid "Store Home Page"
+msgstr ""
+
+#: patterns/page-home-store.php
+msgctxt "Pattern description"
+msgid "A store home page: hero banner, store promises, a feature story, a testimonial and a call to action. Add product blocks where you need them."
+msgstr ""
+
+#: patterns/page-services.php
+msgctxt "Pattern title"
+msgid "Services Page"
+msgstr ""
+
+#: patterns/page-services.php
+msgctxt "Pattern description"
+msgid "A full services page: page header, service cards, a four-step process, pricing, FAQ and a call to action. Works best with the Full width, no title template."
+msgstr ""
+
+#: patterns/page-services.php:28
+msgctxt "Process section heading"
+msgid "How we work"
+msgstr ""
+
+#: patterns/page-services.php:32
+msgctxt "Process section description"
+msgid "A clear, four-step process from first call to launch."
+msgstr ""
+
+#: patterns/page-services.php:41
+msgctxt "Process step number"
+msgid "01"
+msgstr ""
+
+#: patterns/page-services.php:44
+msgctxt "Process step title"
+msgid "Discover"
+msgstr ""
+
+#: patterns/page-services.php:47
+msgctxt "Process step description"
+msgid "We learn your goals, audience and constraints."
+msgstr ""
+
+#: patterns/page-services.php:55
+msgctxt "Process step number"
+msgid "02"
+msgstr ""
+
+#: patterns/page-services.php:58
+msgctxt "Process step title"
+msgid "Design"
+msgstr ""
+
+#: patterns/page-services.php:61
+msgctxt "Process step description"
+msgid "We shape the structure, look and content together."
+msgstr ""
+
+#: patterns/page-services.php:69
+msgctxt "Process step number"
+msgid "03"
+msgstr ""
+
+#: patterns/page-services.php:72
+msgctxt "Process step title"
+msgid "Build"
+msgstr ""
+
+#: patterns/page-services.php:75
+msgctxt "Process step description"
+msgid "We develop, test and refine every page."
+msgstr ""
+
+#: patterns/page-services.php:83
+msgctxt "Process step number"
+msgid "04"
+msgstr ""
+
+#: patterns/page-services.php:86
+msgctxt "Process step title"
+msgid "Launch"
+msgstr ""
+
+#: patterns/page-services.php:89
+msgctxt "Process step description"
+msgid "We go live and keep improving with you."
 msgstr ""
 
 #: patterns/pricing-comparison.php
@@ -1024,6 +1246,56 @@ msgctxt "Pricing button"
 msgid "Choose Business"
 msgstr ""
 
+#: patterns/store-features.php
+msgctxt "Pattern title"
+msgid "Store Features"
+msgstr ""
+
+#: patterns/store-features.php
+msgctxt "Pattern description"
+msgid "A four-column strip of store promises: shipping, returns, secure payment and support."
+msgstr ""
+
+#: patterns/store-features.php:27
+msgctxt "Store feature title"
+msgid "Free shipping"
+msgstr ""
+
+#: patterns/store-features.php:30
+msgctxt "Store feature description"
+msgid "On every order over $50."
+msgstr ""
+
+#: patterns/store-features.php:38
+msgctxt "Store feature title"
+msgid "Easy returns"
+msgstr ""
+
+#: patterns/store-features.php:41
+msgctxt "Store feature description"
+msgid "Thirty days to change your mind."
+msgstr ""
+
+#: patterns/store-features.php:49
+msgctxt "Store feature title"
+msgid "Secure payment"
+msgstr ""
+
+#: patterns/store-features.php:52
+msgctxt "Store feature description"
+msgid "Checkout protected end to end."
+msgstr ""
+
+#: patterns/store-features.php:60
+msgctxt "Store feature title"
+msgid "Friendly support"
+msgstr ""
+
+#: patterns/store-features.php:63
+msgctxt "Store feature description"
+msgid "Real people, seven days a week."
+msgstr ""
+
 #: patterns/team-members.php
 msgctxt "Pattern title"
 msgid "Team Members"
@@ -1105,8 +1377,8 @@ msgid "Switching to RivoFrame cut our build time in half. The patterns already l
 msgstr ""
 
 #: patterns/testimonial-quote.php:41
-msgctxt "Image alt text"
-msgid "Testimonial author photo placeholder"
+msgctxt "Avatar initials"
+msgid "HO"
 msgstr ""
 
 #: patterns/testimonial-quote.php:46
@@ -1120,8 +1392,9 @@ msgid "Founder & Creative Director"
 msgstr ""
 
 #: patterns/testimonial-quote.php:64
+#: patterns/two-column-text-image.php:53
 msgctxt "Image alt text"
-msgid "Testimonial author portrait placeholder"
+msgid "Laptop and notebook on a sunlit table"
 msgstr ""
 
 #: patterns/testimonials.php
@@ -1217,11 +1490,6 @@ msgstr ""
 #: patterns/two-column-text-image.php:41
 msgctxt "Button text"
 msgid "Learn More"
-msgstr ""
-
-#: patterns/two-column-text-image.php:53
-msgctxt "Image alt text"
-msgid "About section image placeholder"
 msgstr ""
 
 #: patterns/why-choose-us.php
