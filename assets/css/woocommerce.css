@@ -1518,7 +1518,10 @@ html body .wp-block-woocommerce-product-details.is-style-minimal
     flex: 1 1 100%;
 }
 
-.woocommerce div.product .product_meta {
+/* Classic meta box only. The block SKU (woocommerce/product-sku) also carries
+   the product_meta class; without the :not() it gets a second top rule
+   stacked under the template's separator. */
+.woocommerce div.product .product_meta:not(.wp-block-woocommerce-product-sku) {
     font-size: var(--wp--preset--font-size--small);
     color: var(--wp--preset--color--foreground-light);
     padding-top: var(--wp--preset--spacing--30);
@@ -2853,4 +2856,60 @@ html body .wp-block-woocommerce-product-details.is-style-minimal
     .wc-block-product-filters .wc-block-product-filters__close-overlay {
         font-size: var(--wp--preset--font-size--small);
     }
+}
+
+/* Single product: when the add-to-cart form renders nothing (a grouped
+   product with no published children, an unpurchasable product), its two
+   separators meet. Keep only the first. */
+.single-product .wp-block-separator + .wp-block-separator {
+    display: none;
+}
+
+/* Grouped products: the item table spans the row, one line per item
+   (quantity, name, price), with Add to cart full width beneath it. */
+.woocommerce div.product form.cart.grouped_form {
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+}
+
+.woocommerce div.product form.cart .woocommerce-grouped-product-list {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 0;
+}
+
+.woocommerce div.product form.cart .woocommerce-grouped-product-list tr {
+    border-bottom: var(--rivoframe-wc-border);
+}
+
+.woocommerce div.product form.cart .woocommerce-grouped-product-list tr:last-child {
+    border-bottom: 0;
+}
+
+.woocommerce div.product form.cart .woocommerce-grouped-product-list td {
+    padding-block: 10px;
+    vertical-align: middle;
+}
+
+.woocommerce div.product form.cart .woocommerce-grouped-product-list .woocommerce-grouped-product-list-item__quantity {
+    width: 1%;
+    padding-inline-end: var(--wp--preset--spacing--30);
+}
+
+.woocommerce div.product form.cart .woocommerce-grouped-product-list .woocommerce-grouped-product-list-item__label a {
+    font-weight: 600;
+    color: var(--wp--preset--color--foreground);
+    text-decoration: none;
+}
+
+.woocommerce div.product form.cart .woocommerce-grouped-product-list .woocommerce-grouped-product-list-item__price {
+    text-align: end;
+    white-space: nowrap;
+    color: var(--wp--preset--color--foreground-light);
+}
+
+.woocommerce div.product form.cart.grouped_form button.single_add_to_cart_button {
+    flex: 0 0 auto;
+    width: 100%;
 }
