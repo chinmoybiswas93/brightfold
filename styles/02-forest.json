@@ -9,6 +9,8 @@
                 { "slug": "primary", "color": "#1f5137", "name": "Primary" },
                 { "slug": "primary-light", "color": "#2f7d55", "name": "Primary Light" },
                 { "slug": "primary-dark", "color": "#163a27", "name": "Primary Dark" },
+                { "slug": "primary-soft", "color": "#e4efe7", "name": "Primary Soft" },
+                { "slug": "on-primary", "color": "#fdfcf8", "name": "On Primary" },
                 { "slug": "secondary", "color": "#7a5c2e", "name": "Secondary" },
                 { "slug": "accent", "color": "#d98324", "name": "Accent" },
                 { "slug": "foreground", "color": "#1c2620", "name": "Foreground" },
@@ -16,7 +18,10 @@
                 { "slug": "background", "color": "#fdfcf8", "name": "Background" },
                 { "slug": "background-alt", "color": "#f4f2ea", "name": "Background Alt" },
                 { "slug": "surface", "color": "#e9e7dc", "name": "Surface" },
-                { "slug": "line", "color": "#d8d5c7", "name": "Border" }
+                { "slug": "line", "color": "#d8d5c7", "name": "Border" },
+                { "slug": "ink", "color": "#14231a", "name": "Ink" },
+                { "slug": "on-ink", "color": "#fdfcf8", "name": "On Ink" },
+                { "slug": "on-ink-muted", "color": "#c5cfc7", "name": "On Ink Muted" }
             ]
         }
     }

@@ -2,9 +2,9 @@
 /**
  * Title: Call to Action
  * Slug: rivoframe/call-to-action
- * Categories: rivoframe, rivoframe-cta, call-to-action
+ * Categories: rivoframe, rivoframe-cta
  * Keywords: cta, call to action, banner
- * Description: A centered call-to-action section with heading, text, and button.
+ * Description: A rounded blue panel with a heading, a line of text and two buttons.
  *
  * @package RivoFrame
  */
@@ -13,31 +13,28 @@ if ( ! defined( 'ABSPATH' ) ) {
     exit;
 }
 ?>
+<!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|70","bottom":"var:preset|spacing|80","left":"var:preset|spacing|50","right":"var:preset|spacing|50"},"margin":{"top":"0","bottom":"0"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignfull" style="margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--70);padding-right:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--80);padding-left:var(--wp--preset--spacing--50)"><!-- wp:group {"align":"wide","style":{"spacing":{"blockGap":"var:preset|spacing|70"}},"layout":{"type":"default"}} -->
+<div class="wp-block-group alignwide"><!-- wp:group {"style":{"border":{"radius":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dradius\u002d\u002dmedia)"},"spacing":{"padding":{"top":"var:preset|spacing|80","bottom":"var:preset|spacing|80","left":"var:preset|spacing|50","right":"var:preset|spacing|50"}},"shadow":"var:preset|shadow|lifted"},"gradient":"deep","layout":{"type":"default"}} -->
+<div class="wp-block-group has-deep-gradient-background has-background" style="border-radius:var(--wp--custom--radius--media);padding-top:var(--wp--preset--spacing--80);padding-right:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--80);padding-left:var(--wp--preset--spacing--50);box-shadow:var(--wp--preset--shadow--lifted)"><!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"layout":{"type":"constrained","contentSize":"680px"}} -->
+<div class="wp-block-group"><!-- wp:heading {"style":{"typography":{"textAlign":"center","fontWeight":"800","letterSpacing":"-0.03em"}},"textColor":"on-primary","fontSize":"huge"} -->
+<h2 class="wp-block-heading has-text-align-center has-on-primary-color has-text-color has-huge-font-size" style="font-weight:800;letter-spacing:-0.03em"><?php echo esc_html_x( 'Ready to get started?', 'CTA heading', 'rivoframe' ); ?></h2>
+<!-- /wp:heading -->
 
-<!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|70","bottom":"var:preset|spacing|70","left":"var:preset|spacing|50","right":"var:preset|spacing|50"}}},"backgroundColor":"surface","layout":{"type":"constrained"}} -->
-<div class="wp-block-group alignfull has-surface-background-color has-background" style="padding-top:var(--wp--preset--spacing--70);padding-right:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--70);padding-left:var(--wp--preset--spacing--50)">
+<!-- wp:paragraph {"style":{"typography":{"textAlign":"center"}},"textColor":"on-primary","fontSize":"large"} -->
+<p class="has-text-align-center has-on-primary-color has-text-color has-large-font-size"><?php echo esc_html_x( 'Join thousands of teams building fast, beautiful sites. Free to use, easy to change.', 'CTA description', 'rivoframe' ); ?></p>
+<!-- /wp:paragraph -->
 
-    <!-- wp:group {"align":"wide","layout":{"type":"default"}} -->
-    <div class="wp-block-group alignwide">
+<!-- wp:buttons {"style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"layout":{"type":"flex","justifyContent":"center"}} -->
+<div class="wp-block-buttons"><!-- wp:button {"backgroundColor":"on-primary","textColor":"primary-dark"} -->
+<div class="wp-block-button"><a class="wp-block-button__link has-primary-dark-color has-on-primary-background-color has-text-color has-background wp-element-button" href="#"><?php echo esc_html_x( 'Start now', 'CTA button', 'rivoframe' ); ?></a></div>
+<!-- /wp:button -->
 
-    <!-- wp:heading {"textAlign":"center","style":{"spacing":{"margin":{"bottom":"var:preset|spacing|30"}}}} -->
-    <h2 class="wp-block-heading has-text-align-center" style="margin-bottom:var(--wp--preset--spacing--30)"><?php echo esc_html_x( 'Ready to Get Started?', 'CTA heading', 'rivoframe' ); ?></h2>
-    <!-- /wp:heading -->
-
-    <!-- wp:paragraph {"align":"center","style":{"spacing":{"margin":{"bottom":"var:preset|spacing|40"}}},"textColor":"foreground-light"} -->
-    <p class="has-text-align-center has-foreground-light-color has-text-color" style="margin-bottom:var(--wp--preset--spacing--40)"><?php echo esc_html_x( 'Join thousands of others who have already started building with our theme. It\'s free, fast, and fully customizable.', 'CTA description', 'rivoframe' ); ?></p>
-    <!-- /wp:paragraph -->
-
-    <!-- wp:buttons {"layout":{"type":"flex","justifyContent":"center"}} -->
-    <div class="wp-block-buttons">
-        <!-- wp:button {"style":{"border":{"radius":"var:custom|border|radius"}}} -->
-        <div class="wp-block-button"><a class="wp-block-button__link wp-element-button" style="border-radius:var(--wp--custom--border--radius)"><?php echo esc_html_x( 'Start Now →', 'CTA button', 'rivoframe' ); ?></a></div>
-        <!-- /wp:button -->
-    </div>
-    <!-- /wp:buttons -->
-
-    </div>
-    <!-- /wp:group -->
-
-</div>
+<!-- wp:button {"textColor":"on-primary","className":"is-style-outline"} -->
+<div class="wp-block-button is-style-outline"><a class="wp-block-button__link has-on-primary-color has-text-color wp-element-button" href="#"><?php echo esc_html_x( 'Talk to us', 'CTA secondary button', 'rivoframe' ); ?></a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --></div>
 <!-- /wp:group -->

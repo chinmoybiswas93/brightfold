@@ -980,7 +980,7 @@ p.demo_store a {
 
 /* The trail is quieter than the eyebrow it borrows its type from: 11px / 500
    rather than 12px / 600.
-   
+
    Only the weight is settled here. The *size* has to come from the block's
    own `fontSize` attribute in `templates/single-product.html`: the block
    declares `"fontSize": {"default": "small"}`, so it always renders

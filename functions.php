@@ -431,6 +431,26 @@ function rivoframe_register_pattern_categories() {
 add_action( 'init', 'rivoframe_register_pattern_categories' );
 
 /**
+ * Show the landing page only when the front page lists the latest posts.
+ *
+ * `templates/front-page.html` is a sample landing page. When a site sets a
+ * static front page under Settings → Reading, that page's own content must
+ * show instead, so the front-page template is skipped and WordPress falls
+ * through to the page template.
+ *
+ * @param string[] $templates Template candidates for the front page.
+ * @return string[] Filtered candidates.
+ */
+function rivoframe_front_page_template_hierarchy( $templates ) {
+    if ( 'page' === get_option( 'show_on_front' ) ) {
+        return array();
+    }
+
+    return $templates;
+}
+add_filter( 'frontpage_template_hierarchy', 'rivoframe_front_page_template_hierarchy' );
+
+/**
  * Allow plugins to register additional custom templates.
  *
  * Merges entries supplied through the `rivoframe_custom_templates` filter into

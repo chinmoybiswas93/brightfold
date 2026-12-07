@@ -3,8 +3,8 @@
  * Title: Team Members
  * Slug: rivoframe/team-members
  * Categories: rivoframe, rivoframe-cards
- * Keywords: team, people, staff, about, members
- * Description: A four-column grid of team members with photo placeholders, names, and roles.
+ * Keywords: team, people, staff, members, about
+ * Description: Four team cards with large initials, name, role, a short bio and social links.
  *
  * @package RivoFrame
  */
@@ -13,99 +13,126 @@ if ( ! defined( 'ABSPATH' ) ) {
     exit;
 }
 ?>
+<!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|80","bottom":"var:preset|spacing|80","left":"var:preset|spacing|50","right":"var:preset|spacing|50"},"margin":{"top":"0","bottom":"0"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignfull" style="margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--80);padding-right:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--80);padding-left:var(--wp--preset--spacing--50)"><!-- wp:group {"align":"wide","style":{"spacing":{"blockGap":"var:preset|spacing|70"}},"layout":{"type":"default"}} -->
+<div class="wp-block-group alignwide"><!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"layout":{"type":"constrained","contentSize":"680px"}} -->
+<div class="wp-block-group"><!-- wp:paragraph {"className":"is-style-pill","style":{"typography":{"textAlign":"center"}}} -->
+<p class="has-text-align-center is-style-pill"><?php echo esc_html_x( 'Our team', 'Team eyebrow', 'rivoframe' ); ?></p>
+<!-- /wp:paragraph -->
 
-<!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|70","bottom":"var:preset|spacing|70","left":"var:preset|spacing|50","right":"var:preset|spacing|50"}}},"layout":{"type":"constrained"}} -->
-<div class="wp-block-group alignfull" style="padding-top:var(--wp--preset--spacing--70);padding-right:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--70);padding-left:var(--wp--preset--spacing--50)">
-    <!-- wp:group {"align":"wide","layout":{"type":"default"}} -->
-    <div class="wp-block-group alignwide">
+<!-- wp:heading {"style":{"typography":{"textAlign":"center"}}} -->
+<h2 class="wp-block-heading has-text-align-center"><?php echo esc_html_x( 'The people behind the work', 'Team heading', 'rivoframe' ); ?></h2>
+<!-- /wp:heading -->
 
-    <!-- wp:heading {"textAlign":"center","style":{"spacing":{"margin":{"bottom":"var:preset|spacing|20"}}}} -->
-    <h2 class="wp-block-heading has-text-align-center" style="margin-bottom:var(--wp--preset--spacing--20)"><?php echo esc_html_x( 'Meet the team', 'Team heading', 'rivoframe' ); ?></h2>
-    <!-- /wp:heading -->
+<!-- wp:paragraph {"style":{"typography":{"textAlign":"center"}},"textColor":"foreground-light","fontSize":"large"} -->
+<p class="has-text-align-center has-foreground-light-color has-text-color has-large-font-size"><?php echo esc_html_x( 'A small, senior team. You will know everyone on your project by name.', 'Team description', 'rivoframe' ); ?></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
 
-    <!-- wp:paragraph {"align":"center","style":{"spacing":{"margin":{"bottom":"var:preset|spacing|60"}}},"textColor":"foreground-light"} -->
-    <p class="has-text-align-center has-foreground-light-color has-text-color" style="margin-bottom:var(--wp--preset--spacing--60)"><?php echo esc_html_x( 'The people behind the work.', 'Team description', 'rivoframe' ); ?></p>
-    <!-- /wp:paragraph -->
+<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|40"}},"layout":{"type":"grid","columnCount":4,"minimumColumnWidth":"14rem"}} -->
+<div class="wp-block-group"><!-- wp:group {"className":"is-style-card","style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"layout":{"type":"default"}} -->
+<div class="wp-block-group is-style-card"><!-- wp:paragraph {"className":"rivoframe-avatar is-xl","backgroundColor":"primary","textColor":"on-primary"} -->
+<p class="rivoframe-avatar is-xl has-on-primary-color has-primary-background-color has-text-color has-background"><?php echo esc_html_x( 'RD', 'Avatar initials', 'rivoframe' ); ?></p>
+<!-- /wp:paragraph -->
 
-    <!-- wp:columns {"style":{"spacing":{"blockGap":{"left":"var:preset|spacing|40"}}}} -->
-    <div class="wp-block-columns">
+<!-- wp:group {"style":{"spacing":{"blockGap":"2px"}},"layout":{"type":"flex","orientation":"vertical"}} -->
+<div class="wp-block-group"><!-- wp:heading {"level":3,"fontSize":"large"} -->
+<h3 class="wp-block-heading has-large-font-size"><?php echo esc_html_x( 'Rosa Delgado', 'Team member name', 'rivoframe' ); ?></h3>
+<!-- /wp:heading -->
 
-        <!-- wp:column -->
-        <div class="wp-block-column">
-            <!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|20"}},"layout":{"type":"default"}} -->
-            <div class="wp-block-group">
-                <!-- wp:image {"aspectRatio":"1","scale":"cover","sizeSlug":"large","style":{"border":{"radius":"var:custom|border|radius"}}} -->
-                <figure class="wp-block-image size-large has-custom-border"><img alt="" style="border-radius:var(--wp--custom--border--radius);aspect-ratio:1;object-fit:cover"/></figure>
-                <!-- /wp:image -->
-                <!-- wp:heading {"level":3,"fontSize":"large","style":{"spacing":{"margin":{"top":"var:preset|spacing|30","bottom":"0"}}}} -->
-                <h3 class="wp-block-heading has-large-font-size" style="margin-top:var(--wp--preset--spacing--30);margin-bottom:0"><?php echo esc_html_x( 'Rosa Delgado', 'Team member name', 'rivoframe' ); ?></h3>
-                <!-- /wp:heading -->
-                <!-- wp:paragraph {"style":{"spacing":{"margin":{"top":"0"}}},"textColor":"foreground-light","fontSize":"small"} -->
-                <p class="has-foreground-light-color has-text-color has-small-font-size" style="margin-top:0"><?php echo esc_html_x( 'Creative Director', 'Team member role', 'rivoframe' ); ?></p>
-                <!-- /wp:paragraph -->
-            </div>
-            <!-- /wp:group -->
-        </div>
-        <!-- /wp:column -->
+<!-- wp:paragraph {"style":{"typography":{"fontWeight":"600"}},"textColor":"primary","fontSize":"small"} -->
+<p class="has-primary-color has-text-color has-small-font-size" style="font-weight:600"><?php echo esc_html_x( 'Creative Director', 'Team member role', 'rivoframe' ); ?></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
 
-        <!-- wp:column -->
-        <div class="wp-block-column">
-            <!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|20"}},"layout":{"type":"default"}} -->
-            <div class="wp-block-group">
-                <!-- wp:image {"aspectRatio":"1","scale":"cover","sizeSlug":"large","style":{"border":{"radius":"var:custom|border|radius"}}} -->
-                <figure class="wp-block-image size-large has-custom-border"><img alt="" style="border-radius:var(--wp--custom--border--radius);aspect-ratio:1;object-fit:cover"/></figure>
-                <!-- /wp:image -->
-                <!-- wp:heading {"level":3,"fontSize":"large","style":{"spacing":{"margin":{"top":"var:preset|spacing|30","bottom":"0"}}}} -->
-                <h3 class="wp-block-heading has-large-font-size" style="margin-top:var(--wp--preset--spacing--30);margin-bottom:0"><?php echo esc_html_x( 'Kwame Boateng', 'Team member name', 'rivoframe' ); ?></h3>
-                <!-- /wp:heading -->
-                <!-- wp:paragraph {"style":{"spacing":{"margin":{"top":"0"}}},"textColor":"foreground-light","fontSize":"small"} -->
-                <p class="has-foreground-light-color has-text-color has-small-font-size" style="margin-top:0"><?php echo esc_html_x( 'Lead Engineer', 'Team member role', 'rivoframe' ); ?></p>
-                <!-- /wp:paragraph -->
-            </div>
-            <!-- /wp:group -->
-        </div>
-        <!-- /wp:column -->
+<!-- wp:paragraph {"textColor":"foreground-light","fontSize":"small"} -->
+<p class="has-foreground-light-color has-text-color has-small-font-size"><?php echo esc_html_x( 'Leads brand and visual design, and keeps every project on its story.', 'Team member bio', 'rivoframe' ); ?></p>
+<!-- /wp:paragraph -->
 
-        <!-- wp:column -->
-        <div class="wp-block-column">
-            <!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|20"}},"layout":{"type":"default"}} -->
-            <div class="wp-block-group">
-                <!-- wp:image {"aspectRatio":"1","scale":"cover","sizeSlug":"large","style":{"border":{"radius":"var:custom|border|radius"}}} -->
-                <figure class="wp-block-image size-large has-custom-border"><img alt="" style="border-radius:var(--wp--custom--border--radius);aspect-ratio:1;object-fit:cover"/></figure>
-                <!-- /wp:image -->
-                <!-- wp:heading {"level":3,"fontSize":"large","style":{"spacing":{"margin":{"top":"var:preset|spacing|30","bottom":"0"}}}} -->
-                <h3 class="wp-block-heading has-large-font-size" style="margin-top:var(--wp--preset--spacing--30);margin-bottom:0"><?php echo esc_html_x( 'Marta Kowalczyk', 'Team member name', 'rivoframe' ); ?></h3>
-                <!-- /wp:heading -->
-                <!-- wp:paragraph {"style":{"spacing":{"margin":{"top":"0"}}},"textColor":"foreground-light","fontSize":"small"} -->
-                <p class="has-foreground-light-color has-text-color has-small-font-size" style="margin-top:0"><?php echo esc_html_x( 'Content Strategist', 'Team member role', 'rivoframe' ); ?></p>
-                <!-- /wp:paragraph -->
-            </div>
-            <!-- /wp:group -->
-        </div>
-        <!-- /wp:column -->
+<!-- wp:social-links {"iconColor":"foreground-light","iconColorValue":"#3a4f66","size":"has-small-icon-size","className":"is-style-logos-only","style":{"spacing":{"blockGap":{"left":"var:preset|spacing|30"}}}} -->
+<ul class="wp-block-social-links has-small-icon-size has-icon-color is-style-logos-only"><!-- wp:social-link {"url":"#","service":"linkedin"} /-->
 
-        <!-- wp:column -->
-        <div class="wp-block-column">
-            <!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|20"}},"layout":{"type":"default"}} -->
-            <div class="wp-block-group">
-                <!-- wp:image {"aspectRatio":"1","scale":"cover","sizeSlug":"large","style":{"border":{"radius":"var:custom|border|radius"}}} -->
-                <figure class="wp-block-image size-large has-custom-border"><img alt="" style="border-radius:var(--wp--custom--border--radius);aspect-ratio:1;object-fit:cover"/></figure>
-                <!-- /wp:image -->
-                <!-- wp:heading {"level":3,"fontSize":"large","style":{"spacing":{"margin":{"top":"var:preset|spacing|30","bottom":"0"}}}} -->
-                <h3 class="wp-block-heading has-large-font-size" style="margin-top:var(--wp--preset--spacing--30);margin-bottom:0"><?php echo esc_html_x( 'Tobias Lindqvist', 'Team member name', 'rivoframe' ); ?></h3>
-                <!-- /wp:heading -->
-                <!-- wp:paragraph {"style":{"spacing":{"margin":{"top":"0"}}},"textColor":"foreground-light","fontSize":"small"} -->
-                <p class="has-foreground-light-color has-text-color has-small-font-size" style="margin-top:0"><?php echo esc_html_x( 'Support Lead', 'Team member role', 'rivoframe' ); ?></p>
-                <!-- /wp:paragraph -->
-            </div>
-            <!-- /wp:group -->
-        </div>
-        <!-- /wp:column -->
+<!-- wp:social-link {"url":"#","service":"x"} /--></ul>
+<!-- /wp:social-links --></div>
+<!-- /wp:group -->
 
-    </div>
-    <!-- /wp:columns -->
+<!-- wp:group {"className":"is-style-card","style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"layout":{"type":"default"}} -->
+<div class="wp-block-group is-style-card"><!-- wp:paragraph {"className":"rivoframe-avatar is-xl","backgroundColor":"secondary","textColor":"on-primary"} -->
+<p class="rivoframe-avatar is-xl has-on-primary-color has-secondary-background-color has-text-color has-background"><?php echo esc_html_x( 'KB', 'Avatar initials', 'rivoframe' ); ?></p>
+<!-- /wp:paragraph -->
 
-    </div>
-    <!-- /wp:group -->
-</div>
+<!-- wp:group {"style":{"spacing":{"blockGap":"2px"}},"layout":{"type":"flex","orientation":"vertical"}} -->
+<div class="wp-block-group"><!-- wp:heading {"level":3,"fontSize":"large"} -->
+<h3 class="wp-block-heading has-large-font-size"><?php echo esc_html_x( 'Kwame Boateng', 'Team member name', 'rivoframe' ); ?></h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"style":{"typography":{"fontWeight":"600"}},"textColor":"primary","fontSize":"small"} -->
+<p class="has-primary-color has-text-color has-small-font-size" style="font-weight:600"><?php echo esc_html_x( 'Lead Engineer', 'Team member role', 'rivoframe' ); ?></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:paragraph {"textColor":"foreground-light","fontSize":"small"} -->
+<p class="has-foreground-light-color has-text-color has-small-font-size"><?php echo esc_html_x( 'Builds fast, accessible sites and looks after performance.', 'Team member bio', 'rivoframe' ); ?></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:social-links {"iconColor":"foreground-light","iconColorValue":"#3a4f66","size":"has-small-icon-size","className":"is-style-logos-only","style":{"spacing":{"blockGap":{"left":"var:preset|spacing|30"}}}} -->
+<ul class="wp-block-social-links has-small-icon-size has-icon-color is-style-logos-only"><!-- wp:social-link {"url":"#","service":"linkedin"} /-->
+
+<!-- wp:social-link {"url":"#","service":"x"} /--></ul>
+<!-- /wp:social-links --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"is-style-card","style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"layout":{"type":"default"}} -->
+<div class="wp-block-group is-style-card"><!-- wp:paragraph {"className":"rivoframe-avatar is-xl","backgroundColor":"ink","textColor":"on-ink"} -->
+<p class="rivoframe-avatar is-xl has-on-ink-color has-ink-background-color has-text-color has-background"><?php echo esc_html_x( 'MK', 'Avatar initials', 'rivoframe' ); ?></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:group {"style":{"spacing":{"blockGap":"2px"}},"layout":{"type":"flex","orientation":"vertical"}} -->
+<div class="wp-block-group"><!-- wp:heading {"level":3,"fontSize":"large"} -->
+<h3 class="wp-block-heading has-large-font-size"><?php echo esc_html_x( 'Marta Kowalczyk', 'Team member name', 'rivoframe' ); ?></h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"style":{"typography":{"fontWeight":"600"}},"textColor":"primary","fontSize":"small"} -->
+<p class="has-primary-color has-text-color has-small-font-size" style="font-weight:600"><?php echo esc_html_x( 'Content Strategist', 'Team member role', 'rivoframe' ); ?></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:paragraph {"textColor":"foreground-light","fontSize":"small"} -->
+<p class="has-foreground-light-color has-text-color has-small-font-size"><?php echo esc_html_x( 'Shapes the words and structure so visitors find what they need.', 'Team member bio', 'rivoframe' ); ?></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:social-links {"iconColor":"foreground-light","iconColorValue":"#3a4f66","size":"has-small-icon-size","className":"is-style-logos-only","style":{"spacing":{"blockGap":{"left":"var:preset|spacing|30"}}}} -->
+<ul class="wp-block-social-links has-small-icon-size has-icon-color is-style-logos-only"><!-- wp:social-link {"url":"#","service":"linkedin"} /-->
+
+<!-- wp:social-link {"url":"#","service":"x"} /--></ul>
+<!-- /wp:social-links --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"is-style-card","style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"layout":{"type":"default"}} -->
+<div class="wp-block-group is-style-card"><!-- wp:paragraph {"className":"rivoframe-avatar is-xl","backgroundColor":"primary-dark","textColor":"on-primary"} -->
+<p class="rivoframe-avatar is-xl has-on-primary-color has-primary-dark-background-color has-text-color has-background"><?php echo esc_html_x( 'TL', 'Avatar initials', 'rivoframe' ); ?></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:group {"style":{"spacing":{"blockGap":"2px"}},"layout":{"type":"flex","orientation":"vertical"}} -->
+<div class="wp-block-group"><!-- wp:heading {"level":3,"fontSize":"large"} -->
+<h3 class="wp-block-heading has-large-font-size"><?php echo esc_html_x( 'Tobias Lindqvist', 'Team member name', 'rivoframe' ); ?></h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"style":{"typography":{"fontWeight":"600"}},"textColor":"primary","fontSize":"small"} -->
+<p class="has-primary-color has-text-color has-small-font-size" style="font-weight:600"><?php echo esc_html_x( 'Support Lead', 'Team member role', 'rivoframe' ); ?></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:paragraph {"textColor":"foreground-light","fontSize":"small"} -->
+<p class="has-foreground-light-color has-text-color has-small-font-size"><?php echo esc_html_x( 'Answers questions and keeps client sites healthy after launch.', 'Team member bio', 'rivoframe' ); ?></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:social-links {"iconColor":"foreground-light","iconColorValue":"#3a4f66","size":"has-small-icon-size","className":"is-style-logos-only","style":{"spacing":{"blockGap":{"left":"var:preset|spacing|30"}}}} -->
+<ul class="wp-block-social-links has-small-icon-size has-icon-color is-style-logos-only"><!-- wp:social-link {"url":"#","service":"linkedin"} /-->
+
+<!-- wp:social-link {"url":"#","service":"x"} /--></ul>
+<!-- /wp:social-links --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --></div>
 <!-- /wp:group -->

@@ -12,32 +12,24 @@ if ( ! defined( 'ABSPATH' ) ) {
     exit;
 }
 ?>
-<!-- wp:heading {"textAlign":"center","level":1,"fontSize":"xxx-large"} -->
-<h1 class="wp-block-heading has-text-align-center has-xxx-large-font-size">404</h1>
-<!-- /wp:heading -->
-
-<!-- wp:heading {"textAlign":"center","level":2,"style":{"spacing":{"margin":{"bottom":"var:preset|spacing|30"}}},"textColor":"foreground-light","fontSize":"x-large"} -->
-<h2 class="wp-block-heading has-text-align-center has-foreground-light-color has-text-color has-x-large-font-size" style="margin-bottom:var(--wp--preset--spacing--30)"><?php esc_html_e( 'Page not found', 'rivoframe' ); ?></h2>
-<!-- /wp:heading -->
-
-<!-- wp:paragraph {"align":"center","textColor":"foreground-light"} -->
-<p class="has-text-align-center has-foreground-light-color has-text-color"><?php esc_html_e( 'The page you are looking for does not exist or has been moved. Try searching below.', 'rivoframe' ); ?></p>
+<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|40"}},"layout":{"type":"constrained","contentSize":"620px"}} -->
+<div class="wp-block-group"><!-- wp:paragraph {"className":"is-style-pill","style":{"typography":{"textAlign":"center"}}} -->
+<p class="has-text-align-center is-style-pill"><?php echo esc_html_x( 'Error 404', '404 eyebrow', 'rivoframe' ); ?></p>
 <!-- /wp:paragraph -->
 
-<!-- wp:spacer {"height":"var:preset|spacing|40"} -->
-<div style="height:var(--wp--preset--spacing--40)" aria-hidden="true" class="wp-block-spacer"></div>
-<!-- /wp:spacer -->
+<!-- wp:heading {"level":1,"style":{"typography":{"textAlign":"center","fontWeight":"800","letterSpacing":"-0.03em"}},"fontSize":"huge"} -->
+<h1 class="wp-block-heading has-text-align-center has-huge-font-size" style="font-weight:800;letter-spacing:-0.03em"><?php echo esc_html_x( 'We can’t find that page', '404 heading', 'rivoframe' ); ?></h1>
+<!-- /wp:heading -->
 
-<!-- wp:search {"showLabel":false,"placeholder":"<?php echo esc_attr__( 'Search this site…', 'rivoframe' ); ?>","width":50,"widthUnit":"%","buttonUseIcon":true,"align":"center"} /-->
+<!-- wp:paragraph {"style":{"typography":{"textAlign":"center"}},"textColor":"foreground-light","fontSize":"large"} -->
+<p class="has-text-align-center has-foreground-light-color has-text-color has-large-font-size"><?php echo esc_html_x( 'The page may have moved, or the link may be mistyped. Search the site or head back to the home page.', '404 description', 'rivoframe' ); ?></p>
+<!-- /wp:paragraph -->
 
-<!-- wp:spacer {"height":"var:preset|spacing|50"} -->
-<div style="height:var(--wp--preset--spacing--50)" aria-hidden="true" class="wp-block-spacer"></div>
-<!-- /wp:spacer -->
+<!-- wp:search {"label":"<?php echo esc_attr_x( 'Search', 'Search form label', 'rivoframe' ); ?>","showLabel":false,"placeholder":"<?php echo esc_attr_x( 'Search this site…', '404 search placeholder', 'rivoframe' ); ?>","buttonText":"<?php echo esc_attr_x( 'Search', 'Search form button', 'rivoframe' ); ?>","buttonUseIcon":true,"style":{"spacing":{"margin":{"top":"var:preset|spacing|20"}}}} /-->
 
-<!-- wp:buttons {"layout":{"type":"flex","justifyContent":"center"}} -->
-<div class="wp-block-buttons">
-    <!-- wp:button -->
-    <div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="<?php echo esc_url( home_url( '/' ) ); ?>"><?php esc_html_e( '← Back to Home', 'rivoframe' ); ?></a></div>
-    <!-- /wp:button -->
-</div>
-<!-- /wp:buttons -->
+<!-- wp:buttons {"style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"layout":{"type":"flex","justifyContent":"center"}} -->
+<div class="wp-block-buttons"><!-- wp:button -->
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="<?php echo esc_url( home_url( '/' ) ); ?>"><?php echo esc_html_x( 'Back to home', '404 button', 'rivoframe' ); ?></a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons --></div>
+<!-- /wp:group -->

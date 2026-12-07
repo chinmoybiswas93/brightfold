@@ -123,9 +123,9 @@ header .wp-block-search__button svg,
     display: flex;
     flex-direction: column;
     justify-content: center;
-    min-height: 150px;
-    padding-top: var(--wp--preset--spacing--40);
-    padding-bottom: var(--wp--preset--spacing--40);
+    min-height: 0;
+    padding-top: var(--wp--preset--spacing--80);
+    padding-bottom: var(--wp--preset--spacing--60);
 }
 
 /* Branding: a compact emblem-and-wordmark lockup. The logo block has an
@@ -319,4 +319,185 @@ video {
 .wp-block-breadcrumbs li {
     min-width: 0;
     overflow-wrap: anywhere;
+}
+
+/* Design helpers for the pattern library.
+ *
+ * Only what theme.json cannot express: a pill that shrinks to its text,
+ * tabular figures for statistics, the overlapping avatar stack, and a gentle
+ * lift on linked cards. Motion is dropped for users who ask for less. */
+.is-style-pill {
+    width: fit-content;
+}
+
+:where(.is-layout-flow, .is-layout-flex) > .is-style-pill.has-text-align-center {
+    margin-inline: auto;
+}
+
+.rivoframe-stat {
+    font-variant-numeric: tabular-nums;
+}
+
+.rivoframe-avatar-stack > .rivoframe-avatar + .rivoframe-avatar {
+    margin-inline-start: -12px;
+}
+
+.rivoframe-avatar-stack > .rivoframe-avatar {
+    border: 3px solid var(--wp--preset--color--background);
+}
+
+.is-style-card {
+    transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.is-style-card:has(a:hover, a:focus-visible) {
+    transform: translateY(-3px);
+    box-shadow: var(--wp--preset--shadow--lifted);
+}
+
+/* The framed offset shadow falls outside the image box; keep it clear of the
+   columns beside it on narrow screens. */
+@media (max-width: 781px) {
+    .is-style-framed img {
+        box-shadow: 10px 10px 0 0 var(--wp--preset--color--primary-soft);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .is-style-card {
+        transition: none;
+    }
+    .is-style-card:has(a:hover, a:focus-visible) {
+        transform: none;
+    }
+}
+
+/* A hairline keeps the pill visible on tinted and gradient bands. */
+.is-style-pill {
+    box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--wp--preset--color--primary) 22%, transparent);
+}
+
+.rivoframe-avatar.is-xl {
+    width: 72px;
+    height: 72px;
+    font-size: var(--wp--preset--font-size--large);
+}
+
+.rivoframe-avatar-stack.is-on-ink > .rivoframe-avatar {
+    border-color: var(--wp--preset--color--ink);
+}
+
+/* Plain link lists in the footer columns. */
+.is-style-rivoframe-plain {
+    list-style: none;
+    margin: 0;
+    padding-inline-start: 0;
+}
+
+.is-style-rivoframe-plain li + li {
+    margin-block-start: var(--wp--preset--spacing--20);
+}
+
+.is-style-rivoframe-plain a,
+.wp-block-template-part p a {
+    color: var(--wp--preset--color--foreground-light);
+}
+
+.is-style-rivoframe-plain a:hover,
+.wp-block-template-part p a:hover {
+    color: var(--wp--preset--color--primary);
+}
+
+/* FAQ accordion: each question is a bordered row with a roomy toggle. */
+.rivoframe-faq .wp-block-accordion-item {
+    border: 1px solid var(--wp--preset--color--line);
+    border-radius: var(--wp--custom--radius--card);
+    background: var(--wp--preset--color--background);
+    padding: 0 var(--wp--preset--spacing--40);
+}
+
+.rivoframe-faq .wp-block-accordion-item + .wp-block-accordion-item {
+    margin-block-start: var(--wp--preset--spacing--30);
+}
+
+.rivoframe-faq .wp-block-accordion-heading {
+    margin: 0;
+    font-size: var(--wp--preset--font-size--medium);
+    letter-spacing: normal;
+}
+
+.rivoframe-faq .wp-block-accordion-heading__toggle {
+    padding-block: var(--wp--preset--spacing--40);
+    color: var(--wp--preset--color--foreground);
+    font-weight: 600;
+}
+
+.rivoframe-faq .wp-block-accordion-heading__toggle-icon {
+    color: var(--wp--preset--color--primary);
+    font-size: 1.25em;
+}
+
+.rivoframe-faq .wp-block-accordion-panel {
+    padding-block-end: var(--wp--preset--spacing--40);
+}
+
+/* The header button hides on small screens, where the overlay menu takes over. */
+@media (max-width: 599px) {
+    .wp-block-template-part .rivoframe-header-cta,
+    header .rivoframe-header-cta {
+        display: none;
+    }
+}
+
+/* Icon badges sit on white when the section itself is tinted. */
+.has-primary-soft-background-color .is-style-badge svg,
+.is-style-section-tinted .is-style-badge svg {
+    background-color: var(--wp--preset--color--background);
+}
+
+.rivoframe-avatar-stack > .rivoframe-avatar.is-small {
+    width: 32px;
+    height: 32px;
+    border-width: 2px;
+}
+
+/* On dark bands the frame reads as a tint of the brand colour. */
+.has-ink-background-color .is-style-framed img {
+    box-shadow: 18px 18px 0 0 color-mix(in srgb, var(--wp--preset--color--primary) 45%, transparent);
+}
+
+/* Post cards in a grid share the row height. */
+.wp-block-post-template.is-layout-grid > li > .is-style-card {
+    height: 100%;
+    box-sizing: border-box;
+}
+
+/* Balanced line breaks keep short headings from leaving a lone last word. */
+h1, h2, h3,
+.wp-block-post-title {
+    text-wrap: balance;
+}
+
+p {
+    text-wrap: pretty;
+}
+
+/* Single post header: everything on one centred axis. */
+.rivoframe-post-header {
+    text-align: center;
+}
+
+.rivoframe-post-header .wp-block-breadcrumbs ol {
+    justify-content: center;
+}
+
+/* Comments: the text column may shrink, and deep threads indent less on
+   small screens so ten levels of replies still fit. */
+.wp-block-comment-template .is-layout-flex > .is-vertical {
+    flex: 1 1 0;
+    min-width: 0;
+}
+
+.wp-block-comment-template ol {
+    padding-inline-start: clamp(0.5rem, 3vw, 2rem);
 }

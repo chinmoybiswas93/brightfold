@@ -4,11 +4,11 @@
  * Slug: rivoframe/page-home-startup
  * Categories: rivoframe-pages
  * Keywords: home, startup, saas, product, landing
- * Description: A startup home page: hero with stats, features, plan comparison, FAQ and a call to action.
  * Block Types: core/post-content
  * Post Types: page
  * Viewport Width: 1400
  * Template Types: front-page, home
+ * Description: A product home page: dark hero with figures, client logos, features, how it works, pricing, questions and a call to action.
  *
  * @package RivoFrame
  */
@@ -19,9 +19,13 @@ if ( ! defined( 'ABSPATH' ) ) {
 ?>
 <!-- wp:pattern {"slug":"rivoframe/hero-stats"} /-->
 
+<!-- wp:pattern {"slug":"rivoframe/logo-strip"} /-->
+
 <!-- wp:pattern {"slug":"rivoframe/card-grid"} /-->
 
-<!-- wp:pattern {"slug":"rivoframe/pricing-comparison"} /-->
+<!-- wp:pattern {"slug":"rivoframe/features-alternating"} /-->
+
+<!-- wp:pattern {"slug":"rivoframe/pricing"} /-->
 
 <!-- wp:pattern {"slug":"rivoframe/faq"} /-->
 
