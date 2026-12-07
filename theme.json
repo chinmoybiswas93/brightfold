@@ -56,7 +56,7 @@
                     "name": "Surface"
                 },
                 {
-                    "slug": "border",
+                    "slug": "line",
                     "color": "#e1e8ed",
                     "name": "Border"
                 }
@@ -437,7 +437,7 @@
                     "width": "0 0 1px 0"
                 },
                 "color": {
-                    "text": "var(--wp--preset--color--border)"
+                    "text": "var(--wp--preset--color--line)"
                 },
                 "variations": {
                     "wide": {

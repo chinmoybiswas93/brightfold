@@ -32,8 +32,8 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 		<!-- wp:column -->
 		<div class="wp-block-column">
-			<!-- wp:group {"style":{"spacing":{"padding":{"top":"var:preset|spacing|50","bottom":"var:preset|spacing|50","left":"var:preset|spacing|40","right":"var:preset|spacing|40"},"blockGap":"var:preset|spacing|30"},"border":{"radius":"var:custom|border|radius","width":"1px"}},"borderColor":"border","layout":{"type":"constrained"}} -->
-			<div class="wp-block-group has-border-color has-border-border-color" style="border-width:1px;border-radius:var(--wp--custom--border--radius);padding-top:var(--wp--preset--spacing--50);padding-right:var(--wp--preset--spacing--40);padding-bottom:var(--wp--preset--spacing--50);padding-left:var(--wp--preset--spacing--40)">
+			<!-- wp:group {"style":{"spacing":{"padding":{"top":"var:preset|spacing|50","bottom":"var:preset|spacing|50","left":"var:preset|spacing|40","right":"var:preset|spacing|40"},"blockGap":"var:preset|spacing|30"},"border":{"radius":"var:custom|border|radius","width":"1px"}},"borderColor":"line","layout":{"type":"constrained"}} -->
+			<div class="wp-block-group has-border-color has-line-border-color" style="border-width:1px;border-radius:var(--wp--custom--border--radius);padding-top:var(--wp--preset--spacing--50);padding-right:var(--wp--preset--spacing--40);padding-bottom:var(--wp--preset--spacing--50);padding-left:var(--wp--preset--spacing--40)">
 				<!-- wp:heading {"level":3,"textAlign":"center","fontSize":"large"} -->
 				<h3 class="wp-block-heading has-text-align-center has-large-font-size"><?php echo esc_html_x( 'Starter', 'Pricing plan name', 'rivoframe' ); ?></h3>
 				<!-- /wp:heading -->
@@ -83,8 +83,8 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 		<!-- wp:column -->
 		<div class="wp-block-column">
-			<!-- wp:group {"style":{"spacing":{"padding":{"top":"var:preset|spacing|50","bottom":"var:preset|spacing|50","left":"var:preset|spacing|40","right":"var:preset|spacing|40"},"blockGap":"var:preset|spacing|30"},"border":{"radius":"var:custom|border|radius","width":"1px"}},"borderColor":"border","layout":{"type":"constrained"}} -->
-			<div class="wp-block-group has-border-color has-border-border-color" style="border-width:1px;border-radius:var(--wp--custom--border--radius);padding-top:var(--wp--preset--spacing--50);padding-right:var(--wp--preset--spacing--40);padding-bottom:var(--wp--preset--spacing--50);padding-left:var(--wp--preset--spacing--40)">
+			<!-- wp:group {"style":{"spacing":{"padding":{"top":"var:preset|spacing|50","bottom":"var:preset|spacing|50","left":"var:preset|spacing|40","right":"var:preset|spacing|40"},"blockGap":"var:preset|spacing|30"},"border":{"radius":"var:custom|border|radius","width":"1px"}},"borderColor":"line","layout":{"type":"constrained"}} -->
+			<div class="wp-block-group has-border-color has-line-border-color" style="border-width:1px;border-radius:var(--wp--custom--border--radius);padding-top:var(--wp--preset--spacing--50);padding-right:var(--wp--preset--spacing--40);padding-bottom:var(--wp--preset--spacing--50);padding-left:var(--wp--preset--spacing--40)">
 				<!-- wp:heading {"level":3,"textAlign":"center","fontSize":"large"} -->
 				<h3 class="wp-block-heading has-text-align-center has-large-font-size"><?php echo esc_html_x( 'Business', 'Pricing plan name', 'rivoframe' ); ?></h3>
 				<!-- /wp:heading -->

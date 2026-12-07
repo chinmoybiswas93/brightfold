@@ -31,7 +31,7 @@
     --wc-highligh-text: var(--wp--preset--color--foreground);
     --wc-content-bg: var(--wp--preset--color--background);
     --wc-subtext: var(--wp--preset--color--foreground-light);
-    --wc-form-border-color: var(--wp--preset--color--border);
+    --wc-form-border-color: var(--wp--preset--color--line);
     --wc-form-border-radius: var(--wp--custom--border--radius);
     --wc-form-border-width: 1px;
 
@@ -46,7 +46,7 @@
     /* RivoFrame-local Woo tokens. */
     --rivoframe-wc-gap: var(--wp--preset--spacing--40);
     --rivoframe-wc-radius: var(--wp--custom--border--radius);
-    --rivoframe-wc-border: 1px solid var(--wp--preset--color--border);
+    --rivoframe-wc-border: 1px solid var(--wp--preset--color--line);
 
     /* Used height of .woocommerce form .form-row input.input-text (section 4):
        7px padding top and bottom, 1px border top and bottom, medium/1.5 text
@@ -79,7 +79,7 @@
 
 .woocommerce .star-rating::before {
     content: "sssss";
-    color: var(--wp--preset--color--border);
+    color: var(--wp--preset--color--line);
     float: inline-start;
     top: 0;
     inset-inline-start: 0;
@@ -477,7 +477,7 @@ p.demo_store a {
 .woocommerce form fieldset {
     margin: 0 0 var(--wp--preset--spacing--40);
     padding: 24px 30px 30px;
-    border: 1px dashed var(--wp--preset--color--border);
+    border: 1px dashed var(--wp--preset--color--line);
     border-radius: var(--rivoframe-wc-radius);
 }
 
@@ -941,7 +941,7 @@ p.demo_store a {
 .woocommerce-account .woocommerce-Address {
     margin-bottom: 0;
     padding: 24px 30px 30px;
-    border: 1px dashed var(--wp--preset--color--border);
+    border: 1px dashed var(--wp--preset--color--line);
     border-radius: var(--rivoframe-wc-radius);
 }
 
@@ -1998,7 +1998,7 @@ html body .wp-block-woocommerce-product-details.is-style-minimal
 .wc-block-components-form .wc-block-components-textarea.wc-block-components-textarea,
 .wc-block-components-form .wc-blocks-components-select__select.wc-blocks-components-select__select,
 .wc-block-components-address-form .wc-block-components-text-input.wc-block-components-text-input input {
-    border-color: var(--wp--preset--color--border);
+    border-color: var(--wp--preset--color--line);
 }
 
 .wc-block-components-form .wc-block-components-text-input.wc-block-components-text-input input:focus,
@@ -2277,7 +2277,7 @@ html body .wp-block-woocommerce-product-details.is-style-minimal
 .wp-block-query-pagination-previous {
     gap: 8px;
     padding: 0 17px;
-    border-color: var(--wp--preset--color--border);
+    border-color: var(--wp--preset--color--line);
     font-size: var(--wp--preset--font-size--x-small);
     text-transform: uppercase;
     white-space: nowrap;
@@ -2579,7 +2579,7 @@ html body .wp-block-woocommerce-product-details.is-style-minimal
 
     --wc-product-filter-checkbox-list-label-element: var(--wp--preset--color--foreground-light);
     --wc-product-filter-checkbox-list-option-element: var(--wp--preset--color--background);
-    --wc-product-filter-checkbox-list-option-element-border: var(--wp--preset--color--border);
+    --wc-product-filter-checkbox-list-option-element-border: var(--wp--preset--color--line);
     --wc-product-filter-checkbox-list-option-element-selected: var(--wp--preset--color--background);
 
     --wc-product-filter-price-slider: var(--wp--preset--color--primary);
@@ -2587,7 +2587,7 @@ html body .wp-block-woocommerce-product-details.is-style-minimal
     --wc-product-filter-price-slider-handle-border: var(--wp--preset--color--primary);
 
     --wc-product-filter-removable-chips-background: var(--wp--preset--color--surface);
-    --wc-product-filter-removable-chips-border: var(--wp--preset--color--border);
+    --wc-product-filter-removable-chips-border: var(--wp--preset--color--line);
     --wc-product-filter-removable-chips-text: var(--wp--preset--color--foreground-light);
 
     color: var(--wp--preset--color--foreground);

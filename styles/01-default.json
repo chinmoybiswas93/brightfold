@@ -16,7 +16,7 @@
                 { "slug": "background", "color": "#ffffff", "name": "Background" },
                 { "slug": "background-alt", "color": "#fafbfc", "name": "Background Alt" },
                 { "slug": "surface", "color": "#f2f5f7", "name": "Surface" },
-                { "slug": "border", "color": "#e1e8ed", "name": "Border" }
+                { "slug": "line", "color": "#e1e8ed", "name": "Border" }
             ]
         }
     }
