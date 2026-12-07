@@ -9,12 +9,15 @@ functions.php      theme setup, style enqueue, pattern categories, custom-templa
 style.css           theme metadata header (name, version, text domain) — not for styling
 theme.json           design tokens: colors, typography, spacing, template parts, custom template titles
 parts/                template parts: header (3 variants), navigation-overlay, sidebar, footer
-templates/            full-page block templates (index, home, page, single, archive, search, 404, blank, no-title)
-patterns/*.php         reusable content sections, PHP files with a block-pattern header comment
+templates/            block templates (index, home, page, single, archive, search, 404, two no-title page templates, 8 Woo)
+patterns/*.php         sections; page-*.php full pages (category rivoframe-pages); hidden-*.php translatable template text
 styles/*.json          style variations — global palettes/typography, plus section & block variations
-assets/css/theme.css   small supplementary CSS for things theme.json can't express (mobile nav, skip link)
-assets/css/woocommerce.css  Woo styling; loaded only when WooCommerce is active
+assets/css/theme.css   CSS theme.json can't express: mobile nav, skip link, .rivoframe-avatar, content-safety (pre/iframe/caption overflow)
+assets/css/woocommerce.css  Woo styling; loaded only on store screens or where a woocommerce/ block renders
 assets/fonts/          self-hosted Inter variable woff2 + its OFL licence
+assets/images/         CC0 photos for patterns, referenced via get_template_directory_uri()
+languages/             rivoframe.pot (regenerate with wp i18n make-pot, excluding context, bin, dist)
+bin/build-zip.sh       release zip to dist/, honours .distignore
 ```
 
 ## How it fits together
@@ -79,12 +82,19 @@ Presentation-only support, entirely inert without the plugin. See the exception 
 - **The out-of-stock badge is the `woocommerce/product-stock-indicator` block**, nested inside `woocommerce/product-image` (its `ancestor` is `product-template`, which permits any depth). `ProductImage::render_anchor()` wraps inner blocks in an absolutely-positioned `__inner-container`, which is what puts the badge over the image. The block renders its wrapper *unconditionally*, so §17 hides the base class and shows only the `--out-of-stock` variant; backorder stays hidden. The wording is Woo's own "Out of stock" (the short "Sold Out" filter was removed for v1 — see `context/woo-roadmap.md`).
 - **The single-product related-products block is the core `woocommerce-blocks/related-products` pattern, referenced directly.** Its cards used to collapse to roughly one character wide, with titles running vertically. The cause was **this theme's own CSS**, not the template: section 15 set `display: flex` on `.wc-block-product-template > li.wc-block-product` to give cards equal heights. The theme's own cards wrap their fields in a `.wp-block-group`, so that group became the single flex child and the rule worked by accident. Core patterns have **no wrapper group** — their fields are direct children of the `<li>` — so a row-direction flex laid image, title, price and button out side by side. Section 15 now sets `flex-direction: column` explicitly, which is correct for both card shapes. Anything that puts a product grid on the page without the theme's own card markup depends on this.
 
+- **`woocommerce.css` loads only where it is used.** The handle is *registered* on `init` (a block theme renders its template before `wp_head`, so `wp_enqueue_scripts` is too late), then enqueued from `rivoframe_enqueue_styles()` on `is_woocommerce() || is_cart() || is_checkout() || is_account_page()`, and from a `render_block` filter the first time any `woocommerce/` block renders (a product block on the home page). The editor gets it whenever Woo is active.
+- **Grid product images get real `sizes`.** `rivoframe_product_image_sizes()` on `render_block_woocommerce/product-image` rewrites `sizes` with `WP_HTML_Tag_Processor` when `isDescendentOfQueryLoop` is set, so the browser picks the ~600w candidate.
+
 ## Page-header band: two width traps
 
 Both were hit during the redesign and both are easy to reintroduce:
 
 - **The band's sibling content wrapper must itself be `align:wide`.** A plain constrained group inside `main` is capped at `contentSize` (800px), so an `alignwide` child inside it computes `max-width: 1200px` against an 800px parent and still renders 800. The wrappers therefore carry `align:wide` *and* declare their own `contentSize: 800px` / `wideSize: 1200px`, so body text stays at a readable measure while grids and toolbars reach the full 1200.
 - **`woocommerce-blocktheme.css` caps `.wp-block-post-title` at 1000px** on account, cart, checkout and order-received pages. Inside the band that centres the title on a narrower axis than the breadcrumb beside it. Section 6 of `woocommerce.css` releases it — to `var(--wp--style--global--wide-size)`, **not** to `none`: that selector outranks the constrained-layout rule supplying the 1200px cap, so `none` sends the title to the full viewport instead of realigning it. Note that `select2.css` is a *separate* handle and still loads — section 13 re-skins it and must not redeclare `position`/`display`/`left`.
+
+## Page layouts
+
+`patterns/page-*.php` declare `Block Types: core/post-content`, `Post Types: page`, `Viewport Width: 1400` (home layouts add `Template Types: front-page, home`), so WordPress offers them in the new-page pattern modal. Each is a list of `wp:pattern` references to section patterns, so section fixes propagate; inline markup only where no section exists (contact columns, process steps, and each page's own heading band).
 
 ## Explicitly not present
 
