@@ -373,14 +373,6 @@
                     "fontSize": "var(--wp--preset--font-size--medium)"
                 }
             },
-            "paragraph": {
-                "spacing": {
-                    "margin": {
-                        "top": "10px",
-                        "bottom": "10px"
-                    }
-                }
-            },
             "link": {
                 "color": {
                     "text": "var(--wp--preset--color--primary)"
