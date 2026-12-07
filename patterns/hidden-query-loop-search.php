@@ -22,7 +22,7 @@ if ( ! defined( 'ABSPATH' ) ) {
         <!-- wp:group {"style":{"spacing":{"padding":{"top":"var:preset|spacing|40","bottom":"var:preset|spacing|40"}},"border":{"bottom":{"color":"var:preset|color|border","width":"1px"}}},"layout":{"type":"constrained"}} -->
         <div class="wp-block-group" style="border-bottom-color:var(--wp--preset--color--border);border-bottom-width:1px;padding-top:var(--wp--preset--spacing--40);padding-bottom:var(--wp--preset--spacing--40)">
 
-            <!-- wp:post-title {"level":3,"isLink":true,"fontSize":"x-large","style":{"spacing":{"margin":{"top":"0","bottom":"0"}}}} /-->
+            <!-- wp:post-title {"level":2,"isLink":true,"fontSize":"x-large","style":{"spacing":{"margin":{"top":"0","bottom":"0"}}}} /-->
 
             <!-- wp:group {"layout":{"type":"flex","flexWrap":"nowrap"},"style":{"spacing":{"blockGap":"var:preset|spacing|20"}}} -->
             <div class="wp-block-group">

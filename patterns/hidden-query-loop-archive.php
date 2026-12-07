@@ -31,7 +31,7 @@ if ( ! defined( 'ABSPATH' ) ) {
             </div>
             <!-- /wp:group -->
 
-            <!-- wp:post-title {"level":3,"isLink":true,"fontSize":"x-large","style":{"spacing":{"margin":{"top":"0","bottom":"0"}}}} /-->
+            <!-- wp:post-title {"level":2,"isLink":true,"fontSize":"x-large","style":{"spacing":{"margin":{"top":"0","bottom":"0"}}}} /-->
 
             <!-- wp:post-excerpt {"moreText":"<?php echo esc_attr__( 'Read more →', 'rivoframe' ); ?>","excerptLength":20,"style":{"typography":{"fontSize":"var:preset|font-size|small"}},"textColor":"foreground-light"} /-->
 

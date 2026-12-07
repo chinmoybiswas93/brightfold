@@ -323,7 +323,9 @@ function rivoframe_woocommerce_setup() {
     add_filter(
         'woocommerce_breadcrumb_defaults',
         static function ( $defaults ) {
-            $defaults['delimiter'] = ' <span class="rivoframe-breadcrumb-sep" aria-hidden="true">&rsaquo;</span> ';
+            // The chevron points along the reading direction.
+            $chevron               = is_rtl() ? '&lsaquo;' : '&rsaquo;';
+            $defaults['delimiter'] = ' <span class="rivoframe-breadcrumb-sep" aria-hidden="true">' . $chevron . '</span> ';
 
             return $defaults;
         }
