@@ -74,8 +74,8 @@ if ( ! defined( 'ABSPATH' ) ) {
         <!-- wp:column {"verticalAlignment":"center","width":"55%"} -->
         <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:55%">
 
-            <!-- wp:paragraph {"style":{"typography":{"fontWeight":"600","textTransform":"uppercase","letterSpacing":"0.06em"},"spacing":{"margin":{"bottom":"var:preset|spacing|20"}}},"textColor":"accent","fontSize":"small"} -->
-            <p class="has-accent-color has-text-color has-small-font-size" style="margin-bottom:var(--wp--preset--spacing--20);font-weight:600;letter-spacing:0.06em;text-transform:uppercase"><?php echo esc_html_x( 'How we work', 'Hero split-image eyebrow', 'rivoframe' ); ?></p>
+            <!-- wp:paragraph {"style":{"typography":{"fontWeight":"600","textTransform":"uppercase","letterSpacing":"0.06em"},"spacing":{"margin":{"bottom":"var:preset|spacing|20"}}},"textColor":"primary","fontSize":"small"} -->
+            <p class="has-primary-color has-text-color has-small-font-size" style="margin-bottom:var(--wp--preset--spacing--20);font-weight:600;letter-spacing:0.06em;text-transform:uppercase"><?php echo esc_html_x( 'How we work', 'Hero split-image eyebrow', 'rivoframe' ); ?></p>
             <!-- /wp:paragraph -->
 
             <!-- wp:heading {"level":1,"style":{"typography":{"fontWeight":"800"},"spacing":{"margin":{"bottom":"var:preset|spacing|30"}}},"fontSize":"xxx-large"} -->

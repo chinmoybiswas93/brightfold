@@ -99,3 +99,6 @@ GNU General Public License for more details.
   Author: Spnq
   License: CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/
   Source: https://commons.wikimedia.org/wiki/File:Minimalistic_workspace_with_tablet.jpg
+
+* Screenshot: screenshot.png
+  Shows the theme with only the CC0 images listed above.

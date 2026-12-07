@@ -9,20 +9,15 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-07T11:21:37+00:00\n"
+"POT-Creation-Date: 2026-12-07T11:46:53+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: rivoframe\n"
 
 #. Theme Name of the theme
 #: style.css
-#: functions.php:396
+#: functions.php:398
 msgid "RivoFrame"
-msgstr ""
-
-#. Theme URI of the theme
-#: style.css
-msgid "https://wordpress.org/themes/rivoframe/"
 msgstr ""
 
 #. Description of the theme
@@ -40,23 +35,23 @@ msgstr ""
 msgid "https://profiles.wordpress.org/chinmoy709/"
 msgstr ""
 
-#: functions.php:403
+#: functions.php:405
 msgid "Hero Sections"
 msgstr ""
 
-#: functions.php:410
+#: functions.php:412
 msgid "Call to Action"
 msgstr ""
 
-#: functions.php:417
+#: functions.php:419
 msgid "Cards & Grids"
 msgstr ""
 
-#: functions.php:424
+#: functions.php:426
 msgid "Page Layouts"
 msgstr ""
 
-#: functions.php:425
+#: functions.php:427
 msgid "Complete page layouts built from RivoFrame sections."
 msgstr ""
 
@@ -487,7 +482,7 @@ msgstr ""
 
 #: patterns/hero-split-image.php:37
 msgctxt "Image alt text"
-msgid "Laptop on a wooden desk"
+msgid "Keyboard, drawing tablet and mouse on a wooden desk"
 msgstr ""
 
 #: patterns/hero-split-image.php:40
@@ -826,6 +821,16 @@ msgctxt "Pattern description"
 msgid "A full about page: page header, story with image, team, testimonial and a call to action. Works best with the Full width, no title template."
 msgstr ""
 
+#: patterns/page-about.php:26
+msgctxt "Page layout title"
+msgid "About us"
+msgstr ""
+
+#: patterns/page-about.php:30
+msgctxt "Page layout intro"
+msgid "We are a small team that builds calm, fast websites for people who care about the details."
+msgstr ""
+
 #: patterns/page-contact.php
 msgctxt "Pattern title"
 msgid "Contact Page"
@@ -837,71 +842,81 @@ msgid "A full contact page: page header, address, email, phone and opening hours
 msgstr ""
 
 #: patterns/page-contact.php:26
+msgctxt "Page layout title"
+msgid "Contact"
+msgstr ""
+
+#: patterns/page-contact.php:30
+msgctxt "Page layout intro"
+msgid "Questions, projects or just a hello. We would love to hear from you."
+msgstr ""
+
+#: patterns/page-contact.php:44
 msgctxt "Contact section heading"
 msgid "Get in touch"
 msgstr ""
 
-#: patterns/page-contact.php:30
+#: patterns/page-contact.php:48
 msgctxt "Contact section description"
 msgid "We usually reply within one business day."
 msgstr ""
 
-#: patterns/page-contact.php:39
+#: patterns/page-contact.php:57
 msgctxt "Contact card label"
 msgid "Address"
 msgstr ""
 
-#: patterns/page-contact.php:42
+#: patterns/page-contact.php:60
 msgctxt "Contact card title"
 msgid "Visit us"
 msgstr ""
 
-#: patterns/page-contact.php:45
+#: patterns/page-contact.php:63
 msgctxt "Contact address"
 msgid "123 Example Street, Suite 400, Springfield"
 msgstr ""
 
-#: patterns/page-contact.php:53
+#: patterns/page-contact.php:71
 msgctxt "Contact card label"
 msgid "Email"
 msgstr ""
 
-#: patterns/page-contact.php:56
+#: patterns/page-contact.php:74
 msgctxt "Contact card title"
 msgid "Write to us"
 msgstr ""
 
-#: patterns/page-contact.php:59
+#: patterns/page-contact.php:77
 msgctxt "Contact email"
 msgid "hello@example.com"
 msgstr ""
 
-#: patterns/page-contact.php:67
+#: patterns/page-contact.php:85
 msgctxt "Contact card label"
 msgid "Phone"
 msgstr ""
 
-#: patterns/page-contact.php:70
+#: patterns/page-contact.php:88
 msgctxt "Contact card title"
 msgid "Call us"
 msgstr ""
 
-#: patterns/page-contact.php:73
+#: patterns/page-contact.php:91
 msgctxt "Contact phone"
 msgid "+1 (555) 010-0000"
 msgstr ""
 
-#: patterns/page-contact.php:81
+#: patterns/page-contact.php:99
 msgctxt "Contact card label"
 msgid "Hours"
 msgstr ""
 
-#: patterns/page-contact.php:84
+#: patterns/page-contact.php:102
 msgctxt "Contact card title"
 msgid "Opening hours"
 msgstr ""
 
-#: patterns/page-contact.php:87
+#: patterns/page-contact.php:105
 msgctxt "Contact hours"
 msgid "Monday to Friday, 9am to 5pm"
 msgstr ""
@@ -966,72 +981,82 @@ msgctxt "Pattern description"
 msgid "A full services page: page header, service cards, a four-step process, pricing, FAQ and a call to action. Works best with the Full width, no title template."
 msgstr ""
 
-#: patterns/page-services.php:28
+#: patterns/page-services.php:26
+msgctxt "Page layout title"
+msgid "Services"
+msgstr ""
+
+#: patterns/page-services.php:30
+msgctxt "Page layout intro"
+msgid "Strategy, design and development, shaped around what your business needs."
+msgstr ""
+
+#: patterns/page-services.php:46
 msgctxt "Process section heading"
 msgid "How we work"
 msgstr ""
 
-#: patterns/page-services.php:32
+#: patterns/page-services.php:50
 msgctxt "Process section description"
 msgid "A clear, four-step process from first call to launch."
 msgstr ""
 
-#: patterns/page-services.php:41
+#: patterns/page-services.php:59
 msgctxt "Process step number"
 msgid "01"
 msgstr ""
 
-#: patterns/page-services.php:44
+#: patterns/page-services.php:62
 msgctxt "Process step title"
 msgid "Discover"
 msgstr ""
 
-#: patterns/page-services.php:47
+#: patterns/page-services.php:65
 msgctxt "Process step description"
 msgid "We learn your goals, audience and constraints."
 msgstr ""
 
-#: patterns/page-services.php:55
+#: patterns/page-services.php:73
 msgctxt "Process step number"
 msgid "02"
 msgstr ""
 
-#: patterns/page-services.php:58
+#: patterns/page-services.php:76
 msgctxt "Process step title"
 msgid "Design"
 msgstr ""
 
-#: patterns/page-services.php:61
+#: patterns/page-services.php:79
 msgctxt "Process step description"
 msgid "We shape the structure, look and content together."
 msgstr ""
 
-#: patterns/page-services.php:69
+#: patterns/page-services.php:87
 msgctxt "Process step number"
 msgid "03"
 msgstr ""
 
-#: patterns/page-services.php:72
+#: patterns/page-services.php:90
 msgctxt "Process step title"
 msgid "Build"
 msgstr ""
 
-#: patterns/page-services.php:75
+#: patterns/page-services.php:93
 msgctxt "Process step description"
 msgid "We develop, test and refine every page."
 msgstr ""
 
-#: patterns/page-services.php:83
+#: patterns/page-services.php:101
 msgctxt "Process step number"
 msgid "04"
 msgstr ""
 
-#: patterns/page-services.php:86
+#: patterns/page-services.php:104
 msgctxt "Process step title"
 msgid "Launch"
 msgstr ""
 
-#: patterns/page-services.php:89
+#: patterns/page-services.php:107
 msgctxt "Process step description"
 msgid "We go live and keep improving with you."
 msgstr ""
