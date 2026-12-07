@@ -6,9 +6,9 @@
     "settings": {
         "color": {
             "palette": [
-                { "slug": "primary", "color": "#2872fa", "name": "Primary" },
+                { "slug": "primary", "color": "#1263f9", "name": "Primary" },
                 { "slug": "primary-light", "color": "#7aa5fb", "name": "Primary Light" },
-                { "slug": "primary-dark", "color": "#1559ed", "name": "Primary Dark" },
+                { "slug": "primary-dark", "color": "#0b4ccf", "name": "Primary Dark" },
                 { "slug": "secondary", "color": "#0f766e", "name": "Secondary" },
                 { "slug": "accent", "color": "#f59e0b", "name": "Accent" },
                 { "slug": "foreground", "color": "#192a3d", "name": "Foreground" },

@@ -4,6 +4,14 @@
     "slug": "midnight",
     "title": "Midnight",
     "settings": {
+        "custom": {
+            "status": {
+                "success": "#4ade80",
+                "error": "#f87171",
+                "warning": "#fbbf24",
+                "info": "#7aa2f7"
+            }
+        },
         "color": {
             "palette": [
                 { "slug": "primary", "color": "#7aa2f7", "name": "Primary" },

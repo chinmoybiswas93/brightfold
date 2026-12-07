@@ -5,7 +5,13 @@
  * Categories: rivoframe, rivoframe-hero, featured
  * Keywords: hero, banner, header, intro
  * Description: A full-width hero section with heading, description, and call-to-action buttons.
+ *
+ * @package RivoFrame
  */
+
+if ( ! defined( 'ABSPATH' ) ) {
+    exit;
+}
 ?>
 
 <!-- wp:cover {"overlayColor":"primary","isUserOverlayColor":true,"minHeight":500,"align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|80","bottom":"var:preset|spacing|80","left":"var:preset|spacing|50","right":"var:preset|spacing|50"}}}} -->

@@ -10,7 +10,7 @@ if ( ! defined( 'ABSPATH' ) ) {
     exit;
 }
 
-define( 'RIVOFRAME_VERSION', '1.3.0' );
+define( 'RIVOFRAME_VERSION', '1.0.0' );
 define( 'RIVOFRAME_DIR', get_template_directory() );
 define( 'RIVOFRAME_URI', get_template_directory_uri() );
 
@@ -21,8 +21,14 @@ function rivoframe_setup() {
     // Add support for block styles.
     add_theme_support( 'wp-block-styles' );
 
-    // Enqueue editor styles (theme.css includes p/heading margin overrides).
-    add_editor_style( array( 'style.css', 'assets/css/theme.css', 'assets/css/woocommerce.css' ) );
+    // Enqueue editor styles. The WooCommerce sheet joins them only when Woo is active.
+    $editor_styles = array( 'style.css', 'assets/css/theme.css' );
+
+    if ( class_exists( 'WooCommerce' ) ) {
+        $editor_styles[] = 'assets/css/woocommerce.css';
+    }
+
+    add_editor_style( $editor_styles );
 
     // Add support for responsive embeds.
     add_theme_support( 'responsive-embeds' );
@@ -119,125 +125,6 @@ function rivoframe_enqueue_styles() {
     }
 }
 add_action( 'wp_enqueue_scripts', 'rivoframe_enqueue_styles' );
-
-/**
- * Enqueue theme scripts. WooCommerce-only, and each script is a no-op on
- * pages without its target markup, so no further page-type gating is done.
- */
-function rivoframe_enqueue_scripts() {
-    if ( ! class_exists( 'WooCommerce' ) ) {
-        return;
-    }
-
-    if ( file_exists( RIVOFRAME_DIR . '/assets/js/product-button-cart.js' ) ) {
-        wp_enqueue_script(
-            'rivoframe-product-button-cart',
-            RIVOFRAME_URI . '/assets/js/product-button-cart.js',
-            array(),
-            rivoframe_asset_version( '/assets/js/product-button-cart.js' ),
-            true
-        );
-    }
-
-    if ( file_exists( RIVOFRAME_DIR . '/assets/js/quantity-stepper.js' ) ) {
-        wp_enqueue_script(
-            'rivoframe-quantity-stepper',
-            RIVOFRAME_URI . '/assets/js/quantity-stepper.js',
-            array(),
-            rivoframe_asset_version( '/assets/js/quantity-stepper.js' ),
-            true
-        );
-    }
-
-    if ( is_product() && file_exists( RIVOFRAME_DIR . '/assets/js/single-add-to-cart.js' ) ) {
-        wp_enqueue_script(
-            'rivoframe-single-add-to-cart',
-            RIVOFRAME_URI . '/assets/js/single-add-to-cart.js',
-            array(),
-            rivoframe_asset_version( '/assets/js/single-add-to-cart.js' ),
-            true
-        );
-
-        wp_localize_script(
-            'rivoframe-single-add-to-cart',
-            'rivoframeSingleAddToCart',
-            array(
-                'cartUrl'      => wc_get_cart_url(),
-                'viewCartText' => __( 'View cart', 'woocommerce' ),
-            )
-        );
-    }
-}
-add_action( 'wp_enqueue_scripts', 'rivoframe_enqueue_scripts' );
-
-/**
- * AJAX-ify the single-product add-to-cart form.
- *
- * `woocommerce/add-to-cart-form` (used by `templates/single-product.html`) is
- * a thin wrapper around the classic `form.cart` markup — WooCommerce never
- * ships an ajax handler for that form itself (only for loop "Add to cart"
- * buttons, and only when the "Enable AJAX add to cart buttons on archives"
- * option is on), so submitting it always does a full page reload.
- *
- * `assets/js/single-add-to-cart.js` intercepts that submit and re-POSTs the
- * form to its own action URL with `rivoframe_add_to_cart=yes` appended. This
- * hooks in early enough (`template_redirect`, priority 0) to run after
- * WooCommerce's own `wc_add_to_cart_action()` (hooked on `wp_loaded`, so it
- * has already processed the request and updated the cart) but before Woo
- * renders the resulting page — it suppresses the post-add redirect and the
- * page render, and reports success/failure as JSON instead so the front end
- * never reloads.
- */
-function rivoframe_ajax_add_to_cart() {
-    if ( ! isset( $_REQUEST['rivoframe_add_to_cart'] ) ) {
-        return;
-    }
-
-    add_filter( 'woocommerce_add_to_cart_redirect', '__return_false' );
-
-    add_action(
-        'template_redirect',
-        function () {
-            ob_start();
-            wc_print_notices();
-            $notices = ob_get_clean();
-
-            wp_send_json(
-                array(
-                    'success' => false === strpos( $notices, 'woocommerce-error' ),
-                )
-            );
-        },
-        0
-    );
-}
-if ( class_exists( 'WooCommerce' ) ) {
-    add_action( 'init', 'rivoframe_ajax_add_to_cart' );
-}
-
-/**
- * Shorten the out-of-stock wording used by the stock indicator block.
- *
- * The archive renders the indicator as a badge over the product image, where
- * "Out of stock" is too long for the 55px box. Filtering the text rather than
- * hard-coding it in CSS keeps the string translatable and keeps it in the
- * accessibility tree.
- *
- * @param string     $text    Availability text.
- * @param WC_Product $product Product object.
- * @return string
- */
-function rivoframe_availability_text( $text, $product ) {
-    if ( ! $product->is_in_stock() ) {
-        return __( 'Sold Out', 'rivoframe' );
-    }
-
-    return $text;
-}
-
-if ( class_exists( 'WooCommerce' ) ) {
-    add_filter( 'woocommerce_get_availability_text', 'rivoframe_availability_text', 10, 2 );
-}
 
 /**
  * Add the category eyebrow to legacy product-grid cards.
@@ -350,18 +237,6 @@ function rivoframe_woocommerce_setup() {
     add_filter( 'woocommerce_enqueue_styles', '__return_empty_array' );
 
     /*
-     * Stop WooCommerce auto-inserting its Mini Cart and Customer Account blocks
-     * into the header template part via the Block Hooks API.
-     *
-     * Both are hooked at priority 9 on `hooked_block_types`. Returning null from
-     * the per-block `hooked_block_{$type}` filter makes core skip them
-     * (see wp-includes/blocks.php), which is narrower than unhooking the
-     * registration: it suppresses only the automatic insertion, so a Mini Cart
-     * the site owner places by hand still works.
-     *
-     * Priority 20 runs after WooCommerce's own attribute filter at 10.
-     */
-    /*
      * Use a chevron between breadcrumb crumbs instead of Woo's slash.
      *
      * `woocommerce_breadcrumb_defaults` supplies the delimiter to both the
@@ -378,28 +253,20 @@ function rivoframe_woocommerce_setup() {
         }
     );
 
+    /*
+     * Stop WooCommerce auto-inserting its Mini Cart and Customer Account blocks
+     * into the header template part via the Block Hooks API.
+     *
+     * Both are hooked at priority 9 on `hooked_block_types`. Returning null from
+     * the per-block `hooked_block_{$type}` filter makes core skip them
+     * (see wp-includes/blocks.php), which is narrower than unhooking the
+     * registration: it suppresses only the automatic insertion, so a Mini Cart
+     * the site owner places by hand still works.
+     *
+     * Priority 20 runs after WooCommerce's own attribute filter at 10.
+     */
     add_filter( 'hooked_block_woocommerce/mini-cart', '__return_null', 20 );
     add_filter( 'hooked_block_woocommerce/customer-account', '__return_null', 20 );
-
-    /*
-     * Keep the My Account page title as "My account" on every account screen.
-     *
-     * WooCommerce filters `the_title` with `wc_page_endpoint_title()`, which
-     * rewrites the page title to the endpoint label — "Orders", "Account
-     * details", "Addresses". The reference design keeps the page's own title on
-     * all of them and lets the highlighted sidebar row carry the "where am I"
-     * signal instead, so the endpoint filter is removed.
-     *
-     * `wp` runs after WooCommerce has registered the filter in its own
-     * `init`-time template setup. This affects `the_title` only; the browser
-     * tab title comes from `document_title_parts` and is untouched.
-     */
-    add_action(
-        'wp',
-        static function () {
-            remove_filter( 'the_title', 'wc_page_endpoint_title' );
-        }
-    );
 }
 add_action( 'after_setup_theme', 'rivoframe_woocommerce_setup' );
 

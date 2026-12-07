@@ -5,7 +5,13 @@
  * Categories: rivoframe, rivoframe-cards
  * Keywords: cards, grid, features, services
  * Description: A three-column grid of feature cards with icons.
+ *
+ * @package RivoFrame
  */
+
+if ( ! defined( 'ABSPATH' ) ) {
+    exit;
+}
 ?>
 
 <!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|70","bottom":"var:preset|spacing|70","left":"var:preset|spacing|50","right":"var:preset|spacing|50"}}},"layout":{"type":"constrained"}} -->

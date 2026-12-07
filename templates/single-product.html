@@ -42,8 +42,8 @@
                 <!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|20"}},"layout":{"type":"flex","orientation":"vertical"}} -->
                 <div class="wp-block-group">
                     <!-- wp:woocommerce/product-sku /-->
-                    <!-- wp:post-terms {"term":"product_cat","prefix":"Categories: ","className":"is-style-eyebrow"} /-->
-                    <!-- wp:post-terms {"term":"product_tag","prefix":"Tags: ","className":"is-style-eyebrow"} /-->
+                    <!-- wp:post-terms {"term":"product_cat","className":"is-style-eyebrow"} /-->
+                    <!-- wp:post-terms {"term":"product_tag","className":"is-style-eyebrow"} /-->
                 </div>
                 <!-- /wp:group -->
             </div>
@@ -64,9 +64,7 @@
     <!-- wp:woocommerce/product-collection {"align":"wide","queryId":1,"query":{"perPage":4,"pages":1,"offset":0,"postType":"product","order":"asc","orderBy":"title","search":"","exclude":[],"inherit":false,"taxQuery":{},"isProductCollectionBlock":true,"featured":false,"woocommerceOnSale":false,"woocommerceStockStatus":["instock","onbackorder"],"woocommerceAttributes":[],"woocommerceHandPickedProducts":[],"filterable":false,"relatedBy":{"categories":true,"tags":true}},"tagName":"div","displayLayout":{"type":"flex","columns":4,"shrinkColumns":true},"dimensions":{"widthType":"fill"},"collection":"woocommerce/product-collection/related","hideControls":["inherit"],"style":{"spacing":{"blockGap":"30px"}},"queryContextIncludes":["collection"]} -->
     <div class="wp-block-woocommerce-product-collection alignwide">
 
-        <!-- wp:heading {"level":2,"style":{"typography":{"fontSize":"20px"},"spacing":{"margin":{"top":"0","bottom":"var:preset|spacing|40"}}}} -->
-        <h2 class="wp-block-heading" style="margin-top:0;margin-bottom:var(--wp--preset--spacing--40);font-size:20px">Related products</h2>
-        <!-- /wp:heading -->
+        <!-- wp:pattern {"slug":"rivoframe/hidden-related-products-heading"} /-->
 
         <!-- wp:woocommerce/product-template -->
 

@@ -5,7 +5,13 @@
  * Categories: rivoframe, featured
  * Keywords: header, page header, title, banner
  * Description: A page header with title and optional description on a colored background.
+ *
+ * @package RivoFrame
  */
+
+if ( ! defined( 'ABSPATH' ) ) {
+    exit;
+}
 ?>
 
 <!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|70","bottom":"var:preset|spacing|70","left":"var:preset|spacing|50","right":"var:preset|spacing|50"}}},"backgroundColor":"surface","layout":{"type":"constrained"}} -->

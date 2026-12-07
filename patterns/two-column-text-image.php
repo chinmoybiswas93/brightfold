@@ -5,7 +5,13 @@
  * Categories: rivoframe, featured
  * Keywords: columns, text, image, media, about
  * Description: A two-column layout with text on one side and image placeholder on the other.
+ *
+ * @package RivoFrame
  */
+
+if ( ! defined( 'ABSPATH' ) ) {
+    exit;
+}
 ?>
 
 <!-- wp:group {"align":"wide","style":{"spacing":{"padding":{"top":"var:preset|spacing|70","bottom":"var:preset|spacing|70"}}},"layout":{"type":"default"}} -->

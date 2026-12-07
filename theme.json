@@ -7,7 +7,7 @@
             "palette": [
                 {
                     "slug": "primary",
-                    "color": "#2872fa",
+                    "color": "#1263f9",
                     "name": "Primary"
                 },
                 {
@@ -17,7 +17,7 @@
                 },
                 {
                     "slug": "primary-dark",
-                    "color": "#1559ed",
+                    "color": "#0b4ccf",
                     "name": "Primary Dark"
                 },
                 {
@@ -197,6 +197,25 @@
             },
             "border": {
                 "radius": "3px"
+            },
+            "radius": {
+                "button": "var(--wp--custom--border--radius)",
+                "input": "var(--wp--custom--border--radius)",
+                "card": "var(--wp--custom--border--radius)"
+            },
+            "shadow": {
+                "small": "0 1px 3px rgb(0 0 0 / 0.12)",
+                "medium": "0 4px 12px rgb(0 0 0 / 0.08)"
+            },
+            "status": {
+                "success": "#007518",
+                "error": "#cc1818",
+                "warning": "#b45309",
+                "info": "#1e6a9c"
+            },
+            "badge": {
+                "background": "var(--wp--preset--color--foreground)",
+                "text": "var(--wp--preset--color--background)"
             },
             "transition": "all 0.12s cubic-bezier(0.455, 0.03, 0.515, 0.955)"
         },

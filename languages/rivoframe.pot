@@ -1,0 +1,1590 @@
+# Copyright (C) 2026 Chinmoy
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: RivoFrame 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/rivoframe\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-07T07:15:15+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: rivoframe\n"
+
+#. Theme Name of the theme
+#: style.css
+#: functions.php:320
+msgid "RivoFrame"
+msgstr ""
+
+#. Theme URI of the theme
+#: style.css
+msgid "https://wordpress.org/themes/rivoframe/"
+msgstr ""
+
+#. Description of the theme
+#: style.css
+msgid "RivoFrame is a clean, modern block theme built for Full Site Editing. It ships a self-hosted Inter typeface, a fixed type scale, three style variations, section and block style variations, and a library of patterns for heroes, features, pricing, testimonials, team, FAQ and calls to action. Header and footer variants can be swapped in the Site Editor. When WooCommerce is active, RivoFrame styles the shop, product, cart, checkout and account screens from the same design tokens, so every style variation re-colours the store too. Without WooCommerce, the theme works fully on its own."
+msgstr ""
+
+#. Author of the theme
+#: style.css
+msgid "Chinmoy"
+msgstr ""
+
+#. Author URI of the theme
+#: style.css
+msgid "https://profiles.wordpress.org/chinmoy709/"
+msgstr ""
+
+#: functions.php:327
+msgid "Hero Sections"
+msgstr ""
+
+#: functions.php:334
+msgid "Call to Action"
+msgstr ""
+
+#: functions.php:341
+msgid "Cards & Grids"
+msgstr ""
+
+#: patterns/call-to-action.php
+msgctxt "Pattern title"
+msgid "Call to Action"
+msgstr ""
+
+#: patterns/call-to-action.php
+msgctxt "Pattern description"
+msgid "A centered call-to-action section with heading, text, and button."
+msgstr ""
+
+#: patterns/call-to-action.php:24
+msgctxt "CTA heading"
+msgid "Ready to Get Started?"
+msgstr ""
+
+#: patterns/call-to-action.php:28
+msgctxt "CTA description"
+msgid "Join thousands of others who have already started building with our theme. It's free, fast, and fully customizable."
+msgstr ""
+
+#: patterns/call-to-action.php:34
+msgctxt "CTA button"
+msgid "Start Now →"
+msgstr ""
+
+#: patterns/card-grid.php
+msgctxt "Pattern title"
+msgid "Card Grid"
+msgstr ""
+
+#: patterns/card-grid.php
+msgctxt "Pattern description"
+msgid "A three-column grid of feature cards with icons."
+msgstr ""
+
+#: patterns/card-grid.php:23
+msgctxt "Card grid heading"
+msgid "Features"
+msgstr ""
+
+#: patterns/card-grid.php:27
+msgctxt "Card grid description"
+msgid "Everything you need to build modern WordPress sites."
+msgstr ""
+
+#: patterns/card-grid.php:43
+msgctxt "Feature title"
+msgid "Lightning Fast"
+msgstr ""
+
+#: patterns/card-grid.php:47
+msgctxt "Feature description"
+msgid "Built with performance in mind. No unnecessary bloat, just clean and efficient code."
+msgstr ""
+
+#: patterns/card-grid.php:65
+msgctxt "Feature title"
+msgid "Fully Customizable"
+msgstr ""
+
+#: patterns/card-grid.php:69
+msgctxt "Feature description"
+msgid "Customize every aspect through the Site Editor. Colors, typography, spacing and more."
+msgstr ""
+
+#: patterns/card-grid.php:87
+msgctxt "Feature title"
+msgid "Extensible"
+msgstr ""
+
+#: patterns/card-grid.php:91
+msgctxt "Feature description"
+msgid "Easily add custom post type templates, block patterns, and more through plugins or child themes."
+msgstr ""
+
+#: patterns/cta-social-proof.php
+msgctxt "Pattern title"
+msgid "Call to Action with Social Proof"
+msgstr ""
+
+#: patterns/cta-social-proof.php
+msgctxt "Pattern description"
+msgid "A full-bleed dark call-to-action banner with an overlapping avatar stack for social proof."
+msgstr ""
+
+#: patterns/cta-social-proof.php:28
+#: patterns/cta-social-proof.php:31
+#: patterns/cta-social-proof.php:34
+#: patterns/cta-social-proof.php:37
+msgctxt "Image alt text"
+msgid "Client avatar placeholder"
+msgstr ""
+
+#: patterns/cta-social-proof.php:43
+msgctxt "CTA social proof label"
+msgid "Joined by 2,400+ builders this year"
+msgstr ""
+
+#: patterns/cta-social-proof.php:47
+msgctxt "CTA social proof heading"
+msgid "Ready to Launch Your Next Project?"
+msgstr ""
+
+#: patterns/cta-social-proof.php:51
+msgctxt "CTA social proof description"
+msgid "Get a working site in days, not months, without giving up control of your design."
+msgstr ""
+
+#: patterns/cta-social-proof.php:57
+msgctxt "CTA social proof button"
+msgid "Start Your Project"
+msgstr ""
+
+#: patterns/cta-social-proof.php:60
+msgctxt "CTA social proof button"
+msgid "See Pricing"
+msgstr ""
+
+#: patterns/faq.php
+msgctxt "Pattern title"
+msgid "FAQ"
+msgstr ""
+
+#: patterns/faq.php
+msgctxt "Pattern description"
+msgid "A list of frequently asked questions using collapsible details blocks."
+msgstr ""
+
+#: patterns/faq.php:23
+msgctxt "Sample heading content"
+msgid "Frequently asked questions"
+msgstr ""
+
+#: patterns/faq.php:27
+msgctxt "Sample paragraph content"
+msgid "Everything you need to know before getting started."
+msgstr ""
+
+#: patterns/faq.php:33
+#: patterns/faq.php:34
+msgctxt "Sample question"
+msgid "How do I get started?"
+msgstr ""
+
+#: patterns/faq.php:35
+msgctxt "Sample answer"
+msgid "Install the theme, open the Site Editor, and start replacing the placeholder content with your own. Every template and template part is editable without touching code."
+msgstr ""
+
+#: patterns/faq.php:39
+#: patterns/faq.php:40
+msgctxt "Sample question"
+msgid "Can I change the colors and fonts?"
+msgstr ""
+
+#: patterns/faq.php:41
+msgctxt "Sample answer"
+msgid "Yes. Open Appearance → Editor → Styles and pick one of the bundled style variations, or adjust the palette and typography to taste."
+msgstr ""
+
+#: patterns/faq.php:45
+#: patterns/faq.php:46
+msgctxt "Sample question"
+msgid "Does it require any plugins?"
+msgstr ""
+
+#: patterns/faq.php:47
+msgctxt "Sample answer"
+msgid "No. The theme is built entirely on core blocks and works on a clean WordPress install with no additional plugins."
+msgstr ""
+
+#: patterns/faq.php:51
+#: patterns/faq.php:52
+msgctxt "Sample question"
+msgid "How do I add a custom template?"
+msgstr ""
+
+#: patterns/faq.php:53
+msgctxt "Sample answer"
+msgid "Create the template in the Site Editor, or register one from a plugin with the rivoframe_custom_templates filter and drop the matching HTML file in the templates directory."
+msgstr ""
+
+#: patterns/footer-columns.php
+msgctxt "Pattern title"
+msgid "Footer (Columns)"
+msgstr ""
+
+#: patterns/footer-columns.php
+msgctxt "Pattern description"
+msgid "Expanded footer with a site title column, a quick links menu, social icons and a colophon row."
+msgstr ""
+
+#: patterns/footer-columns.php:31
+msgctxt "Sample footer description"
+msgid "A clean, modern WordPress block theme built for performance and extensibility."
+msgstr ""
+
+#: patterns/footer-columns.php:39
+msgctxt "Footer navigation heading"
+msgid "Quick Links"
+msgstr ""
+
+#: patterns/footer-columns.php:42
+msgctxt "Footer link label"
+msgid "Home"
+msgstr ""
+
+#: patterns/footer-columns.php:43
+msgctxt "Footer link label"
+msgid "About"
+msgstr ""
+
+#: patterns/footer-columns.php:44
+msgctxt "Footer link label"
+msgid "Blog"
+msgstr ""
+
+#: patterns/footer-columns.php:45
+msgctxt "Footer link label"
+msgid "Contact"
+msgstr ""
+
+#: patterns/footer-columns.php:53
+msgctxt "Footer social heading"
+msgid "Connect"
+msgstr ""
+
+#: patterns/footer-columns.php:76
+msgctxt "Footer colophon"
+msgid "© 2026 · Built with WordPress"
+msgstr ""
+
+#: patterns/footer-columns.php:79
+msgctxt "Footer colophon"
+msgid "Powered by RivoFrame"
+msgstr ""
+
+#: patterns/footer.php
+msgctxt "Pattern title"
+msgid "Footer"
+msgstr ""
+
+#: patterns/footer.php
+msgctxt "Pattern description"
+msgid "Slim footer bar with a single colophon line."
+msgstr ""
+
+#: patterns/footer.php:25
+msgctxt "Footer colophon"
+msgid "© 2026 · Built with WordPress · Powered by RivoFrame"
+msgstr ""
+
+#: patterns/header-centered.php
+msgctxt "Pattern title"
+msgid "Header (Centered)"
+msgstr ""
+
+#: patterns/header-centered.php
+msgctxt "Pattern description"
+msgid "A logo-led site header with the logo stacked above a centered navigation."
+msgstr ""
+
+#: patterns/header-minimal.php
+msgctxt "Pattern title"
+msgid "Header (Minimal)"
+msgstr ""
+
+#: patterns/header-minimal.php
+msgctxt "Pattern description"
+msgid "A borderless site header with a small navigation, for pages that need a quieter top edge."
+msgstr ""
+
+#: patterns/header.php
+msgctxt "Pattern title"
+msgid "Header"
+msgstr ""
+
+#: patterns/header.php
+msgctxt "Pattern description"
+msgid "Site header with the site logo and site title on the left, and navigation plus a search toggle on the right. Each identity element appears when configured."
+msgstr ""
+
+#: patterns/header.php:39
+msgctxt "Search form label"
+msgid "Search"
+msgstr ""
+
+#: patterns/header.php:39
+msgctxt "Search form placeholder"
+msgid "Search…"
+msgstr ""
+
+#: patterns/header.php:39
+msgctxt "Search form button"
+msgid "Search"
+msgstr ""
+
+#: patterns/hero-banner.php
+msgctxt "Pattern title"
+msgid "Hero Banner"
+msgstr ""
+
+#: patterns/hero-banner.php
+msgctxt "Pattern description"
+msgid "A full-width hero section with heading, description, and call-to-action buttons."
+msgstr ""
+
+#: patterns/hero-banner.php:26
+msgctxt "Hero heading"
+msgid "Build Something Amazing"
+msgstr ""
+
+#: patterns/hero-banner.php:30
+msgctxt "Hero description"
+msgid "A clean, modern WordPress block theme designed for performance and extensibility. Start building your next project with confidence."
+msgstr ""
+
+#: patterns/hero-banner.php:36
+msgctxt "Hero button"
+msgid "Get Started"
+msgstr ""
+
+#: patterns/hero-banner.php:39
+msgctxt "Hero button"
+msgid "Learn More"
+msgstr ""
+
+#: patterns/hero-checklist.php
+msgctxt "Pattern title"
+msgid "Hero with Checklist"
+msgstr ""
+
+#: patterns/hero-checklist.php
+msgctxt "Pattern description"
+msgid "A hero pairing a heading and checkmark benefit list with a staggered photo gallery."
+msgstr ""
+
+#: patterns/hero-checklist.php:27
+msgctxt "Hero checklist heading"
+msgid "Everything You Need, Nothing You Don’t"
+msgstr ""
+
+#: patterns/hero-checklist.php:31
+msgctxt "Hero checklist description"
+msgid "RivoFrame handles the fundamentals so your team can spend its time on the parts of the site that actually matter."
+msgstr ""
+
+#: patterns/hero-checklist.php:35
+msgctxt "Hero checklist item"
+msgid "Ready-made patterns for every common section"
+msgstr ""
+
+#: patterns/hero-checklist.php:35
+msgctxt "Hero checklist item"
+msgid "No plugin lock-in or CPT dependencies"
+msgstr ""
+
+#: patterns/hero-checklist.php:35
+msgctxt "Hero checklist item"
+msgid "Accessible, semantic markup by default"
+msgstr ""
+
+#: patterns/hero-checklist.php:41
+msgctxt "Hero checklist button"
+msgid "Explore Patterns"
+msgstr ""
+
+#: patterns/hero-checklist.php:47
+msgctxt "Hero checklist trust line"
+msgid "Trusted by 300+ teams who switched this year"
+msgstr ""
+
+#: patterns/hero-checklist.php:66
+msgctxt "Image alt text"
+msgid "Client working on laptop photo placeholder"
+msgstr ""
+
+#: patterns/hero-checklist.php:76
+msgctxt "Gallery caption name"
+msgid "Noor Farah"
+msgstr ""
+
+#: patterns/hero-checklist.php:95
+msgctxt "Image alt text"
+msgid "Client reviewing site design photo placeholder"
+msgstr ""
+
+#: patterns/hero-checklist.php:105
+msgctxt "Gallery caption name"
+msgid "Elias Novak"
+msgstr ""
+
+#: patterns/hero-split-image.php
+msgctxt "Pattern title"
+msgid "Hero with Split Image Collage"
+msgstr ""
+
+#: patterns/hero-split-image.php
+msgctxt "Pattern description"
+msgid "A light hero with an offset photo collage on one side and heading, description, and inline stats on the other."
+msgstr ""
+
+#: patterns/hero-split-image.php:37
+msgctxt "Image alt text"
+msgid "Studio collage photo placeholder"
+msgstr ""
+
+#: patterns/hero-split-image.php:40
+msgctxt "Image alt text"
+msgid "Team workspace photo placeholder"
+msgstr ""
+
+#: patterns/hero-split-image.php:55
+msgctxt "Image alt text"
+msgid "Product detail photo placeholder"
+msgstr ""
+
+#: patterns/hero-split-image.php:58
+msgctxt "Image alt text"
+msgid "Client meeting photo placeholder"
+msgstr ""
+
+#: patterns/hero-split-image.php:78
+msgctxt "Hero split-image eyebrow"
+msgid "How we work"
+msgstr ""
+
+#: patterns/hero-split-image.php:82
+msgctxt "Hero split-image heading"
+msgid "A Studio Built Around Your Workflow"
+msgstr ""
+
+#: patterns/hero-split-image.php:86
+msgctxt "Hero split-image description"
+msgid "From first sketch to shipped site, every step happens in one place — no handoffs, no lost context, no surprises."
+msgstr ""
+
+#: patterns/hero-split-image.php:95
+msgctxt "Inline stat number"
+msgid "12"
+msgstr ""
+
+#: patterns/hero-split-image.php:98
+msgctxt "Inline stat label"
+msgid "Years of practice"
+msgstr ""
+
+#: patterns/hero-split-image.php:106
+msgctxt "Inline stat number"
+msgid "96%"
+msgstr ""
+
+#: patterns/hero-split-image.php:109
+msgctxt "Inline stat label"
+msgid "Client retention"
+msgstr ""
+
+#: patterns/hero-split-image.php:117
+msgctxt "Inline stat number"
+msgid "180+"
+msgstr ""
+
+#: patterns/hero-split-image.php:120
+msgctxt "Inline stat label"
+msgid "Projects delivered"
+msgstr ""
+
+#: patterns/hero-split-image.php:131
+msgctxt "Hero split-image button"
+msgid "Start a Project"
+msgstr ""
+
+#: patterns/hero-stats.php
+msgctxt "Pattern title"
+msgid "Hero with Stats"
+msgstr ""
+
+#: patterns/hero-stats.php
+msgctxt "Pattern description"
+msgid "A dark full-width hero with heading, image, and a stat-counter row."
+msgstr ""
+
+#: patterns/hero-stats.php:27
+msgctxt "Hero stats eyebrow"
+msgid "Proven at scale"
+msgstr ""
+
+#: patterns/hero-stats.php:31
+msgctxt "Hero stats heading"
+msgid "Numbers That Speak for Themselves"
+msgstr ""
+
+#: patterns/hero-stats.php:35
+msgctxt "Hero stats description"
+msgid "Teams of every size trust RivoFrame to ship faster and keep their site running smoothly long after launch."
+msgstr ""
+
+#: patterns/hero-stats.php:41
+msgctxt "Hero stats button"
+msgid "See Case Studies"
+msgstr ""
+
+#: patterns/hero-stats.php:44
+msgctxt "Hero stats button"
+msgid "Contact Sales"
+msgstr ""
+
+#: patterns/hero-stats.php:57
+msgctxt "Image alt text"
+msgid "Hero section image placeholder"
+msgstr ""
+
+#: patterns/hero-stats.php:73
+msgctxt "Stat number"
+msgid "320+"
+msgstr ""
+
+#: patterns/hero-stats.php:76
+msgctxt "Stat label"
+msgid "Sites launched"
+msgstr ""
+
+#: patterns/hero-stats.php:84
+msgctxt "Stat number"
+msgid "99.9%"
+msgstr ""
+
+#: patterns/hero-stats.php:87
+msgctxt "Stat label"
+msgid "Uptime average"
+msgstr ""
+
+#: patterns/hero-stats.php:95
+msgctxt "Stat number"
+msgid "18k"
+msgstr ""
+
+#: patterns/hero-stats.php:98
+msgctxt "Stat label"
+msgid "Active editors"
+msgstr ""
+
+#: patterns/hero-stats.php:106
+msgctxt "Stat number"
+msgid "40+"
+msgstr ""
+
+#: patterns/hero-stats.php:109
+msgctxt "Stat label"
+msgid "Countries served"
+msgstr ""
+
+#: patterns/hidden-404.php
+msgctxt "Pattern title"
+msgid "404 content"
+msgstr ""
+
+#: patterns/hidden-404.php
+msgctxt "Pattern description"
+msgid "Content of the page-not-found template."
+msgstr ""
+
+#: patterns/hidden-404.php:20
+msgid "Page not found"
+msgstr ""
+
+#: patterns/hidden-404.php:24
+msgid "The page you are looking for does not exist or has been moved. Try searching below."
+msgstr ""
+
+#: patterns/hidden-404.php:31
+msgid "Search this site…"
+msgstr ""
+
+#: patterns/hidden-404.php:40
+msgid "← Back to Home"
+msgstr ""
+
+#: patterns/hidden-blog-heading.php
+msgctxt "Pattern title"
+msgid "Blog heading"
+msgstr ""
+
+#: patterns/hidden-blog-heading.php
+msgctxt "Pattern description"
+msgid "Page title shown above the posts page."
+msgstr ""
+
+#: patterns/hidden-blog-heading.php:16
+msgid "Blog"
+msgstr ""
+
+#: patterns/hidden-no-products.php
+msgctxt "Pattern title"
+msgid "No products found"
+msgstr ""
+
+#: patterns/hidden-no-products.php
+msgctxt "Pattern description"
+msgid "Message shown when a product archive has no products."
+msgstr ""
+
+#: patterns/hidden-no-products.php:16
+msgid "No products were found matching your selection."
+msgstr ""
+
+#: patterns/hidden-query-loop-archive.php
+msgctxt "Pattern title"
+msgid "Archive query loop"
+msgstr ""
+
+#: patterns/hidden-query-loop-archive.php
+msgctxt "Pattern description"
+msgid "Post grid with a result count, used by the archive template."
+msgstr ""
+
+#: patterns/hidden-query-loop-archive.php:36
+#: patterns/hidden-query-loop-search.php:34
+#: patterns/hidden-query-loop.php:34
+msgid "Read more →"
+msgstr ""
+
+#: patterns/hidden-query-loop-archive.php:55
+msgid "No posts were found in this archive."
+msgstr ""
+
+#: patterns/hidden-query-loop-search.php
+msgctxt "Pattern title"
+msgid "Search results loop"
+msgstr ""
+
+#: patterns/hidden-query-loop-search.php
+msgctxt "Pattern description"
+msgid "Search results list used by the search template."
+msgstr ""
+
+#: patterns/hidden-query-loop-search.php:53
+msgid "No results found"
+msgstr ""
+
+#: patterns/hidden-query-loop-search.php:56
+msgid "Try a different search term or browse our latest posts."
+msgstr ""
+
+#: patterns/hidden-query-loop.php
+msgctxt "Pattern title"
+msgid "Query loop"
+msgstr ""
+
+#: patterns/hidden-query-loop.php
+msgctxt "Pattern description"
+msgid "Two-column post grid used by the index and blog templates."
+msgstr ""
+
+#: patterns/hidden-query-loop.php:53
+msgid "No posts were found."
+msgstr ""
+
+#: patterns/hidden-related-products-heading.php
+msgctxt "Pattern title"
+msgid "Related products heading"
+msgstr ""
+
+#: patterns/hidden-related-products-heading.php
+msgctxt "Pattern description"
+msgid "Heading above the related products on the single product template."
+msgstr ""
+
+#: patterns/hidden-related-products-heading.php:16
+msgid "Related products"
+msgstr ""
+
+#: patterns/hidden-sidebar.php
+msgctxt "Pattern title"
+msgid "Sidebar"
+msgstr ""
+
+#: patterns/hidden-sidebar.php
+msgctxt "Pattern description"
+msgid "Search, recent posts, categories and tags for the sidebar template part."
+msgstr ""
+
+#: patterns/hidden-sidebar.php:21
+msgid "Search"
+msgstr ""
+
+#: patterns/hidden-sidebar.php:23
+msgid "Search…"
+msgstr ""
+
+#: patterns/hidden-sidebar.php:30
+msgid "Recent Posts"
+msgstr ""
+
+#: patterns/hidden-sidebar.php:39
+msgid "Categories"
+msgstr ""
+
+#: patterns/hidden-sidebar.php:48
+msgid "Tags"
+msgstr ""
+
+#: patterns/logo-strip.php
+msgctxt "Pattern title"
+msgid "Logo Strip"
+msgstr ""
+
+#: patterns/logo-strip.php
+msgctxt "Pattern description"
+msgid "A centered row of client or partner logo placeholders with an intro line."
+msgstr ""
+
+#: patterns/logo-strip.php:23
+msgctxt "Logo strip heading"
+msgid "Trusted by teams everywhere"
+msgstr ""
+
+#: patterns/logo-strip.php:30
+msgctxt "Logo placeholder"
+msgid "Northwind"
+msgstr ""
+
+#: patterns/logo-strip.php:34
+msgctxt "Logo placeholder"
+msgid "Fieldnotes"
+msgstr ""
+
+#: patterns/logo-strip.php:38
+msgctxt "Logo placeholder"
+msgid "Litmus"
+msgstr ""
+
+#: patterns/logo-strip.php:42
+msgctxt "Logo placeholder"
+msgid "Halcyon"
+msgstr ""
+
+#: patterns/logo-strip.php:46
+msgctxt "Logo placeholder"
+msgid "Meridian"
+msgstr ""
+
+#: patterns/page-header.php
+msgctxt "Pattern title"
+msgid "Page Header"
+msgstr ""
+
+#: patterns/page-header.php
+msgctxt "Pattern description"
+msgid "A page header with title and optional description on a colored background."
+msgstr ""
+
+#: patterns/page-header.php:24
+msgctxt "Page header title"
+msgid "Page Title"
+msgstr ""
+
+#: patterns/page-header.php:28
+msgctxt "Page header description"
+msgid "A brief description or tagline for this page goes here."
+msgstr ""
+
+#: patterns/pricing-comparison.php
+msgctxt "Pattern title"
+msgid "Pricing Comparison"
+msgstr ""
+
+#: patterns/pricing-comparison.php
+msgctxt "Pattern description"
+msgid "A sidebar intro paired with stacked horizontal pricing rows, one plan highlighted."
+msgstr ""
+
+#: patterns/pricing-comparison.php:29
+msgctxt "Pricing comparison heading"
+msgid "Plans That Scale With You"
+msgstr ""
+
+#: patterns/pricing-comparison.php:33
+msgctxt "Pricing comparison description"
+msgid "Switch or cancel anytime. Every plan includes updates, backups, and access to the pattern library."
+msgstr ""
+
+#: patterns/pricing-comparison.php:39
+msgctxt "Pricing comparison button"
+msgid "Compare all features"
+msgstr ""
+
+#: patterns/pricing-comparison.php:42
+msgctxt "Pricing comparison button"
+msgid "Talk to sales"
+msgstr ""
+
+#: patterns/pricing-comparison.php:65
+msgctxt "Pricing row badge"
+msgid "Recommended"
+msgstr ""
+
+#: patterns/pricing-comparison.php:68
+msgctxt "Pricing row plan name"
+msgid "Growth"
+msgstr ""
+
+#: patterns/pricing-comparison.php:71
+msgctxt "Pricing row amount"
+msgid "$79/mo"
+msgstr ""
+
+#: patterns/pricing-comparison.php:79
+msgctxt "Pricing row feature"
+msgid "Unlimited pages"
+msgstr ""
+
+#: patterns/pricing-comparison.php:79
+msgctxt "Pricing row feature"
+msgid "Priority email support"
+msgstr ""
+
+#: patterns/pricing-comparison.php:79
+msgctxt "Pricing row feature"
+msgid "Team collaboration"
+msgstr ""
+
+#: patterns/pricing-comparison.php:89
+msgctxt "Pricing row button"
+msgid "Start Growth"
+msgstr ""
+
+#: patterns/pricing-comparison.php:111
+msgctxt "Pricing row plan name"
+msgid "Scale"
+msgstr ""
+
+#: patterns/pricing-comparison.php:114
+msgctxt "Pricing row amount"
+msgid "$149/mo"
+msgstr ""
+
+#: patterns/pricing-comparison.php:122
+msgctxt "Pricing row feature"
+msgid "Everything in Growth"
+msgstr ""
+
+#: patterns/pricing-comparison.php:122
+msgctxt "Pricing row feature"
+msgid "Dedicated onboarding"
+msgstr ""
+
+#: patterns/pricing-comparison.php:122
+msgctxt "Pricing row feature"
+msgid "Custom integrations"
+msgstr ""
+
+#: patterns/pricing-comparison.php:132
+msgctxt "Pricing row button"
+msgid "Start Scale"
+msgstr ""
+
+#: patterns/pricing.php
+msgctxt "Pattern title"
+msgid "Pricing"
+msgstr ""
+
+#: patterns/pricing.php
+msgctxt "Pattern description"
+msgid "A three-card pricing table section for pages."
+msgstr ""
+
+#: patterns/pricing.php:23
+msgctxt "Pricing heading"
+msgid "Pricing Plans"
+msgstr ""
+
+#: patterns/pricing.php:27
+msgctxt "Pricing description"
+msgid "Choose the plan that best fits your needs."
+msgstr ""
+
+#: patterns/pricing.php:38
+msgctxt "Pricing plan name"
+msgid "Starter"
+msgstr ""
+
+#: patterns/pricing.php:41
+msgctxt "Pricing amount"
+msgid "$19"
+msgstr ""
+
+#: patterns/pricing.php:44
+msgctxt "Pricing feature"
+msgid "1 project"
+msgstr ""
+
+#: patterns/pricing.php:44
+msgctxt "Pricing feature"
+msgid "Basic support"
+msgstr ""
+
+#: patterns/pricing.php:44
+msgctxt "Pricing feature"
+msgid "Community access"
+msgstr ""
+
+#: patterns/pricing.php:48
+msgctxt "Pricing button"
+msgid "Choose Starter"
+msgstr ""
+
+#: patterns/pricing.php:62
+msgctxt "Pricing badge"
+msgid "Most Popular"
+msgstr ""
+
+#: patterns/pricing.php:65
+msgctxt "Pricing plan name"
+msgid "Pro"
+msgstr ""
+
+#: patterns/pricing.php:68
+msgctxt "Pricing amount"
+msgid "$49"
+msgstr ""
+
+#: patterns/pricing.php:71
+msgctxt "Pricing feature"
+msgid "10 projects"
+msgstr ""
+
+#: patterns/pricing.php:71
+msgctxt "Pricing feature"
+msgid "Priority support"
+msgstr ""
+
+#: patterns/pricing.php:71
+msgctxt "Pricing feature"
+msgid "Advanced analytics"
+msgstr ""
+
+#: patterns/pricing.php:75
+msgctxt "Pricing button"
+msgid "Choose Pro"
+msgstr ""
+
+#: patterns/pricing.php:89
+msgctxt "Pricing plan name"
+msgid "Business"
+msgstr ""
+
+#: patterns/pricing.php:92
+msgctxt "Pricing amount"
+msgid "$99"
+msgstr ""
+
+#: patterns/pricing.php:95
+msgctxt "Pricing feature"
+msgid "Unlimited projects"
+msgstr ""
+
+#: patterns/pricing.php:95
+msgctxt "Pricing feature"
+msgid "Dedicated support"
+msgstr ""
+
+#: patterns/pricing.php:95
+msgctxt "Pricing feature"
+msgid "Custom integrations"
+msgstr ""
+
+#: patterns/pricing.php:99
+msgctxt "Pricing button"
+msgid "Choose Business"
+msgstr ""
+
+#: patterns/team-members.php
+msgctxt "Pattern title"
+msgid "Team Members"
+msgstr ""
+
+#: patterns/team-members.php
+msgctxt "Pattern description"
+msgid "A four-column grid of team members with photo placeholders, names, and roles."
+msgstr ""
+
+#: patterns/team-members.php:23
+msgctxt "Team heading"
+msgid "Meet the team"
+msgstr ""
+
+#: patterns/team-members.php:27
+msgctxt "Team description"
+msgid "The people behind the work."
+msgstr ""
+
+#: patterns/team-members.php:41
+msgctxt "Team member name"
+msgid "Rosa Delgado"
+msgstr ""
+
+#: patterns/team-members.php:44
+msgctxt "Team member role"
+msgid "Creative Director"
+msgstr ""
+
+#: patterns/team-members.php:59
+msgctxt "Team member name"
+msgid "Kwame Boateng"
+msgstr ""
+
+#: patterns/team-members.php:62
+msgctxt "Team member role"
+msgid "Lead Engineer"
+msgstr ""
+
+#: patterns/team-members.php:77
+msgctxt "Team member name"
+msgid "Marta Kowalczyk"
+msgstr ""
+
+#: patterns/team-members.php:80
+msgctxt "Team member role"
+msgid "Content Strategist"
+msgstr ""
+
+#: patterns/team-members.php:95
+msgctxt "Team member name"
+msgid "Tobias Lindqvist"
+msgstr ""
+
+#: patterns/team-members.php:98
+msgctxt "Team member role"
+msgid "Support Lead"
+msgstr ""
+
+#: patterns/testimonial-quote.php
+msgctxt "Pattern title"
+msgid "Testimonial with Portrait"
+msgstr ""
+
+#: patterns/testimonial-quote.php
+msgctxt "Pattern description"
+msgid "A large pull-quote testimonial with author attribution beside a tall portrait image."
+msgstr ""
+
+#: patterns/testimonial-quote.php:27
+msgctxt "Testimonial quote client label"
+msgid "Featured client — Northwind Studio"
+msgstr ""
+
+#: patterns/testimonial-quote.php:35
+msgctxt "Testimonial quote text"
+msgid "Switching to RivoFrame cut our build time in half. The patterns already look like a finished site — we just make it ours."
+msgstr ""
+
+#: patterns/testimonial-quote.php:41
+msgctxt "Image alt text"
+msgid "Testimonial author photo placeholder"
+msgstr ""
+
+#: patterns/testimonial-quote.php:46
+msgctxt "Testimonial quote author name"
+msgid "Halima Osei"
+msgstr ""
+
+#: patterns/testimonial-quote.php:49
+msgctxt "Testimonial quote author role"
+msgid "Founder & Creative Director"
+msgstr ""
+
+#: patterns/testimonial-quote.php:64
+msgctxt "Image alt text"
+msgid "Testimonial author portrait placeholder"
+msgstr ""
+
+#: patterns/testimonials.php
+msgctxt "Pattern title"
+msgid "Testimonials"
+msgstr ""
+
+#: patterns/testimonials.php
+msgctxt "Pattern description"
+msgid "A three-column grid of customer testimonials with names and roles."
+msgstr ""
+
+#: patterns/testimonials.php:23
+msgctxt "Testimonials heading"
+msgid "What people say"
+msgstr ""
+
+#: patterns/testimonials.php:27
+msgctxt "Testimonials description"
+msgid "Trusted by teams building on WordPress every day."
+msgstr ""
+
+#: patterns/testimonials.php:43
+msgctxt "Testimonial quote"
+msgid "Setting up the site took an afternoon instead of a week. The block patterns covered almost everything we needed out of the box."
+msgstr ""
+
+#: patterns/testimonials.php:47
+msgctxt "Testimonial author name"
+msgid "Amara Osei"
+msgstr ""
+
+#: patterns/testimonials.php:51
+msgctxt "Testimonial author role"
+msgid "Product Lead, Northwind"
+msgstr ""
+
+#: patterns/testimonials.php:69
+msgctxt "Testimonial quote"
+msgid "Our editors picked it up immediately. Nothing is hidden behind a page builder, so the Site Editor just works the way the docs say it should."
+msgstr ""
+
+#: patterns/testimonials.php:73
+msgctxt "Testimonial author name"
+msgid "Diego Marchetti"
+msgstr ""
+
+#: patterns/testimonials.php:77
+msgctxt "Testimonial author role"
+msgid "Editor, Fieldnotes Magazine"
+msgstr ""
+
+#: patterns/testimonials.php:95
+msgctxt "Testimonial quote"
+msgid "Fast, accessible, and easy to hand off to a client. The style variations mean we can rebrand a site without rewriting any CSS."
+msgstr ""
+
+#: patterns/testimonials.php:99
+msgctxt "Testimonial author name"
+msgid "Priya Raghunathan"
+msgstr ""
+
+#: patterns/testimonials.php:103
+msgctxt "Testimonial author role"
+msgid "Founder, Litmus Studio"
+msgstr ""
+
+#: patterns/two-column-text-image.php
+msgctxt "Pattern title"
+msgid "Two Column Text and Image"
+msgstr ""
+
+#: patterns/two-column-text-image.php
+msgctxt "Pattern description"
+msgid "A two-column layout with text on one side and image placeholder on the other."
+msgstr ""
+
+#: patterns/two-column-text-image.php:27
+msgctxt "Section heading"
+msgid "About Us"
+msgstr ""
+
+#: patterns/two-column-text-image.php:31
+msgctxt "About description"
+msgid "We believe in creating simple, elegant solutions that empower people to build beautiful websites. Our theme is designed with developers and content creators in mind."
+msgstr ""
+
+#: patterns/two-column-text-image.php:35
+msgctxt "About description"
+msgid "With Full Site Editing support, you have complete control over every aspect of your site design — no coding required."
+msgstr ""
+
+#: patterns/two-column-text-image.php:41
+msgctxt "Button text"
+msgid "Learn More"
+msgstr ""
+
+#: patterns/two-column-text-image.php:53
+msgctxt "Image alt text"
+msgid "About section image placeholder"
+msgstr ""
+
+#: patterns/why-choose-us.php
+msgctxt "Pattern title"
+msgid "Why Choose Us"
+msgstr ""
+
+#: patterns/why-choose-us.php
+msgctxt "Pattern description"
+msgid "A centered intro with two buttons above a dark panel of numbered benefit statements."
+msgstr ""
+
+#: patterns/why-choose-us.php:25
+msgctxt "Why choose us eyebrow"
+msgid "Why choose us"
+msgstr ""
+
+#: patterns/why-choose-us.php:31
+msgctxt "Why choose us heading"
+msgid "Reasons Teams Stay With RivoFrame"
+msgstr ""
+
+#: patterns/why-choose-us.php:35
+msgctxt "Why choose us description"
+msgid "It is not just what we build — it is how we keep showing up after launch day."
+msgstr ""
+
+#: patterns/why-choose-us.php:41
+msgctxt "Why choose us button"
+msgid "View Our Work"
+msgstr ""
+
+#: patterns/why-choose-us.php:44
+msgctxt "Why choose us button"
+msgid "Book a Call"
+msgstr ""
+
+#: patterns/why-choose-us.php:58
+msgctxt "Numbered benefit index"
+msgid "01"
+msgstr ""
+
+#: patterns/why-choose-us.php:61
+msgctxt "Numbered benefit title"
+msgid "Built to last"
+msgstr ""
+
+#: patterns/why-choose-us.php:64
+msgctxt "Numbered benefit description"
+msgid "No page builders, no bloat — just standard blocks that keep working through every WordPress update."
+msgstr ""
+
+#: patterns/why-choose-us.php:67
+#: patterns/why-choose-us.php:84
+#: patterns/why-choose-us.php:101
+msgctxt "Numbered benefit link"
+msgid "Show more →"
+msgstr ""
+
+#: patterns/why-choose-us.php:75
+msgctxt "Numbered benefit index"
+msgid "02"
+msgstr ""
+
+#: patterns/why-choose-us.php:78
+msgctxt "Numbered benefit title"
+msgid "Genuinely fast"
+msgstr ""
+
+#: patterns/why-choose-us.php:81
+msgctxt "Numbered benefit description"
+msgid "Lean markup and no render-blocking scripts mean your Core Web Vitals stay green as you grow."
+msgstr ""
+
+#: patterns/why-choose-us.php:92
+msgctxt "Numbered benefit index"
+msgid "03"
+msgstr ""
+
+#: patterns/why-choose-us.php:95
+msgctxt "Numbered benefit title"
+msgid "Always supported"
+msgstr ""
+
+#: patterns/why-choose-us.php:98
+msgctxt "Numbered benefit description"
+msgid "A real person answers every ticket, and our changelog is public so you always know what shipped."
+msgstr ""
+
+#: theme.json
+#: styles/01-default.json
+#: styles/02-forest.json
+#: styles/03-midnight.json
+msgctxt "Color name"
+msgid "Primary"
+msgstr ""
+
+#: theme.json
+#: styles/01-default.json
+#: styles/02-forest.json
+#: styles/03-midnight.json
+msgctxt "Color name"
+msgid "Primary Light"
+msgstr ""
+
+#: theme.json
+#: styles/01-default.json
+#: styles/02-forest.json
+#: styles/03-midnight.json
+msgctxt "Color name"
+msgid "Primary Dark"
+msgstr ""
+
+#: theme.json
+#: styles/01-default.json
+#: styles/02-forest.json
+#: styles/03-midnight.json
+msgctxt "Color name"
+msgid "Secondary"
+msgstr ""
+
+#: theme.json
+#: styles/01-default.json
+#: styles/02-forest.json
+#: styles/03-midnight.json
+msgctxt "Color name"
+msgid "Accent"
+msgstr ""
+
+#: theme.json
+#: styles/01-default.json
+#: styles/02-forest.json
+#: styles/03-midnight.json
+msgctxt "Color name"
+msgid "Foreground"
+msgstr ""
+
+#: theme.json
+#: styles/01-default.json
+#: styles/02-forest.json
+#: styles/03-midnight.json
+msgctxt "Color name"
+msgid "Foreground Light"
+msgstr ""
+
+#: theme.json
+#: styles/01-default.json
+#: styles/02-forest.json
+#: styles/03-midnight.json
+msgctxt "Color name"
+msgid "Background"
+msgstr ""
+
+#: theme.json
+#: styles/01-default.json
+#: styles/02-forest.json
+#: styles/03-midnight.json
+msgctxt "Color name"
+msgid "Background Alt"
+msgstr ""
+
+#: theme.json
+#: styles/01-default.json
+#: styles/02-forest.json
+#: styles/03-midnight.json
+msgctxt "Color name"
+msgid "Surface"
+msgstr ""
+
+#: theme.json
+#: styles/01-default.json
+#: styles/02-forest.json
+#: styles/03-midnight.json
+msgctxt "Color name"
+msgid "Border"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Inter"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "System Sans"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "System Serif"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "2X Small"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Extra Small"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Small"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Medium"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Extra Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "2X Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "3X Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "1"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "2"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "3"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "4"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "5"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "6"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "7"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "8"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Header"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Header (Centered)"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Header (Minimal)"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Navigation Overlay"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Sidebar"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Footer"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Content Width - No Title"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Full Width - No Title"
+msgstr ""
+
+#: styles/01-default.json
+msgctxt "Style variation name"
+msgid "Default"
+msgstr ""
+
+#: styles/02-forest.json
+msgctxt "Style variation name"
+msgid "Forest"
+msgstr ""
+
+#: styles/03-midnight.json
+msgctxt "Style variation name"
+msgid "Midnight"
+msgstr ""
+
+#: styles/blocks/display.json
+msgctxt "Style variation name"
+msgid "Display"
+msgstr ""
+
+#: styles/blocks/eyebrow.json
+msgctxt "Style variation name"
+msgid "Eyebrow"
+msgstr ""
+
+#: styles/blocks/subtitle.json
+msgctxt "Style variation name"
+msgid "Subtitle"
+msgstr ""
+
+#: styles/sections/section-1.json
+msgctxt "Style variation name"
+msgid "Section: Surface"
+msgstr ""
+
+#: styles/sections/section-2.json
+msgctxt "Style variation name"
+msgid "Section: Inverted"
+msgstr ""
+
+#: styles/sections/section-3.json
+msgctxt "Style variation name"
+msgid "Section: Outlined"
+msgstr ""
+
+#: styles/typography/heading-serif.json
+msgctxt "Style variation name"
+msgid "Serif Headings"
+msgstr ""
+
+#: styles/typography/heading-system.json
+msgctxt "Style variation name"
+msgid "System Sans"
+msgstr ""

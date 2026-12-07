@@ -181,7 +181,7 @@ header .wp-block-search__button svg,
 .skip-link:focus {
     position: fixed;
     top: 0;
-    left: 0;
+    inset-inline-start: 0;
     width: auto;
     height: auto;
     padding: 1rem 2rem;

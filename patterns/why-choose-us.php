@@ -21,8 +21,8 @@ if ( ! defined( 'ABSPATH' ) ) {
 
     <!-- wp:group {"style":{"spacing":{"margin":{"bottom":"var:preset|spacing|20"}}},"layout":{"type":"flex","justifyContent":"center"}} -->
     <div class="wp-block-group" style="margin-bottom:var(--wp--preset--spacing--20)">
-        <!-- wp:paragraph {"style":{"typography":{"fontWeight":"600","textTransform":"uppercase","letterSpacing":"0.06em"},"spacing":{"padding":{"top":"var:preset|spacing|10","bottom":"var:preset|spacing|10","left":"var:preset|spacing|30","right":"var:preset|spacing|30"}},"border":{"radius":"999px"}},"backgroundColor":"primary-light","textColor":"primary-dark","fontSize":"small"} -->
-        <p class="has-primary-dark-color has-primary-light-background-color has-text-color has-background has-small-font-size" style="border-radius:999px;padding-top:var(--wp--preset--spacing--10);padding-right:var(--wp--preset--spacing--30);padding-bottom:var(--wp--preset--spacing--10);padding-left:var(--wp--preset--spacing--30);font-weight:600;letter-spacing:0.06em;text-transform:uppercase"><?php echo esc_html_x( 'Why choose us', 'Why choose us eyebrow', 'rivoframe' ); ?></p>
+        <!-- wp:paragraph {"style":{"typography":{"fontWeight":"600","textTransform":"uppercase","letterSpacing":"0.06em"},"spacing":{"padding":{"top":"var:preset|spacing|10","bottom":"var:preset|spacing|10","left":"var:preset|spacing|30","right":"var:preset|spacing|30"}},"border":{"radius":"999px"}},"backgroundColor":"surface","textColor":"primary","fontSize":"small"} -->
+        <p class="has-primary-color has-surface-background-color has-text-color has-background has-small-font-size" style="border-radius:999px;padding-top:var(--wp--preset--spacing--10);padding-right:var(--wp--preset--spacing--30);padding-bottom:var(--wp--preset--spacing--10);padding-left:var(--wp--preset--spacing--30);font-weight:600;letter-spacing:0.06em;text-transform:uppercase"><?php echo esc_html_x( 'Why choose us', 'Why choose us eyebrow', 'rivoframe' ); ?></p>
         <!-- /wp:paragraph -->
     </div>
     <!-- /wp:group -->

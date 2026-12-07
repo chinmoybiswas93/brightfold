@@ -1,0 +1,119 @@
+/* == quantity stepper (was woocommerce.css lines 1439-1466) == */
+.woocommerce .quantity .qty-button {
+    flex: 0 0 40px;
+    width: 40px;
+    height: 100%;
+    border: 0;
+    background-color: var(--wp--preset--color--background-alt);
+    color: var(--wp--preset--color--foreground);
+    font-size: var(--wp--preset--font-size--medium);
+    line-height: 1;
+    cursor: pointer;
+}
+
+.woocommerce .quantity .qty-button--minus {
+    border-right: var(--rivoframe-wc-border);
+}
+
+.woocommerce .quantity .qty-button--plus {
+    border-left: var(--rivoframe-wc-border);
+}
+
+.woocommerce .quantity .qty-button:hover:not(:disabled) {
+    background-color: var(--wp--preset--color--background);
+}
+
+.woocommerce .quantity .qty-button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+/* == single add-to-cart loading + View cart link (lines 1485-1534) == */
+/* Loading state while assets/js/single-add-to-cart.js's fetch is in flight. */
+.woocommerce div.product form.cart button.single_add_to_cart_button.is-adding {
+    position: relative;
+    color: transparent;
+}
+
+.woocommerce div.product form.cart button.single_add_to_cart_button.is-adding::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    margin: auto;
+    width: 18px;
+    height: 18px;
+    border: 2px solid var(--wp--preset--color--background);
+    border-top-color: transparent;
+    border-radius: 50%;
+    animation: rivoframe-spin 0.6s linear infinite;
+}
+
+/* The "View cart" link assets/js/single-add-to-cart.js inserts right after
+   the button on a successful add — a secondary pill sharing the row evenly
+   with the (now half-width) "Add to cart" button. */
+/* WooCommerce's own woocommerce-blocktheme.css ships `a.added_to_cart {
+   display: block; margin-top: 1em; }`, written for the archive grid where the
+   link stacks *under* the button. Reused here as a horizontal sibling, that
+   margin does nothing useful and just pushes the link down out of alignment
+   with the button beside it — margin has to be zeroed explicitly since our
+   rule otherwise never touches it and the cascade lets Woo's stand. */
+.woocommerce div.product form.cart a.added_to_cart.wc-forward {
+    flex: 1 1 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 48px;
+    margin: 0;
+    padding: 0 16px;
+    box-sizing: border-box;
+    border: var(--rivoframe-wc-border);
+    border-radius: var(--rivoframe-wc-radius);
+    background-color: var(--wp--preset--color--background-alt);
+    color: var(--wp--preset--color--foreground);
+    font-size: var(--wp--preset--font-size--medium);
+    font-weight: 500;
+    text-align: center;
+    text-decoration: none;
+}
+
+.woocommerce div.product form.cart a.added_to_cart.wc-forward:hover {
+    background-color: var(--wp--preset--color--background);
+}
+
+/* == archive grid View-cart fold-in + spinner (lines 2176-2211) == */
+/* assets/js/product-button-cart.js folds the block's separate "N in cart" /
+   "View cart" link back into the button itself: spinner while adding, then
+   the button's own label becomes "View Cart". The block always renders its
+   own view-cart link as a sibling — hide it here so only the button shows.
+   No fallback for browsers without :has() support; the redundant link would
+   just stay visible there, no worse than the theme's un-styled default. */
+.wc-block-product-template .wc-block-components-product-button > span:has(> a.added_to_cart) {
+    display: none;
+}
+
+.wc-block-product-template .wc-block-components-product-button.is-loading .wc-block-components-product-button__button [data-wp-text] {
+    visibility: hidden;
+}
+
+.wc-block-product-template .wc-block-components-product-button.is-loading .wc-block-components-product-button__button {
+    position: relative;
+}
+
+.wc-block-product-template .wc-block-components-product-button.is-loading .wc-block-components-product-button__button::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    margin: auto;
+    width: 18px;
+    height: 18px;
+    border: 2px solid currentColor;
+    border-top-color: transparent;
+    border-radius: 50%;
+    animation: rivoframe-spin 0.6s linear infinite;
+}
+
+@keyframes rivoframe-spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
