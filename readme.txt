@@ -70,11 +70,6 @@ GNU General Public License for more details.
   Source: https://github.com/rsms/inter
   Bundled file: assets/fonts/inter-latin-wght-normal.woff2 (licence text in assets/fonts/OFL.txt)
 
-* Image: assets/images/laptop-bokeh.webp
-  Author: Free-Photos (via Pixabay)
-  License: CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/
-  Source: https://commons.wikimedia.org/wiki/File:Photo_of_an_Apple_MacBook_Air_with_strong_bokeh.jpg
-
 * Image: assets/images/laptop-notebook.webp
   Author: www.Pixel.la Free Stock Photos
   License: CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/
@@ -99,3 +94,8 @@ GNU General Public License for more details.
   Author: www.Pixel.la Free Stock Photos
   License: CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/
   Source: https://commons.wikimedia.org/wiki/File:Coffee-desk-laptop-notebook_(24244320481).jpg
+
+* Image: assets/images/workspace-tablet.webp
+  Author: Spnq
+  License: CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/
+  Source: https://commons.wikimedia.org/wiki/File:Minimalistic_workspace_with_tablet.jpg

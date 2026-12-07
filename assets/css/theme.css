@@ -282,3 +282,41 @@ a {
 .rivoframe-avatar.has-accent-ring {
     border: 3px solid var(--wp--preset--color--accent);
 }
+
+/* Keep classic and pasted content inside its column — the Theme Unit Test
+   cases: preformatted text, fixed-width captions, embeds and long unbroken
+   strings in titles, lists and comments. */
+pre {
+    max-width: 100%;
+    overflow-x: auto;
+}
+
+.wp-caption {
+    max-width: 100%;
+}
+
+.wp-caption img,
+.wp-block-post-content img {
+    max-width: 100%;
+    height: auto;
+}
+
+iframe,
+embed,
+object,
+video {
+    max-width: 100%;
+}
+
+.wp-block-post-title,
+.wp-block-post-content,
+.wp-block-comment-content {
+    overflow-wrap: break-word;
+}
+
+/* Breadcrumb items are flex children, so a long unbroken title would keep
+   its full width; let the current crumb shrink and break instead. */
+.wp-block-breadcrumbs li {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
