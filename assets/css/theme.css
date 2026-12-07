@@ -1,5 +1,5 @@
 /**
- * RivoFrame - Custom Styles
+ * Brightfold - Custom Styles
  *
  * Additional styles that complement theme.json settings.
  * Keep this file minimal — prefer using theme.json for styling.
@@ -43,7 +43,7 @@ body.archive .wp-block-cover.alignwide {
  * drift onto different axes - which is exactly what happened when they were
  * aligned independently. The children are already max-width capped with auto
  * margins by the constrained layout, so only the inline alignment is needed. */
-.rivoframe-page-header {
+.brightfold-page-header {
     text-align: center;
     display: flex;
     flex-direction: column;
@@ -107,7 +107,7 @@ header .wp-block-search__button svg,
 
 /* Page header band.
  *
- * Every template that shows a title band uses `.rivoframe-page-header`, and
+ * Every template that shows a title band uses `.brightfold-page-header`, and
  * the geometry used to be written into each template's block attributes —
  * which is how the product archives drifted to a 250px band while `page`,
  * `index`, `home`, `search` and `archive` stayed at 133px. The templates now
@@ -119,41 +119,41 @@ header .wp-block-search__button svg,
  * specificity, so a class selector overrides exactly the sides it names.
  * The flex column is what centres a short title inside the 150px, which
  * `min-height` alone would leave sitting at the top. */
-.rivoframe-page-header {
+.brightfold-page-header {
     display: flex;
     flex-direction: column;
     justify-content: center;
-    min-height: 150px;
-    padding-top: var(--wp--preset--spacing--40);
-    padding-bottom: var(--wp--preset--spacing--40);
+    min-height: 0;
+    padding-top: var(--wp--preset--spacing--80);
+    padding-bottom: var(--wp--preset--spacing--60);
 }
 
 /* Branding: a compact emblem-and-wordmark lockup. The logo block has an
  * inline width set by the block, so its dimensions are constrained here too
  * for saved header variations. An empty logo block is removed entirely, which
  * means a site without a logo does not retain an unexplained blank space. */
-.rivoframe-branding {
+.brightfold-branding {
     gap: 0.75rem;
     min-width: 0;
 }
 
-.rivoframe-branding .wp-block-site-logo {
+.brightfold-branding .wp-block-site-logo {
     flex: 0 0 48px;
     width: 48px !important;
     margin: 0;
     line-height: 0;
 }
 
-.rivoframe-branding .wp-block-site-logo:not(:has(img)) {
+.brightfold-branding .wp-block-site-logo:not(:has(img)) {
     display: none;
 }
 
-.rivoframe-branding .wp-block-site-logo a {
+.brightfold-branding .wp-block-site-logo a {
     display: block;
     line-height: 0;
 }
 
-.rivoframe-branding .wp-block-site-logo img {
+.brightfold-branding .wp-block-site-logo img {
     display: block;
     width: 100%;
     max-width: 100%;
@@ -163,7 +163,7 @@ header .wp-block-search__button svg,
     object-fit: contain;
 }
 
-.rivoframe-branding .wp-block-site-title {
+.brightfold-branding .wp-block-site-title {
     margin: 0;
     line-height: 1.15;
 }
@@ -181,7 +181,7 @@ header .wp-block-search__button svg,
 .skip-link:focus {
     position: fixed;
     top: 0;
-    left: 0;
+    inset-inline-start: 0;
     width: auto;
     height: auto;
     padding: 1rem 2rem;
@@ -202,7 +202,7 @@ select {
     -webkit-appearance: none;
     height: 40px;
     padding: 0 25px 0 15px;
-    border: 1px solid var(--wp--preset--color--border);
+    border: 1px solid var(--wp--preset--color--line);
     border-radius: var(--wp--custom--border--radius);
     background-color: transparent;
     background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='7' viewBox='0 0 10 7'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%233a4f66' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
@@ -246,4 +246,279 @@ select:focus-visible {
 
 a {
     transition: var(--wp--custom--transition);
+}
+
+/* Initial-circle avatars used by the social-proof, checklist and testimonial
+   patterns in place of portrait photos. A paragraph block carries the
+   initials; this turns it into a fixed circle. */
+.brightfold-avatar {
+    display: inline-flex;
+    flex: 0 0 auto;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    width: 56px;
+    height: 56px;
+    margin-block: 0;
+    padding: 0;
+    border-radius: 50%;
+    font-size: var(--wp--preset--font-size--small);
+    font-weight: 600;
+    line-height: 1;
+    letter-spacing: 0.02em;
+}
+
+.brightfold-avatar.is-small {
+    width: 28px;
+    height: 28px;
+    font-size: 10px;
+}
+
+.brightfold-avatar.is-large {
+    width: 60px;
+    height: 60px;
+}
+
+.brightfold-avatar.has-accent-ring {
+    border: 3px solid var(--wp--preset--color--accent);
+}
+
+/* Keep classic and pasted content inside its column — the Theme Unit Test
+   cases: preformatted text, fixed-width captions, embeds and long unbroken
+   strings in titles, lists and comments. */
+pre {
+    max-width: 100%;
+    overflow-x: auto;
+}
+
+.wp-caption {
+    max-width: 100%;
+}
+
+.wp-caption img,
+.wp-block-post-content img {
+    max-width: 100%;
+    height: auto;
+}
+
+iframe,
+embed,
+object,
+video {
+    max-width: 100%;
+}
+
+.wp-block-post-title,
+.wp-block-post-content,
+.wp-block-comment-content {
+    overflow-wrap: break-word;
+}
+
+/* Breadcrumb items are flex children, so a long unbroken title would keep
+   its full width; let the current crumb shrink and break instead. */
+.wp-block-breadcrumbs li {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+/* Design helpers for the pattern library.
+ *
+ * Only what theme.json cannot express: a pill that shrinks to its text,
+ * tabular figures for statistics, the overlapping avatar stack, and a gentle
+ * lift on linked cards. Motion is dropped for users who ask for less. */
+.is-style-pill {
+    width: fit-content;
+}
+
+:where(.is-layout-flow, .is-layout-flex) > .is-style-pill.has-text-align-center {
+    margin-inline: auto;
+}
+
+.brightfold-stat {
+    font-variant-numeric: tabular-nums;
+}
+
+.brightfold-avatar-stack > .brightfold-avatar + .brightfold-avatar {
+    margin-inline-start: -12px;
+}
+
+.brightfold-avatar-stack > .brightfold-avatar {
+    border: 3px solid var(--wp--preset--color--background);
+}
+
+.is-style-card {
+    transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.is-style-card:has(a:hover, a:focus-visible) {
+    transform: translateY(-3px);
+    box-shadow: var(--wp--preset--shadow--lifted);
+}
+
+/* The framed offset shadow falls outside the image box; keep it clear of the
+   columns beside it on narrow screens. */
+@media (max-width: 781px) {
+    .is-style-framed img {
+        box-shadow: 10px 10px 0 0 var(--wp--preset--color--primary-soft);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .is-style-card {
+        transition: none;
+    }
+    .is-style-card:has(a:hover, a:focus-visible) {
+        transform: none;
+    }
+}
+
+/* A hairline keeps the pill visible on tinted and gradient bands. */
+.is-style-pill {
+    box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--wp--preset--color--primary) 22%, transparent);
+}
+
+.brightfold-avatar.is-xl {
+    width: 72px;
+    height: 72px;
+    font-size: var(--wp--preset--font-size--large);
+}
+
+.brightfold-avatar-stack.is-on-ink > .brightfold-avatar {
+    border-color: var(--wp--preset--color--ink);
+}
+
+/* Plain link lists in the footer columns. */
+.is-style-brightfold-plain {
+    list-style: none;
+    margin: 0;
+    padding-inline-start: 0;
+}
+
+.is-style-brightfold-plain li + li {
+    margin-block-start: var(--wp--preset--spacing--20);
+}
+
+.is-style-brightfold-plain a,
+.wp-block-template-part p a {
+    color: var(--wp--preset--color--foreground-light);
+}
+
+.is-style-brightfold-plain a:hover,
+.wp-block-template-part p a:hover {
+    color: var(--wp--preset--color--primary);
+}
+
+/* FAQ accordion: each question is a bordered row with a roomy toggle. */
+.brightfold-faq .wp-block-accordion-item {
+    border: 1px solid var(--wp--preset--color--line);
+    border-radius: var(--wp--custom--radius--card);
+    background: var(--wp--preset--color--background);
+    padding: 0 var(--wp--preset--spacing--40);
+}
+
+.brightfold-faq .wp-block-accordion-item + .wp-block-accordion-item {
+    margin-block-start: var(--wp--preset--spacing--30);
+}
+
+.brightfold-faq .wp-block-accordion-heading {
+    margin: 0;
+    font-size: var(--wp--preset--font-size--medium);
+    letter-spacing: normal;
+}
+
+.brightfold-faq .wp-block-accordion-heading__toggle {
+    padding-block: var(--wp--preset--spacing--40);
+    color: var(--wp--preset--color--foreground);
+    font-weight: 600;
+}
+
+.brightfold-faq .wp-block-accordion-heading__toggle-icon {
+    color: var(--wp--preset--color--primary);
+    font-size: 1.25em;
+}
+
+.brightfold-faq .wp-block-accordion-panel {
+    padding-block-end: var(--wp--preset--spacing--40);
+}
+
+/* The header button hides on small screens, where the overlay menu takes over. */
+@media (max-width: 599px) {
+    .wp-block-template-part .brightfold-header-cta,
+    header .brightfold-header-cta {
+        display: none;
+    }
+}
+
+/* Icon badges sit on white when the section itself is tinted. */
+.has-primary-soft-background-color .is-style-badge svg,
+.is-style-section-tinted .is-style-badge svg {
+    background-color: var(--wp--preset--color--background);
+}
+
+.brightfold-avatar-stack > .brightfold-avatar.is-small {
+    width: 32px;
+    height: 32px;
+    border-width: 2px;
+}
+
+/* On dark bands the frame reads as a tint of the brand colour. */
+.has-ink-background-color .is-style-framed img {
+    box-shadow: 18px 18px 0 0 color-mix(in srgb, var(--wp--preset--color--primary) 45%, transparent);
+}
+
+/* Post cards in a grid share the row height. */
+.wp-block-post-template.is-layout-grid > li > .is-style-card {
+    height: 100%;
+    box-sizing: border-box;
+}
+
+/* Balanced line breaks keep short headings from leaving a lone last word. */
+h1, h2, h3,
+.wp-block-post-title {
+    text-wrap: balance;
+}
+
+p {
+    text-wrap: pretty;
+}
+
+/* Single post header: everything on one centred axis. */
+.brightfold-post-header {
+    text-align: center;
+}
+
+.brightfold-post-header .wp-block-breadcrumbs ol {
+    justify-content: center;
+}
+
+/* Comments: the text column may shrink, and deep threads indent less on
+   small screens so ten levels of replies still fit. */
+.wp-block-comment-template .is-layout-flex > .is-vertical {
+    flex: 1 1 0;
+    min-width: 0;
+}
+
+.wp-block-comment-template ol {
+    padding-inline-start: clamp(0.5rem, 3vw, 2rem);
+}
+
+/* Author card: the text column takes the remaining width and the avatar
+   never squashes. */
+.brightfold-author-card > .is-vertical {
+    flex: 1 1 0;
+    min-width: 0;
+}
+
+.brightfold-author-card .wp-block-avatar {
+    flex-shrink: 0;
+}
+
+.brightfold-author-card .wp-block-avatar img {
+    display: block;
+}
+
+@media (max-width: 599px) {
+    .brightfold-author-card {
+        align-items: flex-start;
+    }
 }

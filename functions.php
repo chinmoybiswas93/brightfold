@@ -1,8 +1,8 @@
 <?php
 /**
- * RivoFrame - Functions and definitions
+ * Brightfold - Functions and definitions
  *
- * @package RivoFrame
+ * @package Brightfold
  * @since   1.0.0
  */
 
@@ -10,19 +10,25 @@ if ( ! defined( 'ABSPATH' ) ) {
     exit;
 }
 
-define( 'RIVOFRAME_VERSION', '1.3.0' );
-define( 'RIVOFRAME_DIR', get_template_directory() );
-define( 'RIVOFRAME_URI', get_template_directory_uri() );
+define( 'BRIGHTFOLD_VERSION', '1.0.0' );
+define( 'BRIGHTFOLD_DIR', get_template_directory() );
+define( 'BRIGHTFOLD_URI', get_template_directory_uri() );
 
 /**
  * Theme setup.
  */
-function rivoframe_setup() {
+function brightfold_setup() {
     // Add support for block styles.
     add_theme_support( 'wp-block-styles' );
 
-    // Enqueue editor styles (theme.css includes p/heading margin overrides).
-    add_editor_style( array( 'style.css', 'assets/css/theme.css', 'assets/css/woocommerce.css' ) );
+    // Enqueue editor styles. The WooCommerce sheet joins them only when Woo is active.
+    $editor_styles = array( 'style.css', 'assets/css/theme.css' );
+
+    if ( class_exists( 'WooCommerce' ) ) {
+        $editor_styles[] = 'assets/css/woocommerce.css';
+    }
+
+    add_editor_style( $editor_styles );
 
     // Add support for responsive embeds.
     add_theme_support( 'responsive-embeds' );
@@ -48,14 +54,14 @@ function rivoframe_setup() {
     add_theme_support( 'post-thumbnails' );
 
     // Add custom image sizes.
-    add_image_size( 'rivoframe-card-thumbnail', 600, 400, true );
+    add_image_size( 'brightfold-card-thumbnail', 600, 400, true );
 }
-add_action( 'after_setup_theme', 'rivoframe_setup' );
+add_action( 'after_setup_theme', 'brightfold_setup' );
 
 /**
  * Cache-busting version for a theme asset.
  *
- * The three stylesheets below used to ship `RIVOFRAME_VERSION`, which only
+ * The three stylesheets below used to ship `BRIGHTFOLD_VERSION`, which only
  * changes on a release. Every CSS edit between releases therefore kept serving
  * from the browser cache until someone hard-reloaded — several rounds of "that
  * isn't fixed" traced back to exactly that. The file's own mtime changes
@@ -68,175 +74,132 @@ add_action( 'after_setup_theme', 'rivoframe_setup' );
  * @param string $relative_path Path relative to the theme root, e.g. `/style.css`.
  * @return string
  */
-function rivoframe_asset_version( $relative_path ) {
-    $file = RIVOFRAME_DIR . $relative_path;
+function brightfold_asset_version( $relative_path ) {
+    $file = BRIGHTFOLD_DIR . $relative_path;
 
     if ( ! file_exists( $file ) ) {
-        return RIVOFRAME_VERSION;
+        return BRIGHTFOLD_VERSION;
     }
 
     $mtime = filemtime( $file );
 
-    return $mtime ? (string) $mtime : RIVOFRAME_VERSION;
+    return $mtime ? (string) $mtime : BRIGHTFOLD_VERSION;
 }
 
 /**
  * Enqueue theme styles and scripts.
  */
-function rivoframe_enqueue_styles() {
+function brightfold_enqueue_styles() {
     wp_enqueue_style(
-        'rivoframe-style',
+        'brightfold-style',
         get_stylesheet_uri(),
         array(),
-        rivoframe_asset_version( '/style.css' )
+        brightfold_asset_version( '/style.css' )
     );
 
     // Enqueue custom theme styles (after block library so overrides apply).
-    if ( file_exists( RIVOFRAME_DIR . '/assets/css/theme.css' ) ) {
+    if ( file_exists( BRIGHTFOLD_DIR . '/assets/css/theme.css' ) ) {
         wp_enqueue_style(
-            'rivoframe-custom',
-            RIVOFRAME_URI . '/assets/css/theme.css',
-            array( 'rivoframe-style', 'wp-block-library' ),
-            rivoframe_asset_version( '/assets/css/theme.css' )
+            'brightfold-custom',
+            BRIGHTFOLD_URI . '/assets/css/theme.css',
+            array( 'brightfold-style', 'wp-block-library' ),
+            brightfold_asset_version( '/assets/css/theme.css' )
         );
     }
 
-    /*
-     * WooCommerce styles. Loaded only when Woo is active, and last in the
-     * cascade so it overrides whatever Woo itself still enqueues.
-     */
+    // WooCommerce styles on the store screens; other Woo blocks are covered by
+    // brightfold_enqueue_woocommerce_for_blocks().
     if (
-        class_exists( 'WooCommerce' )
-        &&
-        file_exists( RIVOFRAME_DIR . '/assets/css/woocommerce.css' )
+        wp_style_is( 'brightfold-woocommerce', 'registered' )
+        && ( is_woocommerce() || is_cart() || is_checkout() || is_account_page() )
     ) {
-        wp_enqueue_style(
-            'rivoframe-woocommerce',
-            RIVOFRAME_URI . '/assets/css/woocommerce.css',
-            array( 'rivoframe-custom' ),
-            rivoframe_asset_version( '/assets/css/woocommerce.css' )
-        );
+        wp_enqueue_style( 'brightfold-woocommerce' );
     }
 }
-add_action( 'wp_enqueue_scripts', 'rivoframe_enqueue_styles' );
+add_action( 'wp_enqueue_scripts', 'brightfold_enqueue_styles' );
 
 /**
- * Enqueue theme scripts. WooCommerce-only, and each script is a no-op on
- * pages without its target markup, so no further page-type gating is done.
+ * Register the WooCommerce stylesheet.
+ *
+ * Registered on `init`, not `wp_enqueue_scripts`: a block theme renders its
+ * template before `wp_head` runs, and brightfold_enqueue_woocommerce_for_blocks()
+ * needs the handle to exist by then. Last in the cascade (it depends on
+ * `brightfold-custom`) so it overrides whatever Woo itself still enqueues.
  */
-function rivoframe_enqueue_scripts() {
-    if ( ! class_exists( 'WooCommerce' ) ) {
+function brightfold_register_woocommerce_style() {
+    if ( ! class_exists( 'WooCommerce' ) || ! file_exists( BRIGHTFOLD_DIR . '/assets/css/woocommerce.css' ) ) {
         return;
     }
 
-    if ( file_exists( RIVOFRAME_DIR . '/assets/js/product-button-cart.js' ) ) {
-        wp_enqueue_script(
-            'rivoframe-product-button-cart',
-            RIVOFRAME_URI . '/assets/js/product-button-cart.js',
-            array(),
-            rivoframe_asset_version( '/assets/js/product-button-cart.js' ),
-            true
-        );
-    }
-
-    if ( file_exists( RIVOFRAME_DIR . '/assets/js/quantity-stepper.js' ) ) {
-        wp_enqueue_script(
-            'rivoframe-quantity-stepper',
-            RIVOFRAME_URI . '/assets/js/quantity-stepper.js',
-            array(),
-            rivoframe_asset_version( '/assets/js/quantity-stepper.js' ),
-            true
-        );
-    }
-
-    if ( is_product() && file_exists( RIVOFRAME_DIR . '/assets/js/single-add-to-cart.js' ) ) {
-        wp_enqueue_script(
-            'rivoframe-single-add-to-cart',
-            RIVOFRAME_URI . '/assets/js/single-add-to-cart.js',
-            array(),
-            rivoframe_asset_version( '/assets/js/single-add-to-cart.js' ),
-            true
-        );
-
-        wp_localize_script(
-            'rivoframe-single-add-to-cart',
-            'rivoframeSingleAddToCart',
-            array(
-                'cartUrl'      => wc_get_cart_url(),
-                'viewCartText' => __( 'View cart', 'woocommerce' ),
-            )
-        );
-    }
-}
-add_action( 'wp_enqueue_scripts', 'rivoframe_enqueue_scripts' );
-
-/**
- * AJAX-ify the single-product add-to-cart form.
- *
- * `woocommerce/add-to-cart-form` (used by `templates/single-product.html`) is
- * a thin wrapper around the classic `form.cart` markup — WooCommerce never
- * ships an ajax handler for that form itself (only for loop "Add to cart"
- * buttons, and only when the "Enable AJAX add to cart buttons on archives"
- * option is on), so submitting it always does a full page reload.
- *
- * `assets/js/single-add-to-cart.js` intercepts that submit and re-POSTs the
- * form to its own action URL with `rivoframe_add_to_cart=yes` appended. This
- * hooks in early enough (`template_redirect`, priority 0) to run after
- * WooCommerce's own `wc_add_to_cart_action()` (hooked on `wp_loaded`, so it
- * has already processed the request and updated the cart) but before Woo
- * renders the resulting page — it suppresses the post-add redirect and the
- * page render, and reports success/failure as JSON instead so the front end
- * never reloads.
- */
-function rivoframe_ajax_add_to_cart() {
-    if ( ! isset( $_REQUEST['rivoframe_add_to_cart'] ) ) {
-        return;
-    }
-
-    add_filter( 'woocommerce_add_to_cart_redirect', '__return_false' );
-
-    add_action(
-        'template_redirect',
-        function () {
-            ob_start();
-            wc_print_notices();
-            $notices = ob_get_clean();
-
-            wp_send_json(
-                array(
-                    'success' => false === strpos( $notices, 'woocommerce-error' ),
-                )
-            );
-        },
-        0
+    wp_register_style(
+        'brightfold-woocommerce',
+        BRIGHTFOLD_URI . '/assets/css/woocommerce.css',
+        array( 'brightfold-custom' ),
+        brightfold_asset_version( '/assets/css/woocommerce.css' )
     );
 }
+add_action( 'init', 'brightfold_register_woocommerce_style' );
+
+/**
+ * Enqueue the WooCommerce stylesheet when a Woo block renders outside the
+ * store screens — a product collection on the home page, a Mini Cart added
+ * to the header, store notices in a custom template.
+ *
+ * A block theme renders the whole template before `wp_head`, so a style
+ * enqueued while a block renders still prints in the head.
+ *
+ * @param string $block_content Rendered block markup.
+ * @param array  $block         Parsed block.
+ * @return string Unchanged block markup.
+ */
+function brightfold_enqueue_woocommerce_for_blocks( $block_content, $block ) {
+    if (
+        ! empty( $block['blockName'] )
+        && 0 === strpos( $block['blockName'], 'woocommerce/' )
+        && wp_style_is( 'brightfold-woocommerce', 'registered' )
+        && ! wp_style_is( 'brightfold-woocommerce', 'enqueued' )
+    ) {
+        wp_enqueue_style( 'brightfold-woocommerce' );
+    }
+
+    return $block_content;
+}
+
 if ( class_exists( 'WooCommerce' ) ) {
-    add_action( 'init', 'rivoframe_ajax_add_to_cart' );
+    add_filter( 'render_block', 'brightfold_enqueue_woocommerce_for_blocks', 10, 2 );
 }
 
 /**
- * Shorten the out-of-stock wording used by the stock indicator block.
+ * Give grid product images a `sizes` attribute that matches the grid.
  *
- * The archive renders the indicator as a badge over the product image, where
- * "Out of stock" is too long for the 55px box. Filtering the text rather than
- * hard-coding it in CSS keeps the string translatable and keeps it in the
- * accessibility tree.
+ * WordPress describes the image as up to 1024px wide, so browsers fetch a far
+ * larger file than the card shows. The card is at most 300px wide and the
+ * grid steps 4 / 3 / 2 / 1 columns at the breakpoints in woocommerce.css §17,
+ * so the srcset's 600w candidate is picked instead. Only images inside a
+ * product grid (`isDescendentOfQueryLoop`) are touched.
  *
- * @param string     $text    Availability text.
- * @param WC_Product $product Product object.
+ * @param string $block_content Rendered block markup.
+ * @param array  $block         Parsed block.
  * @return string
  */
-function rivoframe_availability_text( $text, $product ) {
-    if ( ! $product->is_in_stock() ) {
-        return __( 'Sold Out', 'rivoframe' );
+function brightfold_product_image_sizes( $block_content, $block ) {
+    if ( empty( $block['attrs']['isDescendentOfQueryLoop'] ) || false === strpos( $block_content, 'sizes=' ) ) {
+        return $block_content;
     }
 
-    return $text;
+    $tags = new WP_HTML_Tag_Processor( $block_content );
+
+    while ( $tags->next_tag( 'img' ) ) {
+        if ( null !== $tags->get_attribute( 'sizes' ) ) {
+            $tags->set_attribute( 'sizes', '(max-width: 689px) 100vw, (max-width: 999px) 50vw, (max-width: 1199px) 33vw, 300px' );
+        }
+    }
+
+    return $tags->get_updated_html();
 }
 
 if ( class_exists( 'WooCommerce' ) ) {
-    add_filter( 'woocommerce_get_availability_text', 'rivoframe_availability_text', 10, 2 );
+    add_filter( 'render_block_woocommerce/product-image', 'brightfold_product_image_sizes', 10, 2 );
 }
 
 /**
@@ -260,7 +223,7 @@ if ( class_exists( 'WooCommerce' ) ) {
  * @param WC_Product $product Product object.
  * @return string
  */
-function rivoframe_product_grid_item_categories( $html, $data, $product ) {
+function brightfold_product_grid_item_categories( $html, $data, $product ) {
     $terms = get_the_terms( $product->get_id(), 'product_cat' );
 
     if ( empty( $terms ) || is_wp_error( $terms ) ) {
@@ -304,7 +267,7 @@ function rivoframe_product_grid_item_categories( $html, $data, $product ) {
 }
 
 if ( class_exists( 'WooCommerce' ) ) {
-    add_filter( 'woocommerce_blocks_product_grid_item_html', 'rivoframe_product_grid_item_categories', 10, 3 );
+    add_filter( 'woocommerce_blocks_product_grid_item_html', 'brightfold_product_grid_item_categories', 10, 3 );
 }
 
 /**
@@ -314,7 +277,7 @@ if ( class_exists( 'WooCommerce' ) ) {
  * WooCommerce already treats any block theme as supported — but it is what
  * carries the product gallery arguments, so it is declared explicitly.
  */
-function rivoframe_woocommerce_setup() {
+function brightfold_woocommerce_setup() {
     if ( ! class_exists( 'WooCommerce' ) ) {
         return;
     }
@@ -350,6 +313,25 @@ function rivoframe_woocommerce_setup() {
     add_filter( 'woocommerce_enqueue_styles', '__return_empty_array' );
 
     /*
+     * Use a chevron between breadcrumb crumbs instead of Woo's slash.
+     *
+     * `woocommerce_breadcrumb_defaults` supplies the delimiter to both the
+     * classic `woocommerce_breadcrumb()` and the Breadcrumbs block, so one
+     * filter covers every surface. Only the delimiter is overridden; the wrap
+     * markup Woo builds around it is left alone.
+     */
+    add_filter(
+        'woocommerce_breadcrumb_defaults',
+        static function ( $defaults ) {
+            // The chevron points along the reading direction.
+            $chevron               = is_rtl() ? '&lsaquo;' : '&rsaquo;';
+            $defaults['delimiter'] = ' <span class="brightfold-breadcrumb-sep" aria-hidden="true">' . $chevron . '</span> ';
+
+            return $defaults;
+        }
+    );
+
+    /*
      * Stop WooCommerce auto-inserting its Mini Cart and Customer Account blocks
      * into the header template part via the Block Hooks API.
      *
@@ -361,47 +343,10 @@ function rivoframe_woocommerce_setup() {
      *
      * Priority 20 runs after WooCommerce's own attribute filter at 10.
      */
-    /*
-     * Use a chevron between breadcrumb crumbs instead of Woo's slash.
-     *
-     * `woocommerce_breadcrumb_defaults` supplies the delimiter to both the
-     * classic `woocommerce_breadcrumb()` and the Breadcrumbs block, so one
-     * filter covers every surface. Only the delimiter is overridden; the wrap
-     * markup Woo builds around it is left alone.
-     */
-    add_filter(
-        'woocommerce_breadcrumb_defaults',
-        static function ( $defaults ) {
-            $defaults['delimiter'] = ' <span class="rivoframe-breadcrumb-sep" aria-hidden="true">&rsaquo;</span> ';
-
-            return $defaults;
-        }
-    );
-
     add_filter( 'hooked_block_woocommerce/mini-cart', '__return_null', 20 );
     add_filter( 'hooked_block_woocommerce/customer-account', '__return_null', 20 );
-
-    /*
-     * Keep the My Account page title as "My account" on every account screen.
-     *
-     * WooCommerce filters `the_title` with `wc_page_endpoint_title()`, which
-     * rewrites the page title to the endpoint label — "Orders", "Account
-     * details", "Addresses". The reference design keeps the page's own title on
-     * all of them and lets the highlighted sidebar row carry the "where am I"
-     * signal instead, so the endpoint filter is removed.
-     *
-     * `wp` runs after WooCommerce has registered the filter in its own
-     * `init`-time template setup. This affects `the_title` only; the browser
-     * tab title comes from `document_title_parts` and is untouched.
-     */
-    add_action(
-        'wp',
-        static function () {
-            remove_filter( 'the_title', 'wc_page_endpoint_title' );
-        }
-    );
 }
-add_action( 'after_setup_theme', 'rivoframe_woocommerce_setup' );
+add_action( 'after_setup_theme', 'brightfold_woocommerce_setup' );
 
 /**
  * Hide the theme's WooCommerce templates from the Site Editor when
@@ -418,7 +363,7 @@ add_action( 'after_setup_theme', 'rivoframe_woocommerce_setup' );
  * list, the block editor's template picker, and template-hierarchy lookups
  * alike.
  */
-function rivoframe_hide_woocommerce_templates( $query_result ) {
+function brightfold_hide_woocommerce_templates( $query_result ) {
     if ( class_exists( 'WooCommerce' ) ) {
         return $query_result;
     }
@@ -441,46 +386,74 @@ function rivoframe_hide_woocommerce_templates( $query_result ) {
         }
     );
 }
-add_filter( 'get_block_templates', 'rivoframe_hide_woocommerce_templates' );
+add_filter( 'get_block_templates', 'brightfold_hide_woocommerce_templates' );
 
 /**
  * Register block patterns category.
  */
-function rivoframe_register_pattern_categories() {
+function brightfold_register_pattern_categories() {
     register_block_pattern_category(
-        'rivoframe',
+        'brightfold',
         array(
-            'label' => __( 'RivoFrame', 'rivoframe' ),
+            'label' => __( 'Brightfold', 'brightfold' ),
         )
     );
 
     register_block_pattern_category(
-        'rivoframe-hero',
+        'brightfold-hero',
         array(
-            'label' => __( 'Hero Sections', 'rivoframe' ),
+            'label' => __( 'Hero Sections', 'brightfold' ),
         )
     );
 
     register_block_pattern_category(
-        'rivoframe-cta',
+        'brightfold-cta',
         array(
-            'label' => __( 'Call to Action', 'rivoframe' ),
+            'label' => __( 'Call to Action', 'brightfold' ),
         )
     );
 
     register_block_pattern_category(
-        'rivoframe-cards',
+        'brightfold-cards',
         array(
-            'label' => __( 'Cards & Grids', 'rivoframe' ),
+            'label' => __( 'Cards & Grids', 'brightfold' ),
+        )
+    );
+
+    register_block_pattern_category(
+        'brightfold-pages',
+        array(
+            'label'       => __( 'Page Layouts', 'brightfold' ),
+            'description' => __( 'Complete page layouts built from Brightfold sections.', 'brightfold' ),
         )
     );
 }
-add_action( 'init', 'rivoframe_register_pattern_categories' );
+add_action( 'init', 'brightfold_register_pattern_categories' );
+
+/**
+ * Show the landing page only when the front page lists the latest posts.
+ *
+ * `templates/front-page.html` is a sample landing page. When a site sets a
+ * static front page under Settings → Reading, that page's own content must
+ * show instead, so the front-page template is skipped and WordPress falls
+ * through to the page template.
+ *
+ * @param string[] $templates Template candidates for the front page.
+ * @return string[] Filtered candidates.
+ */
+function brightfold_front_page_template_hierarchy( $templates ) {
+    if ( 'page' === get_option( 'show_on_front' ) ) {
+        return array();
+    }
+
+    return $templates;
+}
+add_filter( 'frontpage_template_hierarchy', 'brightfold_front_page_template_hierarchy' );
 
 /**
  * Allow plugins to register additional custom templates.
  *
- * Merges entries supplied through the `rivoframe_custom_templates` filter into
+ * Merges entries supplied through the `brightfold_custom_templates` filter into
  * the theme's `customTemplates` data, so a plugin can expose a template such as
  * `templates/single-listing.html` without editing theme.json.
  *
@@ -489,13 +462,13 @@ add_action( 'init', 'rivoframe_register_pattern_categories' );
  * @param WP_Theme_JSON_Data $theme_json Theme JSON data object.
  * @return WP_Theme_JSON_Data Filtered theme JSON data object.
  */
-function rivoframe_register_custom_templates( $theme_json ) {
+function brightfold_register_custom_templates( $theme_json ) {
     /**
-     * Filters the custom templates registered by RivoFrame.
+     * Filters the custom templates registered by Brightfold.
      *
      * @param array $templates List of template definitions.
      */
-    $templates = apply_filters( 'rivoframe_custom_templates', array() );
+    $templates = apply_filters( 'brightfold_custom_templates', array() );
 
     if ( empty( $templates ) || ! is_array( $templates ) ) {
         return $theme_json;
@@ -542,4 +515,4 @@ function rivoframe_register_custom_templates( $theme_json ) {
         )
     );
 }
-add_filter( 'wp_theme_json_data_theme', 'rivoframe_register_custom_templates' );
+add_filter( 'wp_theme_json_data_theme', 'brightfold_register_custom_templates' );

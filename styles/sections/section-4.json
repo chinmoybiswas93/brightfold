@@ -1,0 +1,44 @@
+{
+    "$schema": "https://schemas.wp.org/wp/6.7/theme.json",
+    "version": 3,
+    "slug": "section-tinted",
+    "title": "Section: Tinted",
+    "blockTypes": [
+        "core/group",
+        "core/columns",
+        "core/column"
+    ],
+    "styles": {
+        "color": {
+            "background": "var:preset|color|primary-soft",
+            "text": "var:preset|color|foreground"
+        },
+        "spacing": {
+            "padding": {
+                "top": "var:preset|spacing|60",
+                "bottom": "var:preset|spacing|60",
+                "left": "var:preset|spacing|40",
+                "right": "var:preset|spacing|40"
+            }
+        },
+        "blocks": {
+            "core/separator": {
+                "color": {
+                    "text": "color-mix(in srgb, currentColor 25%, transparent)"
+                }
+            },
+            "core/post-terms": {
+                "color": {
+                    "text": "currentColor"
+                }
+            }
+        },
+        "elements": {
+            "heading": {
+                "color": {
+                    "text": "currentColor"
+                }
+            }
+        }
+    }
+}

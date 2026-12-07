@@ -30,7 +30,7 @@ Grep for the old string across the whole theme folder before considering a renam
 ## When adding a block pattern
 
 - Follow `context/coding-standard.md` header-comment format exactly.
-- Add it to an existing category (`rivoframe-hero`, `rivoframe-cta`, `rivoframe-cards`) if it fits; only register a new category in `functions.php` if none fit.
+- Add it to an existing category (`brightfold-hero`, `brightfold-cta`, `brightfold-cards`) if it fits; only register a new category in `functions.php` if none fit.
 
 ## Verifying in a browser
 

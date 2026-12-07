@@ -14,7 +14,7 @@
             "text": "var:preset|color|foreground"
         },
         "border": {
-            "color": "var:preset|color|border",
+            "color": "var:preset|color|line",
             "style": "solid",
             "width": "1px",
             "radius": "var:custom|border|radius"

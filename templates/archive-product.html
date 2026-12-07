@@ -3,11 +3,11 @@
 <!-- wp:group {"tagName":"main","style":{"spacing":{"padding":{"top":"0","bottom":"var:preset|spacing|70"},"blockGap":"0"}},"layout":{"type":"constrained"}} -->
 <main class="wp-block-group" style="padding-top:0;padding-bottom:var(--wp--preset--spacing--70)">
 
-    <!-- wp:group {"align":"full","className":"rivoframe-page-header","style":{"spacing":{"blockGap":"var:preset|spacing|30"},"border":{"bottom":{"color":"var:preset|color|border","width":"1px"}}},"backgroundColor":"surface","layout":{"type":"constrained"}} -->
-    <div class="wp-block-group alignfull rivoframe-page-header has-surface-background-color has-background" style="border-bottom-color:var(--wp--preset--color--border);border-bottom-width:1px">
+    <!-- wp:group {"align":"full","className":"brightfold-page-header","style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"gradient":"soft-glow","layout":{"type":"constrained"}} -->
+    <div class="wp-block-group alignfull brightfold-page-header has-soft-glow-gradient-background has-background">
 
 
-        <!-- wp:query-title {"type":"archive","showPrefix":false,"fontSize":"x-large","style":{"spacing":{"margin":{"top":"0","bottom":"0"}}}} /-->
+        <!-- wp:query-title {"type":"archive","showPrefix":false,"style":{"spacing":{"margin":{"top":"0","bottom":"0"}}}} /-->
 
         <!-- wp:term-description {"style":{"spacing":{"margin":{"top":"0","bottom":"0"}}},"textColor":"foreground-light"} /-->
 
@@ -39,7 +39,7 @@
                         <!-- wp:woocommerce/product-stock-indicator {"isDescendentOfQueryLoop":true} /-->
                     <!-- /wp:woocommerce/product-image -->
 
-                    <!-- wp:post-title {"level":3,"isLink":true,"__woocommerceNamespace":"woocommerce/product-collection/product-title","style":{"typography":{"fontSize":"17px","lineHeight":"1.5","fontWeight":"600","letterSpacing":"normal"},"spacing":{"margin":{"top":"0","bottom":"10px"}}}} /-->
+                    <!-- wp:post-title {"level":2,"isLink":true,"__woocommerceNamespace":"woocommerce/product-collection/product-title","style":{"typography":{"fontSize":"17px","lineHeight":"1.5","fontWeight":"600","letterSpacing":"normal"},"spacing":{"margin":{"top":"0","bottom":"10px"}}}} /-->
 
                     <!-- wp:woocommerce/product-price {"isDescendentOfQueryLoop":true,"style":{"spacing":{"margin":{"top":"0","bottom":"10px"}}}} /-->
 
@@ -65,9 +65,7 @@
             <!-- wp:woocommerce/product-collection-no-results -->
             <!-- wp:group {"layout":{"type":"flex","orientation":"vertical","justifyContent":"center","flexWrap":"wrap"}} -->
             <div class="wp-block-group">
-                <!-- wp:paragraph {"align":"center","textColor":"foreground-light"} -->
-                <p class="has-text-align-center has-foreground-light-color has-text-color">No products were found matching your selection.</p>
-                <!-- /wp:paragraph -->
+                <!-- wp:pattern {"slug":"brightfold/hidden-no-products"} /-->
             </div>
             <!-- /wp:group -->
             <!-- /wp:woocommerce/product-collection-no-results -->

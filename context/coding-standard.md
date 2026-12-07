@@ -5,16 +5,16 @@ Match what's already here — don't introduce a second style.
 ## PHP
 
 - 4-space indentation, not tabs (deviates from strict WPCS, which uses tabs — this repo uses spaces, stay consistent with existing files).
-- Space inside parens: `add_action( 'init', 'rivoframe_setup' )`, not `add_action('init', 'rivoframe_setup')`.
-- Function/hook names prefixed `rivoframe_`, constants prefixed `RIVOFRAME_`.
+- Space inside parens: `add_action( 'init', 'brightfold_setup' )`, not `add_action('init', 'brightfold_setup')`.
+- Function/hook names prefixed `brightfold_`, constants prefixed `BRIGHTFOLD_`.
 - Always guard file access: `if ( ! defined( 'ABSPATH' ) ) { exit; }` at the top of any PHP file that could be requested directly.
-- All user-facing strings go through i18n functions (`__()`, `esc_html_e()`, `esc_html_x()`) with text domain `'rivoframe'` — never hardcode a different domain.
+- All user-facing strings go through i18n functions (`__()`, `esc_html_e()`, `esc_html_x()`) with text domain `'brightfold'` — never hardcode a different domain.
 - Escape on output: `esc_html()`, `esc_attr()`, `esc_url()` per context, matching existing pattern files.
 
 ## Block patterns (`patterns/*.php`)
 
-- Required header comment block: `Title`, `Slug` (`rivoframe/<name>`), `Categories`, `Keywords`, `Description`.
-- Slug and category values are always prefixed `rivoframe` / `rivoframe-<group>` — never a plugin or CPT name.
+- Required header comment block: `Title`, `Slug` (`brightfold/<name>`), `Categories`, `Keywords`, `Description`.
+- Slug and category values are always prefixed `brightfold` / `brightfold-<group>` — never a plugin or CPT name.
 - Static markup only — no dynamic PHP logic inside a pattern file beyond the translatable-string calls.
 
 ## Templates & parts (`.html`)

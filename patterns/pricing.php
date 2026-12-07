@@ -1,108 +1,224 @@
 <?php
 /**
  * Title: Pricing
- * Slug: rivoframe/pricing
- * Categories: rivoframe, rivoframe-cards
- * Keywords: pricing, plans, table, cards
- * Description: A three-card pricing table section for pages.
+ * Slug: brightfold/pricing
+ * Categories: brightfold, brightfold-cards
+ * Keywords: pricing, plans, packages, price
+ * Description: Three plan cards with prices and feature lists, the middle plan highlighted as most popular.
+ *
+ * @package Brightfold
  */
+
+if ( ! defined( 'ABSPATH' ) ) {
+    exit;
+}
 ?>
+<!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|80","bottom":"var:preset|spacing|80","left":"var:preset|spacing|50","right":"var:preset|spacing|50"},"margin":{"top":"0","bottom":"0"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignfull" style="margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--80);padding-right:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--80);padding-left:var(--wp--preset--spacing--50)"><!-- wp:group {"align":"wide","style":{"spacing":{"blockGap":"var:preset|spacing|70"}},"layout":{"type":"default"}} -->
+<div class="wp-block-group alignwide"><!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"layout":{"type":"constrained","contentSize":"680px"}} -->
+<div class="wp-block-group"><!-- wp:paragraph {"className":"is-style-pill","style":{"typography":{"textAlign":"center"}}} -->
+<p class="has-text-align-center is-style-pill"><?php echo esc_html_x( 'Pricing', 'Pricing eyebrow', 'brightfold' ); ?></p>
+<!-- /wp:paragraph -->
 
-<!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|70","bottom":"var:preset|spacing|70","left":"var:preset|spacing|50","right":"var:preset|spacing|50"}}},"layout":{"type":"constrained"}} -->
-<div class="wp-block-group alignfull" style="padding-top:var(--wp--preset--spacing--70);padding-right:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--70);padding-left:var(--wp--preset--spacing--50)">
-    <!-- wp:group {"align":"wide","layout":{"type":"default"}} -->
-    <div class="wp-block-group alignwide">
+<!-- wp:heading {"style":{"typography":{"textAlign":"center"}}} -->
+<h2 class="wp-block-heading has-text-align-center"><?php echo esc_html_x( 'Simple plans that grow with you', 'Pricing heading', 'brightfold' ); ?></h2>
+<!-- /wp:heading -->
 
-	<!-- wp:heading {"textAlign":"center","style":{"spacing":{"margin":{"bottom":"var:preset|spacing|20"}}}} -->
-	<h2 class="wp-block-heading has-text-align-center" style="margin-bottom:var(--wp--preset--spacing--20)"><?php echo esc_html_x( 'Pricing Plans', 'Pricing heading', 'rivoframe' ); ?></h2>
-	<!-- /wp:heading -->
+<!-- wp:paragraph {"style":{"typography":{"textAlign":"center"}},"textColor":"foreground-light","fontSize":"large"} -->
+<p class="has-text-align-center has-foreground-light-color has-text-color has-large-font-size"><?php echo esc_html_x( 'Every plan includes all patterns, styles and updates. Cancel any time.', 'Pricing description', 'brightfold' ); ?></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
 
-	<!-- wp:paragraph {"align":"center","style":{"spacing":{"margin":{"bottom":"var:preset|spacing|50"}}},"textColor":"foreground-light"} -->
-	<p class="has-text-align-center has-foreground-light-color has-text-color" style="margin-bottom:var(--wp--preset--spacing--50)"><?php echo esc_html_x( 'Choose the plan that best fits your needs.', 'Pricing description', 'rivoframe' ); ?></p>
-	<!-- /wp:paragraph -->
+<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|40"}},"layout":{"type":"grid","columnCount":3,"minimumColumnWidth":"17rem"}} -->
+<div class="wp-block-group"><!-- wp:group {"className":"is-style-card","style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"layout":{"type":"flex","orientation":"vertical","justifyContent":"stretch"}} -->
+<div class="wp-block-group is-style-card"><!-- wp:heading {"level":3,"fontSize":"large"} -->
+<h3 class="wp-block-heading has-large-font-size"><?php echo esc_html_x( 'Starter', 'Pricing plan name', 'brightfold' ); ?></h3>
+<!-- /wp:heading -->
 
-	<!-- wp:columns {"style":{"spacing":{"blockGap":{"left":"var:preset|spacing|40"}}}} -->
-	<div class="wp-block-columns">
+<!-- wp:paragraph {"textColor":"foreground-light","fontSize":"small"} -->
+<p class="has-foreground-light-color has-text-color has-small-font-size"><?php echo esc_html_x( 'For a personal site or a first launch.', 'Pricing plan description', 'brightfold' ); ?></p>
+<!-- /wp:paragraph -->
 
-		<!-- wp:column -->
-		<div class="wp-block-column">
-			<!-- wp:group {"style":{"spacing":{"padding":{"top":"var:preset|spacing|50","bottom":"var:preset|spacing|50","left":"var:preset|spacing|40","right":"var:preset|spacing|40"},"blockGap":"var:preset|spacing|30"},"border":{"radius":"var:custom|border|radius","width":"1px"}},"borderColor":"border","layout":{"type":"constrained"}} -->
-			<div class="wp-block-group has-border-color has-border-border-color" style="border-width:1px;border-radius:var(--wp--custom--border--radius);padding-top:var(--wp--preset--spacing--50);padding-right:var(--wp--preset--spacing--40);padding-bottom:var(--wp--preset--spacing--50);padding-left:var(--wp--preset--spacing--40)">
-				<!-- wp:heading {"level":3,"textAlign":"center","fontSize":"large"} -->
-				<h3 class="wp-block-heading has-text-align-center has-large-font-size"><?php echo esc_html_x( 'Starter', 'Pricing plan name', 'rivoframe' ); ?></h3>
-				<!-- /wp:heading -->
-				<!-- wp:paragraph {"align":"center","style":{"typography":{"fontSize":"2.25rem","fontWeight":"700"}},"textColor":"foreground"} -->
-				<p class="has-text-align-center has-foreground-color has-text-color" style="font-size:2.25rem;font-weight:700"><?php echo esc_html_x( '$19', 'Pricing amount', 'rivoframe' ); ?></p>
-				<!-- /wp:paragraph -->
-				<!-- wp:list {"className":"is-style-checkmark-list","fontSize":"small"} -->
-				<ul class="is-style-checkmark-list has-small-font-size"><li><?php echo esc_html_x( '1 project', 'Pricing feature', 'rivoframe' ); ?></li><li><?php echo esc_html_x( 'Basic support', 'Pricing feature', 'rivoframe' ); ?></li><li><?php echo esc_html_x( 'Community access', 'Pricing feature', 'rivoframe' ); ?></li></ul>
-				<!-- /wp:list -->
-				<!-- wp:buttons {"layout":{"type":"flex","justifyContent":"center"}} -->
-				<div class="wp-block-buttons"><!-- wp:button {"backgroundColor":"surface","textColor":"foreground","style":{"border":{"radius":"var:custom|border|radius"}}} -->
-					<div class="wp-block-button"><a class="wp-block-button__link has-foreground-color has-surface-background-color has-text-color has-background wp-element-button" style="border-radius:var(--wp--custom--border--radius)"><?php echo esc_html_x( 'Choose Starter', 'Pricing button', 'rivoframe' ); ?></a></div>
-					<!-- /wp:button -->
-				</div>
-				<!-- /wp:buttons -->
-			</div>
-			<!-- /wp:group -->
-		</div>
-		<!-- /wp:column -->
+<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|20"}},"layout":{"type":"flex","flexWrap":"wrap","verticalAlignment":"bottom"}} -->
+<div class="wp-block-group"><!-- wp:paragraph {"className":"brightfold-stat","style":{"typography":{"fontWeight":"800","letterSpacing":"-0.03em","lineHeight":"1"}},"textColor":"foreground","fontSize":"huge"} -->
+<p class="brightfold-stat has-foreground-color has-text-color has-huge-font-size" style="font-weight:800;letter-spacing:-0.03em;line-height:1"><?php echo esc_html_x( '$19', 'Pricing amount', 'brightfold' ); ?></p>
+<!-- /wp:paragraph -->
 
-		<!-- wp:column -->
-		<div class="wp-block-column">
-			<!-- wp:group {"style":{"spacing":{"padding":{"top":"var:preset|spacing|50","bottom":"var:preset|spacing|50","left":"var:preset|spacing|40","right":"var:preset|spacing|40"},"blockGap":"var:preset|spacing|30"},"border":{"radius":"var:custom|border|radius","width":"2px"}},"borderColor":"primary","backgroundColor":"background-alt","layout":{"type":"constrained"}} -->
-			<div class="wp-block-group has-border-color has-primary-border-color has-background-alt-background-color has-background" style="border-width:2px;border-radius:var(--wp--custom--border--radius);padding-top:var(--wp--preset--spacing--50);padding-right:var(--wp--preset--spacing--40);padding-bottom:var(--wp--preset--spacing--50);padding-left:var(--wp--preset--spacing--40)">
-				<!-- wp:paragraph {"align":"center","style":{"typography":{"fontWeight":"600","textTransform":"uppercase","letterSpacing":"0.06em"}},"textColor":"primary","fontSize":"small"} -->
-				<p class="has-text-align-center has-primary-color has-text-color has-small-font-size" style="font-weight:600;letter-spacing:0.06em;text-transform:uppercase"><?php echo esc_html_x( 'Most Popular', 'Pricing badge', 'rivoframe' ); ?></p>
-				<!-- /wp:paragraph -->
-				<!-- wp:heading {"level":3,"textAlign":"center","fontSize":"large"} -->
-				<h3 class="wp-block-heading has-text-align-center has-large-font-size"><?php echo esc_html_x( 'Pro', 'Pricing plan name', 'rivoframe' ); ?></h3>
-				<!-- /wp:heading -->
-				<!-- wp:paragraph {"align":"center","style":{"typography":{"fontSize":"2.25rem","fontWeight":"700"}},"textColor":"foreground"} -->
-				<p class="has-text-align-center has-foreground-color has-text-color" style="font-size:2.25rem;font-weight:700"><?php echo esc_html_x( '$49', 'Pricing amount', 'rivoframe' ); ?></p>
-				<!-- /wp:paragraph -->
-				<!-- wp:list {"className":"is-style-checkmark-list","fontSize":"small"} -->
-				<ul class="is-style-checkmark-list has-small-font-size"><li><?php echo esc_html_x( '10 projects', 'Pricing feature', 'rivoframe' ); ?></li><li><?php echo esc_html_x( 'Priority support', 'Pricing feature', 'rivoframe' ); ?></li><li><?php echo esc_html_x( 'Advanced analytics', 'Pricing feature', 'rivoframe' ); ?></li></ul>
-				<!-- /wp:list -->
-				<!-- wp:buttons {"layout":{"type":"flex","justifyContent":"center"}} -->
-				<div class="wp-block-buttons"><!-- wp:button {"backgroundColor":"primary","textColor":"background","style":{"border":{"radius":"var:custom|border|radius"}}} -->
-					<div class="wp-block-button"><a class="wp-block-button__link has-background-color has-primary-background-color has-text-color has-background wp-element-button" style="border-radius:var(--wp--custom--border--radius)"><?php echo esc_html_x( 'Choose Pro', 'Pricing button', 'rivoframe' ); ?></a></div>
-					<!-- /wp:button -->
-				</div>
-				<!-- /wp:buttons -->
-			</div>
-			<!-- /wp:group -->
-		</div>
-		<!-- /wp:column -->
+<!-- wp:paragraph {"textColor":"foreground-light","fontSize":"small"} -->
+<p class="has-foreground-light-color has-text-color has-small-font-size"><?php echo esc_html_x( 'per month', 'Pricing period', 'brightfold' ); ?></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
 
-		<!-- wp:column -->
-		<div class="wp-block-column">
-			<!-- wp:group {"style":{"spacing":{"padding":{"top":"var:preset|spacing|50","bottom":"var:preset|spacing|50","left":"var:preset|spacing|40","right":"var:preset|spacing|40"},"blockGap":"var:preset|spacing|30"},"border":{"radius":"var:custom|border|radius","width":"1px"}},"borderColor":"border","layout":{"type":"constrained"}} -->
-			<div class="wp-block-group has-border-color has-border-border-color" style="border-width:1px;border-radius:var(--wp--custom--border--radius);padding-top:var(--wp--preset--spacing--50);padding-right:var(--wp--preset--spacing--40);padding-bottom:var(--wp--preset--spacing--50);padding-left:var(--wp--preset--spacing--40)">
-				<!-- wp:heading {"level":3,"textAlign":"center","fontSize":"large"} -->
-				<h3 class="wp-block-heading has-text-align-center has-large-font-size"><?php echo esc_html_x( 'Business', 'Pricing plan name', 'rivoframe' ); ?></h3>
-				<!-- /wp:heading -->
-				<!-- wp:paragraph {"align":"center","style":{"typography":{"fontSize":"2.25rem","fontWeight":"700"}},"textColor":"foreground"} -->
-				<p class="has-text-align-center has-foreground-color has-text-color" style="font-size:2.25rem;font-weight:700"><?php echo esc_html_x( '$99', 'Pricing amount', 'rivoframe' ); ?></p>
-				<!-- /wp:paragraph -->
-				<!-- wp:list {"className":"is-style-checkmark-list","fontSize":"small"} -->
-				<ul class="is-style-checkmark-list has-small-font-size"><li><?php echo esc_html_x( 'Unlimited projects', 'Pricing feature', 'rivoframe' ); ?></li><li><?php echo esc_html_x( 'Dedicated support', 'Pricing feature', 'rivoframe' ); ?></li><li><?php echo esc_html_x( 'Custom integrations', 'Pricing feature', 'rivoframe' ); ?></li></ul>
-				<!-- /wp:list -->
-				<!-- wp:buttons {"layout":{"type":"flex","justifyContent":"center"}} -->
-				<div class="wp-block-buttons"><!-- wp:button {"backgroundColor":"surface","textColor":"foreground","style":{"border":{"radius":"var:custom|border|radius"}}} -->
-					<div class="wp-block-button"><a class="wp-block-button__link has-foreground-color has-surface-background-color has-text-color has-background wp-element-button" style="border-radius:var(--wp--custom--border--radius)"><?php echo esc_html_x( 'Choose Business', 'Pricing button', 'rivoframe' ); ?></a></div>
-					<!-- /wp:button -->
-				</div>
-				<!-- /wp:buttons -->
-			</div>
-			<!-- /wp:group -->
-		</div>
-		<!-- /wp:column -->
+<!-- wp:buttons {"style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"layout":{"type":"flex"}} -->
+<div class="wp-block-buttons"><!-- wp:button {"textColor":"foreground","className":"is-style-outline"} -->
+<div class="wp-block-button is-style-outline"><a class="wp-block-button__link has-foreground-color has-text-color wp-element-button" href="#"><?php echo esc_html_x( 'Choose Starter', 'Pricing button', 'brightfold' ); ?></a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons -->
 
-	</div>
-	<!-- /wp:columns -->
+<!-- wp:separator {"className":"is-style-wide","style":{"spacing":{"margin":{"top":"var:preset|spacing|20","bottom":"var:preset|spacing|20"}}},"backgroundColor":"line"} -->
+<hr class="wp-block-separator has-text-color has-line-color has-alpha-channel-opacity has-line-background-color has-background is-style-wide" style="margin-top:var(--wp--preset--spacing--20);margin-bottom:var(--wp--preset--spacing--20)"/>
+<!-- /wp:separator -->
 
-    </div>
-    <!-- /wp:group -->
-</div>
+<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"layout":{"type":"flex","orientation":"vertical"}} -->
+<div class="wp-block-group"><!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|20"}},"layout":{"type":"flex","flexWrap":"nowrap","verticalAlignment":"center"}} -->
+<div class="wp-block-group"><!-- wp:icon {"icon":"core/check","style":{"dimensions":{"width":"20px"}},"textColor":"primary"} /-->
+
+<!-- wp:paragraph {"textColor":"foreground","fontSize":"small"} -->
+<p class="has-foreground-color has-text-color has-small-font-size"><?php echo esc_html_x( 'One website', 'Pricing feature', 'brightfold' ); ?></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|20"}},"layout":{"type":"flex","flexWrap":"nowrap","verticalAlignment":"center"}} -->
+<div class="wp-block-group"><!-- wp:icon {"icon":"core/check","style":{"dimensions":{"width":"20px"}},"textColor":"primary"} /-->
+
+<!-- wp:paragraph {"textColor":"foreground","fontSize":"small"} -->
+<p class="has-foreground-color has-text-color has-small-font-size"><?php echo esc_html_x( 'All patterns and styles', 'Pricing feature', 'brightfold' ); ?></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|20"}},"layout":{"type":"flex","flexWrap":"nowrap","verticalAlignment":"center"}} -->
+<div class="wp-block-group"><!-- wp:icon {"icon":"core/check","style":{"dimensions":{"width":"20px"}},"textColor":"primary"} /-->
+
+<!-- wp:paragraph {"textColor":"foreground","fontSize":"small"} -->
+<p class="has-foreground-color has-text-color has-small-font-size"><?php echo esc_html_x( 'Email support', 'Pricing feature', 'brightfold' ); ?></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"is-style-card-featured","style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"layout":{"type":"flex","orientation":"vertical","justifyContent":"stretch"}} -->
+<div class="wp-block-group is-style-card-featured"><!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"layout":{"type":"flex","flexWrap":"nowrap","verticalAlignment":"center","justifyContent":"space-between"}} -->
+<div class="wp-block-group"><!-- wp:heading {"level":3,"fontSize":"large"} -->
+<h3 class="wp-block-heading has-large-font-size"><?php echo esc_html_x( 'Business', 'Pricing plan name', 'brightfold' ); ?></h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"className":"is-style-pill"} -->
+<p class="is-style-pill"><?php echo esc_html_x( 'Most popular', 'Pricing badge', 'brightfold' ); ?></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:paragraph {"textColor":"foreground-light","fontSize":"small"} -->
+<p class="has-foreground-light-color has-text-color has-small-font-size"><?php echo esc_html_x( 'For growing teams that publish every week.', 'Pricing plan description', 'brightfold' ); ?></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|20"}},"layout":{"type":"flex","flexWrap":"wrap","verticalAlignment":"bottom"}} -->
+<div class="wp-block-group"><!-- wp:paragraph {"className":"brightfold-stat","style":{"typography":{"fontWeight":"800","letterSpacing":"-0.03em","lineHeight":"1"}},"textColor":"foreground","fontSize":"huge"} -->
+<p class="brightfold-stat has-foreground-color has-text-color has-huge-font-size" style="font-weight:800;letter-spacing:-0.03em;line-height:1"><?php echo esc_html_x( '$49', 'Pricing amount', 'brightfold' ); ?></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"textColor":"foreground-light","fontSize":"small"} -->
+<p class="has-foreground-light-color has-text-color has-small-font-size"><?php echo esc_html_x( 'per month', 'Pricing period', 'brightfold' ); ?></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:buttons {"style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"layout":{"type":"flex"}} -->
+<div class="wp-block-buttons"><!-- wp:button -->
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="#"><?php echo esc_html_x( 'Choose Business', 'Pricing button', 'brightfold' ); ?></a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons -->
+
+<!-- wp:separator {"className":"is-style-wide","style":{"spacing":{"margin":{"top":"var:preset|spacing|20","bottom":"var:preset|spacing|20"}}},"backgroundColor":"line"} -->
+<hr class="wp-block-separator has-text-color has-line-color has-alpha-channel-opacity has-line-background-color has-background is-style-wide" style="margin-top:var(--wp--preset--spacing--20);margin-bottom:var(--wp--preset--spacing--20)"/>
+<!-- /wp:separator -->
+
+<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"layout":{"type":"flex","orientation":"vertical"}} -->
+<div class="wp-block-group"><!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|20"}},"layout":{"type":"flex","flexWrap":"nowrap","verticalAlignment":"center"}} -->
+<div class="wp-block-group"><!-- wp:icon {"icon":"core/check","style":{"dimensions":{"width":"20px"}},"textColor":"primary"} /-->
+
+<!-- wp:paragraph {"textColor":"foreground","fontSize":"small"} -->
+<p class="has-foreground-color has-text-color has-small-font-size"><?php echo esc_html_x( 'Five websites', 'Pricing feature', 'brightfold' ); ?></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|20"}},"layout":{"type":"flex","flexWrap":"nowrap","verticalAlignment":"center"}} -->
+<div class="wp-block-group"><!-- wp:icon {"icon":"core/check","style":{"dimensions":{"width":"20px"}},"textColor":"primary"} /-->
+
+<!-- wp:paragraph {"textColor":"foreground","fontSize":"small"} -->
+<p class="has-foreground-color has-text-color has-small-font-size"><?php echo esc_html_x( 'Store-ready layouts', 'Pricing feature', 'brightfold' ); ?></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|20"}},"layout":{"type":"flex","flexWrap":"nowrap","verticalAlignment":"center"}} -->
+<div class="wp-block-group"><!-- wp:icon {"icon":"core/check","style":{"dimensions":{"width":"20px"}},"textColor":"primary"} /-->
+
+<!-- wp:paragraph {"textColor":"foreground","fontSize":"small"} -->
+<p class="has-foreground-color has-text-color has-small-font-size"><?php echo esc_html_x( 'Priority support', 'Pricing feature', 'brightfold' ); ?></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|20"}},"layout":{"type":"flex","flexWrap":"nowrap","verticalAlignment":"center"}} -->
+<div class="wp-block-group"><!-- wp:icon {"icon":"core/check","style":{"dimensions":{"width":"20px"}},"textColor":"primary"} /-->
+
+<!-- wp:paragraph {"textColor":"foreground","fontSize":"small"} -->
+<p class="has-foreground-color has-text-color has-small-font-size"><?php echo esc_html_x( 'Onboarding call', 'Pricing feature', 'brightfold' ); ?></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"is-style-card","style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"layout":{"type":"flex","orientation":"vertical","justifyContent":"stretch"}} -->
+<div class="wp-block-group is-style-card"><!-- wp:heading {"level":3,"fontSize":"large"} -->
+<h3 class="wp-block-heading has-large-font-size"><?php echo esc_html_x( 'Agency', 'Pricing plan name', 'brightfold' ); ?></h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"textColor":"foreground-light","fontSize":"small"} -->
+<p class="has-foreground-light-color has-text-color has-small-font-size"><?php echo esc_html_x( 'For studios building sites for clients.', 'Pricing plan description', 'brightfold' ); ?></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|20"}},"layout":{"type":"flex","flexWrap":"wrap","verticalAlignment":"bottom"}} -->
+<div class="wp-block-group"><!-- wp:paragraph {"className":"brightfold-stat","style":{"typography":{"fontWeight":"800","letterSpacing":"-0.03em","lineHeight":"1"}},"textColor":"foreground","fontSize":"huge"} -->
+<p class="brightfold-stat has-foreground-color has-text-color has-huge-font-size" style="font-weight:800;letter-spacing:-0.03em;line-height:1"><?php echo esc_html_x( '$99', 'Pricing amount', 'brightfold' ); ?></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"textColor":"foreground-light","fontSize":"small"} -->
+<p class="has-foreground-light-color has-text-color has-small-font-size"><?php echo esc_html_x( 'per month', 'Pricing period', 'brightfold' ); ?></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:buttons {"style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"layout":{"type":"flex"}} -->
+<div class="wp-block-buttons"><!-- wp:button {"textColor":"foreground","className":"is-style-outline"} -->
+<div class="wp-block-button is-style-outline"><a class="wp-block-button__link has-foreground-color has-text-color wp-element-button" href="#"><?php echo esc_html_x( 'Choose Agency', 'Pricing button', 'brightfold' ); ?></a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons -->
+
+<!-- wp:separator {"className":"is-style-wide","style":{"spacing":{"margin":{"top":"var:preset|spacing|20","bottom":"var:preset|spacing|20"}}},"backgroundColor":"line"} -->
+<hr class="wp-block-separator has-text-color has-line-color has-alpha-channel-opacity has-line-background-color has-background is-style-wide" style="margin-top:var(--wp--preset--spacing--20);margin-bottom:var(--wp--preset--spacing--20)"/>
+<!-- /wp:separator -->
+
+<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"layout":{"type":"flex","orientation":"vertical"}} -->
+<div class="wp-block-group"><!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|20"}},"layout":{"type":"flex","flexWrap":"nowrap","verticalAlignment":"center"}} -->
+<div class="wp-block-group"><!-- wp:icon {"icon":"core/check","style":{"dimensions":{"width":"20px"}},"textColor":"primary"} /-->
+
+<!-- wp:paragraph {"textColor":"foreground","fontSize":"small"} -->
+<p class="has-foreground-color has-text-color has-small-font-size"><?php echo esc_html_x( 'Unlimited websites', 'Pricing feature', 'brightfold' ); ?></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|20"}},"layout":{"type":"flex","flexWrap":"nowrap","verticalAlignment":"center"}} -->
+<div class="wp-block-group"><!-- wp:icon {"icon":"core/check","style":{"dimensions":{"width":"20px"}},"textColor":"primary"} /-->
+
+<!-- wp:paragraph {"textColor":"foreground","fontSize":"small"} -->
+<p class="has-foreground-color has-text-color has-small-font-size"><?php echo esc_html_x( 'Client handoff kit', 'Pricing feature', 'brightfold' ); ?></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|20"}},"layout":{"type":"flex","flexWrap":"nowrap","verticalAlignment":"center"}} -->
+<div class="wp-block-group"><!-- wp:icon {"icon":"core/check","style":{"dimensions":{"width":"20px"}},"textColor":"primary"} /-->
+
+<!-- wp:paragraph {"textColor":"foreground","fontSize":"small"} -->
+<p class="has-foreground-color has-text-color has-small-font-size"><?php echo esc_html_x( 'Dedicated manager', 'Pricing feature', 'brightfold' ); ?></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|20"}},"layout":{"type":"flex","flexWrap":"nowrap","verticalAlignment":"center"}} -->
+<div class="wp-block-group"><!-- wp:icon {"icon":"core/check","style":{"dimensions":{"width":"20px"}},"textColor":"primary"} /-->
+
+<!-- wp:paragraph {"textColor":"foreground","fontSize":"small"} -->
+<p class="has-foreground-color has-text-color has-small-font-size"><?php echo esc_html_x( 'Early access', 'Pricing feature', 'brightfold' ); ?></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --></div>
 <!-- /wp:group -->

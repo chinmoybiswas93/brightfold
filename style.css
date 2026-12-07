@@ -1,15 +1,14 @@
 /*
-Theme Name: RivoFrame
-Theme URI: https://profiles.wordpress.org/chinmoy709/
+Theme Name: Brightfold
 Author: Chinmoy
 Author URI: https://profiles.wordpress.org/chinmoy709/
-Description: A minimal, modern WordPress block theme with Full Site Editing support. Designed as a clean starting point for custom projects, with easy extensibility for custom post type templates.
-Version: 1.3.0
+Description: Brightfold is a clean, modern block theme built for Full Site Editing. It ships a self-hosted Inter typeface, a fixed type scale, three style variations, section and block style variations, and a library of patterns for heroes, features, pricing, testimonials, team, FAQ and calls to action. Header and footer variants can be swapped in the Site Editor. When WooCommerce is active, Brightfold styles the shop, product, cart, checkout and account screens from the same design tokens, so every style variation re-colours the store too. Without WooCommerce, the theme works fully on its own.
+Version: 1.0.0
 Requires at least: 7.1
 Tested up to: 7.1
 Requires PHP: 7.4
 License: GNU General Public License v2 or later
-License URI: http://www.gnu.org/licenses/gpl-2.0.html
-Text Domain: rivoframe
-Tags: full-site-editing, block-patterns, block-styles, custom-colors, custom-logo, custom-menu, editor-style, one-column, two-columns, wide-blocks
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: brightfold
+Tags: blog, e-commerce, one-column, two-columns, wide-blocks, block-patterns, block-styles, custom-colors, custom-logo, custom-menu, editor-style, featured-images, full-site-editing, full-width-template, rtl-language-support, style-variations, template-editing, threaded-comments, translation-ready
 */

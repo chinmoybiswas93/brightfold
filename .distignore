@@ -1,0 +1,19 @@
+# Paths left out of the WordPress.org release zip (read by bin/build-zip.sh).
+.git
+.gitignore
+.distignore
+.DS_Store
+.claude
+.idea
+.vscode
+.cursor
+.playwright-cli
+CLAUDE.md
+README.md
+context
+bin
+dist
+node_modules
+phpcs.xml
+phpcs.xml.dist
+*.log
