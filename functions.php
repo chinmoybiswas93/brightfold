@@ -362,6 +362,9 @@ add_action( 'after_setup_theme', 'brightfold_woocommerce_setup' );
  * Filtering them out of `get_block_templates()` here removes them from the
  * list, the block editor's template picker, and template-hierarchy lookups
  * alike.
+ *
+ * @param WP_Block_Template[] $query_result Templates found by get_block_templates().
+ * @return WP_Block_Template[]
  */
 function brightfold_hide_woocommerce_templates( $query_result ) {
     if ( class_exists( 'WooCommerce' ) ) {

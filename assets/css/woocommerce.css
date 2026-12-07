@@ -514,8 +514,9 @@ p.demo_store a {
     top: 50%;
     inset-inline-end: 0.75rem;
     transform: translateY(-50%);
-    width: 1.25rem;
-    height: 1.25rem;
+    /* 24px meets the WCAG 2.2 target size; the glyph stays 20px. */
+    width: 1.5rem;
+    height: 1.5rem;
     padding: 0;
     background: none;
     border: 0;
@@ -525,7 +526,7 @@ p.demo_store a {
     background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%234a5568' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7-10-7-10-7z'/%3E%3Ccircle cx='12' cy='12' r='3'/%3E%3C/svg%3E");
     background-repeat: no-repeat;
     background-position: center;
-    background-size: contain;
+    background-size: 1.25rem;
 }
 
 .woocommerce .show-password-input:hover,
@@ -2468,8 +2469,10 @@ html body .wp-block-woocommerce-product-details.is-style-minimal
     font-weight: 600;
 }
 
+/* The strike-through marks the old price; opacity would drop it below AA. */
 .wc-block-grid.wc-block-grid .wc-block-grid__product-price del {
-    opacity: 0.6;
+    font-weight: 400;
+    opacity: 1;
 }
 
 .wc-block-grid.wc-block-grid .wc-block-grid__product-price ins {
