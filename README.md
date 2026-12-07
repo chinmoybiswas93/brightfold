@@ -7,7 +7,8 @@ A clean, modern WordPress block theme with Full Site Editing (FSE) support and o
 - **Full Site Editing** — Edit headers, footers, and templates visually in the Site Editor
 - **theme.json v3** — Design tokens for colour, type, spacing, radius, shadow and status colours
 - **Style Variations** — Three palettes, two typography presets, plus section and block style variations
-- **Block Patterns** — Heroes, cards, CTAs, pricing, testimonials, team, FAQ, store features, plus six full-page layouts
+- **Landing-page front page** — A fresh site opens on a landing page built from the theme's patterns; a static front page (Settings → Reading) replaces it
+- **Block Patterns** — Heroes, cards, alternating features, stats, CTAs, pricing, testimonials, team, FAQ, logo strip, latest posts, store features, plus six full-page layouts
 - **Header Variants** — Default, centered, and minimal headers, plus a custom navigation overlay
 - **Translatable templates** — Template text lives in hidden PHP patterns, so it ships in the `.pot`
 - **Extensible** — Register custom post type templates from a plugin via a filter
@@ -41,19 +42,20 @@ rivoframe/
 │   ├── pricing.php, pricing-comparison.php, faq.php
 │   ├── testimonials.php, testimonial-quote.php, team-members.php
 │   ├── two-column-text-image.php, logo-strip.php, page-header.php
+│   ├── features-alternating.php, stats-band.php, latest-posts.php
 │   ├── header*.php, footer*.php    # Template-part variants
 │   ├── page-about.php, page-contact.php, page-services.php   # Full pages
 │   ├── page-home-business.php, page-home-store.php, page-home-startup.php
-│   └── hidden-*.php            # Translatable template text (not in inserter)
+│   └── hidden-*.php            # Translatable template text, incl. hidden-front-page (not in inserter)
 ├── styles/
 │   ├── 01-default.json         # Global palette — blue
 │   ├── 02-forest.json          # Global palette — green / earth
 │   ├── 03-midnight.json        # Global palette — dark
 │   ├── typography/             # Global typography presets
 │   ├── sections/               # Section style variations (group, columns)
-│   └── blocks/                 # Block style variations (heading, paragraph)
+│   └── blocks/                 # Block style variations (card, pill, icon badge, framed, …)
 ├── templates/
-│   ├── index, home, single, page, archive, search, 404
+│   ├── front-page, index, home, single, page, archive, search, 404
 │   ├── content-width-no-title, full-width-no-title
 │   └── archive-product, single-product, taxonomy-product_cat/_tag,
 │       page-cart, page-checkout, page-my-account, order-confirmation
@@ -71,6 +73,14 @@ references to the section patterns (`<!-- wp:pattern {"slug":"rivoframe/…"} /-
 so a fix to a section reaches every page that uses it. When creating a new page,
 WordPress offers these in the "Choose a pattern" modal.
 
+## Front page
+
+`templates/front-page.html` renders `rivoframe/hidden-front-page`, a landing page
+assembled from the section patterns with a real latest-posts grid. The
+`frontpage_template_hierarchy` filter in `functions.php` drops it whenever
+**Settings → Reading** has a static front page, so that page renders through
+`page.html` with its own content.
+
 ## Building a release
 
 `bin/build-zip.sh` checks that the version matches in `style.css`, `readme.txt`
@@ -86,9 +96,11 @@ Switch the whole site's look in **Appearance → Editor → Styles**:
 
 Section and block variations appear in the block inspector's **Styles** tab:
 
-- **Group / Columns** — Section: Surface, Section: Inverted, Section: Outlined
+- **Group / Columns** — Section: Surface, Inverted, Outlined, Tinted; Card; Card: Featured
 - **Heading** — Display
-- **Paragraph** — Subtitle
+- **Paragraph** — Subtitle, Eyebrow, Pill (also post terms)
+- **Icon** — Badge
+- **Image / Featured image** — Framed
 
 ## WooCommerce
 

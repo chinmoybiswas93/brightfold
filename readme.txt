@@ -14,9 +14,10 @@ A clean, modern block theme for Full Site Editing, with optional styling for Woo
 RivoFrame is a block theme built for the Site Editor. Its design lives in theme.json: a self-hosted Inter typeface, a fixed type scale, a calm blue palette and consistent spacing. Every template, header and footer can be edited visually.
 
 * Three style variations (Default, Forest, Midnight), plus System Sans and Serif Headings typography presets.
-* Section styles (Surface, Inverted, Outlined) and block styles (Display, Eyebrow, Subtitle).
-* Patterns for heroes, feature cards, calls to action, pricing, testimonials, team, FAQ, logo strips and more.
-* Default, centered and minimal headers, with a slim footer and a multi-column footer to swap between.
+* A ready-made landing page on the front page of a new site, built from the theme's own patterns, with your latest posts.
+* Section styles (Surface, Inverted, Outlined, Tinted) and block styles (Card, Featured card, Pill, Icon badge, Framed image, Display, Eyebrow, Subtitle).
+* Patterns for heroes, feature cards, alternating features, stats, calls to action, pricing, testimonials, team, FAQ, logo strips, latest posts and more, plus six full-page layouts.
+* Default, centered and minimal headers, with a multi-column footer and a slim footer to swap between.
 * "Content width, no title" and "Full width, no title" page templates.
 
 RivoFrame needs no plugins. When WooCommerce is active, the theme styles the shop, product, cart, checkout, order confirmation and My Account screens with the same design tokens, so each style variation re-colours the store too. Without WooCommerce, none of that code runs.
@@ -30,6 +31,10 @@ No. Every feature works with WordPress alone. WooCommerce is supported but optio
 = How do I change colours and fonts? =
 
 Go to Appearance → Editor → Styles. Pick a style variation, or change individual colours and typography there.
+
+= Why does my front page show a sample landing page? =
+
+On a site that shows its latest posts on the front page, RivoFrame displays a landing page made from its patterns, with your newest posts in the "Latest articles" section. To replace it, set a static front page under Settings → Reading, or edit the Front Page template in Appearance → Editor → Templates. With a static front page set, your page's own content is shown.
 
 = How do I switch the header or footer? =
 
