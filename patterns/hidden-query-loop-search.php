@@ -1,11 +1,11 @@
 <?php
 /**
  * Title: Search results loop
- * Slug: rivoframe/hidden-query-loop-search
+ * Slug: brightfold/hidden-query-loop-search
  * Inserter: no
  * Description: Search results as post cards, used by the search template.
  *
- * @package RivoFrame
+ * @package Brightfold
  */
 
 if ( ! defined( 'ABSPATH' ) ) {
@@ -40,11 +40,11 @@ if ( ! defined( 'ABSPATH' ) ) {
 <!-- wp:query-no-results -->
 <!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|20"}},"layout":{"type":"constrained","contentSize":"560px"}} -->
 <div class="wp-block-group"><!-- wp:heading {"style":{"typography":{"textAlign":"center"}},"fontSize":"x-large"} -->
-<h2 class="wp-block-heading has-text-align-center has-x-large-font-size"><?php echo esc_html_x( 'No results found', 'Search no results heading', 'rivoframe' ); ?></h2>
+<h2 class="wp-block-heading has-text-align-center has-x-large-font-size"><?php echo esc_html_x( 'No results found', 'Search no results heading', 'brightfold' ); ?></h2>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"style":{"typography":{"textAlign":"center"}},"textColor":"foreground-light"} -->
-<p class="has-text-align-center has-foreground-light-color has-text-color"><?php echo esc_html_x( 'Try a different search term or browse our latest posts.', 'Search no results text', 'rivoframe' ); ?></p>
+<p class="has-text-align-center has-foreground-light-color has-text-color"><?php echo esc_html_x( 'Try a different search term or browse our latest posts.', 'Search no results text', 'brightfold' ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 <!-- /wp:query-no-results --></div>

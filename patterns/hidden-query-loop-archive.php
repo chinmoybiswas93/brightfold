@@ -1,11 +1,11 @@
 <?php
 /**
  * Title: Archive query loop
- * Slug: rivoframe/hidden-query-loop-archive
+ * Slug: brightfold/hidden-query-loop-archive
  * Inserter: no
  * Description: Post cards in a grid with a result count, used by the archive template.
  *
- * @package RivoFrame
+ * @package Brightfold
  */
 
 if ( ! defined( 'ABSPATH' ) ) {
@@ -39,7 +39,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 <!-- wp:query-no-results -->
 <!-- wp:paragraph {"style":{"typography":{"textAlign":"center"}},"textColor":"foreground-light"} -->
-<p class="has-text-align-center has-foreground-light-color has-text-color"><?php echo esc_html_x( 'No posts were found.', 'No posts message', 'rivoframe' ); ?></p>
+<p class="has-text-align-center has-foreground-light-color has-text-color"><?php echo esc_html_x( 'No posts were found.', 'No posts message', 'brightfold' ); ?></p>
 <!-- /wp:paragraph -->
 <!-- /wp:query-no-results --></div>
 <!-- /wp:query -->

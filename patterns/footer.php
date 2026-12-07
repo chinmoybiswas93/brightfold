@@ -1,14 +1,14 @@
 <?php
 /**
  * Title: Footer
- * Slug: rivoframe/footer
- * Categories: footer, rivoframe
+ * Slug: brightfold/footer
+ * Categories: footer, brightfold
  * Keywords: footer, colophon, minimal, bar
  * Block Types: core/template-part/footer
  * Viewport Width: 1400
  * Description: A slim footer with the site title, a few links and the colophon on one row.
  *
- * @package RivoFrame
+ * @package Brightfold
  */
 
 if ( ! defined( 'ABSPATH' ) ) {
@@ -21,24 +21,24 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 <!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|40"}},"layout":{"type":"flex","flexWrap":"wrap","verticalAlignment":"center"}} -->
 <div class="wp-block-group"><!-- wp:paragraph {"fontSize":"small"} -->
-<p class="has-small-font-size"><a href="#"><?php echo esc_html_x( 'About', 'Footer link', 'rivoframe' ); ?></a></p>
+<p class="has-small-font-size"><a href="#"><?php echo esc_html_x( 'About', 'Footer link', 'brightfold' ); ?></a></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"fontSize":"small"} -->
-<p class="has-small-font-size"><a href="#"><?php echo esc_html_x( 'Blog', 'Footer link', 'rivoframe' ); ?></a></p>
+<p class="has-small-font-size"><a href="#"><?php echo esc_html_x( 'Blog', 'Footer link', 'brightfold' ); ?></a></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"fontSize":"small"} -->
-<p class="has-small-font-size"><a href="#"><?php echo esc_html_x( 'Contact', 'Footer link', 'rivoframe' ); ?></a></p>
+<p class="has-small-font-size"><a href="#"><?php echo esc_html_x( 'Contact', 'Footer link', 'brightfold' ); ?></a></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"fontSize":"small"} -->
-<p class="has-small-font-size"><a href="#"><?php echo esc_html_x( 'Privacy', 'Footer link', 'rivoframe' ); ?></a></p>
+<p class="has-small-font-size"><a href="#"><?php echo esc_html_x( 'Privacy', 'Footer link', 'brightfold' ); ?></a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
 <!-- wp:paragraph {"textColor":"foreground-light","fontSize":"small"} -->
-<p class="has-foreground-light-color has-text-color has-small-font-size"><?php echo esc_html( sprintf( /* translators: %s: current year */ _x( '© %s · Built with WordPress · Powered by RivoFrame', 'Footer colophon', 'rivoframe' ), gmdate( 'Y' ) ) ); ?></p>
+<p class="has-foreground-light-color has-text-color has-small-font-size"><?php echo esc_html( sprintf( /* translators: %s: current year */ _x( '© %s · Built with WordPress · Powered by Brightfold', 'Footer colophon', 'brightfold' ), gmdate( 'Y' ) ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group -->

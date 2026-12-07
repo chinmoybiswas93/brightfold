@@ -12,11 +12,11 @@
 }
 
 .woocommerce .quantity .qty-button--minus {
-    border-right: var(--rivoframe-wc-border);
+    border-right: var(--brightfold-wc-border);
 }
 
 .woocommerce .quantity .qty-button--plus {
-    border-left: var(--rivoframe-wc-border);
+    border-left: var(--brightfold-wc-border);
 }
 
 .woocommerce .quantity .qty-button:hover:not(:disabled) {
@@ -45,7 +45,7 @@
     border: 2px solid var(--wp--preset--color--background);
     border-top-color: transparent;
     border-radius: 50%;
-    animation: rivoframe-spin 0.6s linear infinite;
+    animation: brightfold-spin 0.6s linear infinite;
 }
 
 /* The "View cart" link assets/js/single-add-to-cart.js inserts right after
@@ -66,8 +66,8 @@
     margin: 0;
     padding: 0 16px;
     box-sizing: border-box;
-    border: var(--rivoframe-wc-border);
-    border-radius: var(--rivoframe-wc-radius);
+    border: var(--brightfold-wc-border);
+    border-radius: var(--brightfold-wc-radius);
     background-color: var(--wp--preset--color--background-alt);
     color: var(--wp--preset--color--foreground);
     font-size: var(--wp--preset--font-size--medium);
@@ -109,10 +109,10 @@
     border: 2px solid currentColor;
     border-top-color: transparent;
     border-radius: 50%;
-    animation: rivoframe-spin 0.6s linear infinite;
+    animation: brightfold-spin 0.6s linear infinite;
 }
 
-@keyframes rivoframe-spin {
+@keyframes brightfold-spin {
     to {
         transform: rotate(360deg);
     }

@@ -2,27 +2,27 @@
 # This file is distributed under the GNU General Public License v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: RivoFrame 1.0.0\n"
-"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/rivoframe\n"
+"Project-Id-Version: Brightfold 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/brightfold\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-07T15:50:45+00:00\n"
+"POT-Creation-Date: 2026-12-07T16:48:29+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
-"X-Domain: rivoframe\n"
+"X-Domain: brightfold\n"
 
 #. Theme Name of the theme
 #: style.css
 #: functions.php:398
-msgid "RivoFrame"
+msgid "Brightfold"
 msgstr ""
 
 #. Description of the theme
 #: style.css
-msgid "RivoFrame is a clean, modern block theme built for Full Site Editing. It ships a self-hosted Inter typeface, a fixed type scale, three style variations, section and block style variations, and a library of patterns for heroes, features, pricing, testimonials, team, FAQ and calls to action. Header and footer variants can be swapped in the Site Editor. When WooCommerce is active, RivoFrame styles the shop, product, cart, checkout and account screens from the same design tokens, so every style variation re-colours the store too. Without WooCommerce, the theme works fully on its own."
+msgid "Brightfold is a clean, modern block theme built for Full Site Editing. It ships a self-hosted Inter typeface, a fixed type scale, three style variations, section and block style variations, and a library of patterns for heroes, features, pricing, testimonials, team, FAQ and calls to action. Header and footer variants can be swapped in the Site Editor. When WooCommerce is active, Brightfold styles the shop, product, cart, checkout and account screens from the same design tokens, so every style variation re-colours the store too. Without WooCommerce, the theme works fully on its own."
 msgstr ""
 
 #. Author of the theme
@@ -52,7 +52,7 @@ msgid "Page Layouts"
 msgstr ""
 
 #: functions.php:427
-msgid "Complete page layouts built from RivoFrame sections."
+msgid "Complete page layouts built from Brightfold sections."
 msgstr ""
 
 #: patterns/call-to-action.php
@@ -305,7 +305,7 @@ msgstr ""
 
 #: patterns/faq.php:100
 msgctxt "Sample answer"
-msgid "Create a template in the Site Editor, or add one from a plugin with the rivoframe_custom_templates filter."
+msgid "Create a template in the Site Editor, or add one from a plugin with the brightfold_custom_templates filter."
 msgstr ""
 
 #: patterns/features-alternating.php
@@ -484,7 +484,7 @@ msgstr ""
 #: patterns/footer.php:41
 #, php-format
 msgctxt "Footer colophon"
-msgid "© %s · Built with WordPress · Powered by RivoFrame"
+msgid "© %s · Built with WordPress · Powered by Brightfold"
 msgstr ""
 
 #: patterns/footer-columns.php:138
@@ -758,7 +758,7 @@ msgstr ""
 
 #: patterns/hero-stats.php:30
 msgctxt "Hero stats description"
-msgid "Teams of every size launch with RivoFrame to ship faster and keep their sites fast long after launch day."
+msgid "Teams of every size launch with Brightfold to ship faster and keep their sites fast long after launch day."
 msgstr ""
 
 #: patterns/hero-stats.php:35
@@ -1757,7 +1757,7 @@ msgstr ""
 
 #: patterns/testimonial-quote.php:30
 msgctxt "Large testimonial quote"
-msgid "Switching to RivoFrame cut our build time in half. The patterns already look like a finished site, so we spent our time on the content instead."
+msgid "Switching to Brightfold cut our build time in half. The patterns already look like a finished site, so we spent our time on the content instead."
 msgstr ""
 
 #: patterns/testimonial-quote.php:35

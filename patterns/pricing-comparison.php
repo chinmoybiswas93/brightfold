@@ -1,12 +1,12 @@
 <?php
 /**
  * Title: Pricing Comparison
- * Slug: rivoframe/pricing-comparison
- * Categories: rivoframe, rivoframe-cards
+ * Slug: brightfold/pricing-comparison
+ * Categories: brightfold, brightfold-cards
  * Keywords: pricing, plans, comparison, two plans
  * Description: An intro with buttons beside two stacked plan cards, the first highlighted.
  *
- * @package RivoFrame
+ * @package Brightfold
  */
 
 if ( ! defined( 'ABSPATH' ) ) {
@@ -20,25 +20,25 @@ if ( ! defined( 'ABSPATH' ) ) {
 <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:42%"><!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|40"}},"layout":{"type":"default"}} -->
 <div class="wp-block-group"><!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"layout":{"type":"default"}} -->
 <div class="wp-block-group"><!-- wp:paragraph {"className":"is-style-pill"} -->
-<p class="is-style-pill"><?php echo esc_html_x( 'Plans', 'Pricing comparison eyebrow', 'rivoframe' ); ?></p>
+<p class="is-style-pill"><?php echo esc_html_x( 'Plans', 'Pricing comparison eyebrow', 'brightfold' ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:heading -->
-<h2 class="wp-block-heading"><?php echo esc_html_x( 'Plans that scale with you', 'Pricing comparison heading', 'rivoframe' ); ?></h2>
+<h2 class="wp-block-heading"><?php echo esc_html_x( 'Plans that scale with you', 'Pricing comparison heading', 'brightfold' ); ?></h2>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"textColor":"foreground-light","fontSize":"large"} -->
-<p class="has-foreground-light-color has-text-color has-large-font-size"><?php echo esc_html_x( 'Start small and upgrade when you need more sites or more help. Switch or cancel any time.', 'Pricing comparison description', 'rivoframe' ); ?></p>
+<p class="has-foreground-light-color has-text-color has-large-font-size"><?php echo esc_html_x( 'Start small and upgrade when you need more sites or more help. Switch or cancel any time.', 'Pricing comparison description', 'brightfold' ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
 <!-- wp:buttons {"style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"layout":{"type":"flex"}} -->
 <div class="wp-block-buttons"><!-- wp:button -->
-<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="#"><?php echo esc_html_x( 'Compare all plans', 'Pricing comparison button', 'rivoframe' ); ?></a></div>
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="#"><?php echo esc_html_x( 'Compare all plans', 'Pricing comparison button', 'brightfold' ); ?></a></div>
 <!-- /wp:button -->
 
 <!-- wp:button {"textColor":"foreground","className":"is-style-outline"} -->
-<div class="wp-block-button is-style-outline"><a class="wp-block-button__link has-foreground-color has-text-color wp-element-button" href="#"><?php echo esc_html_x( 'Talk to sales', 'Pricing comparison secondary button', 'rivoframe' ); ?></a></div>
+<div class="wp-block-button is-style-outline"><a class="wp-block-button__link has-foreground-color has-text-color wp-element-button" href="#"><?php echo esc_html_x( 'Talk to sales', 'Pricing comparison secondary button', 'brightfold' ); ?></a></div>
 <!-- /wp:button --></div>
 <!-- /wp:buttons --></div>
 <!-- /wp:group --></div>
@@ -51,27 +51,27 @@ if ( ! defined( 'ABSPATH' ) ) {
 <div class="wp-block-group"><!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|10"}},"layout":{"type":"flex","orientation":"vertical"}} -->
 <div class="wp-block-group"><!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"layout":{"type":"flex","flexWrap":"wrap","verticalAlignment":"center"}} -->
 <div class="wp-block-group"><!-- wp:heading {"level":3,"fontSize":"large"} -->
-<h3 class="wp-block-heading has-large-font-size"><?php echo esc_html_x( 'Growth', 'Pricing plan name', 'rivoframe' ); ?></h3>
+<h3 class="wp-block-heading has-large-font-size"><?php echo esc_html_x( 'Growth', 'Pricing plan name', 'brightfold' ); ?></h3>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"className":"is-style-pill"} -->
-<p class="is-style-pill"><?php echo esc_html_x( 'Recommended', 'Pricing badge', 'rivoframe' ); ?></p>
+<p class="is-style-pill"><?php echo esc_html_x( 'Recommended', 'Pricing badge', 'brightfold' ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
 <!-- wp:paragraph {"textColor":"foreground-light","fontSize":"small"} -->
-<p class="has-foreground-light-color has-text-color has-small-font-size"><?php echo esc_html_x( 'Five sites, priority support and an onboarding call.', 'Pricing plan description', 'rivoframe' ); ?></p>
+<p class="has-foreground-light-color has-text-color has-small-font-size"><?php echo esc_html_x( 'Five sites, priority support and an onboarding call.', 'Pricing plan description', 'brightfold' ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
 <!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|20"}},"layout":{"type":"flex","orientation":"vertical"}} -->
-<div class="wp-block-group"><!-- wp:paragraph {"className":"rivoframe-stat","style":{"typography":{"fontWeight":"800"}},"textColor":"foreground","fontSize":"xx-large"} -->
-<p class="rivoframe-stat has-foreground-color has-text-color has-xx-large-font-size" style="font-weight:800"><?php echo esc_html_x( '$79/mo', 'Pricing amount', 'rivoframe' ); ?></p>
+<div class="wp-block-group"><!-- wp:paragraph {"className":"brightfold-stat","style":{"typography":{"fontWeight":"800"}},"textColor":"foreground","fontSize":"xx-large"} -->
+<p class="brightfold-stat has-foreground-color has-text-color has-xx-large-font-size" style="font-weight:800"><?php echo esc_html_x( '$79/mo', 'Pricing amount', 'brightfold' ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:buttons {"style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"layout":{"type":"flex"}} -->
 <div class="wp-block-buttons"><!-- wp:button -->
-<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="#"><?php echo esc_html_x( 'Start Growth', 'Pricing button', 'rivoframe' ); ?></a></div>
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="#"><?php echo esc_html_x( 'Start Growth', 'Pricing button', 'brightfold' ); ?></a></div>
 <!-- /wp:button --></div>
 <!-- /wp:buttons --></div>
 <!-- /wp:group --></div>
@@ -82,22 +82,22 @@ if ( ! defined( 'ABSPATH' ) ) {
 <div class="wp-block-group is-style-card"><!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|40"}},"layout":{"type":"flex","flexWrap":"wrap","verticalAlignment":"center","justifyContent":"space-between"}} -->
 <div class="wp-block-group"><!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|10"}},"layout":{"type":"flex","orientation":"vertical"}} -->
 <div class="wp-block-group"><!-- wp:heading {"level":3,"fontSize":"large"} -->
-<h3 class="wp-block-heading has-large-font-size"><?php echo esc_html_x( 'Scale', 'Pricing plan name', 'rivoframe' ); ?></h3>
+<h3 class="wp-block-heading has-large-font-size"><?php echo esc_html_x( 'Scale', 'Pricing plan name', 'brightfold' ); ?></h3>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"textColor":"foreground-light","fontSize":"small"} -->
-<p class="has-foreground-light-color has-text-color has-small-font-size"><?php echo esc_html_x( 'Unlimited sites, a dedicated manager and custom patterns.', 'Pricing plan description', 'rivoframe' ); ?></p>
+<p class="has-foreground-light-color has-text-color has-small-font-size"><?php echo esc_html_x( 'Unlimited sites, a dedicated manager and custom patterns.', 'Pricing plan description', 'brightfold' ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
 <!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|20"}},"layout":{"type":"flex","orientation":"vertical"}} -->
-<div class="wp-block-group"><!-- wp:paragraph {"className":"rivoframe-stat","style":{"typography":{"fontWeight":"800"}},"textColor":"foreground","fontSize":"xx-large"} -->
-<p class="rivoframe-stat has-foreground-color has-text-color has-xx-large-font-size" style="font-weight:800"><?php echo esc_html_x( '$149/mo', 'Pricing amount', 'rivoframe' ); ?></p>
+<div class="wp-block-group"><!-- wp:paragraph {"className":"brightfold-stat","style":{"typography":{"fontWeight":"800"}},"textColor":"foreground","fontSize":"xx-large"} -->
+<p class="brightfold-stat has-foreground-color has-text-color has-xx-large-font-size" style="font-weight:800"><?php echo esc_html_x( '$149/mo', 'Pricing amount', 'brightfold' ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:buttons {"style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"layout":{"type":"flex"}} -->
 <div class="wp-block-buttons"><!-- wp:button {"textColor":"foreground","className":"is-style-outline"} -->
-<div class="wp-block-button is-style-outline"><a class="wp-block-button__link has-foreground-color has-text-color wp-element-button" href="#"><?php echo esc_html_x( 'Start Scale', 'Pricing button', 'rivoframe' ); ?></a></div>
+<div class="wp-block-button is-style-outline"><a class="wp-block-button__link has-foreground-color has-text-color wp-element-button" href="#"><?php echo esc_html_x( 'Start Scale', 'Pricing button', 'brightfold' ); ?></a></div>
 <!-- /wp:button --></div>
 <!-- /wp:buttons --></div>
 <!-- /wp:group --></div>

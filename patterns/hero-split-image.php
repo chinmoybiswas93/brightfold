@@ -1,12 +1,12 @@
 <?php
 /**
  * Title: Hero with Split Image Collage
- * Slug: rivoframe/hero-split-image
- * Categories: rivoframe, rivoframe-hero
+ * Slug: brightfold/hero-split-image
+ * Categories: brightfold, brightfold-hero
  * Keywords: hero, banner, collage, gallery, stats
  * Description: A hero with a framed photo collage on one side and a heading, description, buttons and three figures on the other.
  *
- * @package RivoFrame
+ * @package Brightfold
  */
 
 if ( ! defined( 'ABSPATH' ) ) {
@@ -22,11 +22,11 @@ if ( ! defined( 'ABSPATH' ) ) {
 <div class="wp-block-columns is-not-stacked-on-mobile" style="margin-top:0;margin-bottom:0"><!-- wp:column -->
 <div class="wp-block-column"><!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"layout":{"type":"default"}} -->
 <div class="wp-block-group"><!-- wp:image {"aspectRatio":"1","scale":"cover","sizeSlug":"large"} -->
-<figure class="wp-block-image size-large"><img src="<?php echo esc_url( get_template_directory_uri() . '/assets/images/workspace-tablet.webp' ); ?>" alt="<?php echo esc_attr_x( 'Keyboard, drawing tablet and mouse on a wooden desk', 'Image alt text', 'rivoframe' ); ?>" style="aspect-ratio:1;object-fit:cover"/></figure>
+<figure class="wp-block-image size-large"><img src="<?php echo esc_url( get_template_directory_uri() . '/assets/images/workspace-tablet.webp' ); ?>" alt="<?php echo esc_attr_x( 'Keyboard, drawing tablet and mouse on a wooden desk', 'Image alt text', 'brightfold' ); ?>" style="aspect-ratio:1;object-fit:cover"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:image {"aspectRatio":"3/4","scale":"cover","sizeSlug":"large"} -->
-<figure class="wp-block-image size-large"><img src="<?php echo esc_url( get_template_directory_uri() . '/assets/images/workspace-bright.webp' ); ?>" alt="<?php echo esc_attr_x( 'Bright workspace with a laptop, coffee and flowers', 'Image alt text', 'rivoframe' ); ?>" style="aspect-ratio:3/4;object-fit:cover"/></figure>
+<figure class="wp-block-image size-large"><img src="<?php echo esc_url( get_template_directory_uri() . '/assets/images/workspace-bright.webp' ); ?>" alt="<?php echo esc_attr_x( 'Bright workspace with a laptop, coffee and flowers', 'Image alt text', 'brightfold' ); ?>" style="aspect-ratio:3/4;object-fit:cover"/></figure>
 <!-- /wp:image --></div>
 <!-- /wp:group --></div>
 <!-- /wp:column -->
@@ -38,11 +38,11 @@ if ( ! defined( 'ABSPATH' ) ) {
 <!-- /wp:spacer -->
 
 <!-- wp:image {"aspectRatio":"3/4","scale":"cover","sizeSlug":"large"} -->
-<figure class="wp-block-image size-large"><img src="<?php echo esc_url( get_template_directory_uri() . '/assets/images/orchid.webp' ); ?>" alt="<?php echo esc_attr_x( 'White orchid on a desk', 'Image alt text', 'rivoframe' ); ?>" style="aspect-ratio:3/4;object-fit:cover"/></figure>
+<figure class="wp-block-image size-large"><img src="<?php echo esc_url( get_template_directory_uri() . '/assets/images/orchid.webp' ); ?>" alt="<?php echo esc_attr_x( 'White orchid on a desk', 'Image alt text', 'brightfold' ); ?>" style="aspect-ratio:3/4;object-fit:cover"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:image {"aspectRatio":"1","scale":"cover","sizeSlug":"large"} -->
-<figure class="wp-block-image size-large"><img src="<?php echo esc_url( get_template_directory_uri() . '/assets/images/typing.webp' ); ?>" alt="<?php echo esc_attr_x( 'Hands typing on a keyboard at a wooden desk', 'Image alt text', 'rivoframe' ); ?>" style="aspect-ratio:1;object-fit:cover"/></figure>
+<figure class="wp-block-image size-large"><img src="<?php echo esc_url( get_template_directory_uri() . '/assets/images/typing.webp' ); ?>" alt="<?php echo esc_attr_x( 'Hands typing on a keyboard at a wooden desk', 'Image alt text', 'brightfold' ); ?>" style="aspect-ratio:1;object-fit:cover"/></figure>
 <!-- /wp:image --></div>
 <!-- /wp:group --></div>
 <!-- /wp:column --></div>
@@ -53,24 +53,24 @@ if ( ! defined( 'ABSPATH' ) ) {
 <!-- wp:column {"verticalAlignment":"center","width":"52%"} -->
 <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:52%"><!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|40"}},"layout":{"type":"default"}} -->
 <div class="wp-block-group"><!-- wp:paragraph {"className":"is-style-pill"} -->
-<p class="is-style-pill"><?php echo esc_html_x( 'Design studio', 'Hero split-image eyebrow', 'rivoframe' ); ?></p>
+<p class="is-style-pill"><?php echo esc_html_x( 'Design studio', 'Hero split-image eyebrow', 'brightfold' ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:heading {"level":1,"style":{"typography":{"fontWeight":"800","letterSpacing":"-0.03em"}},"fontSize":"huge"} -->
-<h1 class="wp-block-heading has-huge-font-size" style="font-weight:800;letter-spacing:-0.03em"><?php echo esc_html_x( 'A studio built around the way you work', 'Hero split-image heading', 'rivoframe' ); ?></h1>
+<h1 class="wp-block-heading has-huge-font-size" style="font-weight:800;letter-spacing:-0.03em"><?php echo esc_html_x( 'A studio built around the way you work', 'Hero split-image heading', 'brightfold' ); ?></h1>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"textColor":"foreground-light","fontSize":"large"} -->
-<p class="has-foreground-light-color has-text-color has-large-font-size"><?php echo esc_html_x( 'From the first sketch to launch day, every step happens in one place. No handoffs, no lost context, no surprises.', 'Hero split-image description', 'rivoframe' ); ?></p>
+<p class="has-foreground-light-color has-text-color has-large-font-size"><?php echo esc_html_x( 'From the first sketch to launch day, every step happens in one place. No handoffs, no lost context, no surprises.', 'Hero split-image description', 'brightfold' ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:buttons {"style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"layout":{"type":"flex"}} -->
 <div class="wp-block-buttons"><!-- wp:button -->
-<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="#"><?php echo esc_html_x( 'Start a project', 'Hero split-image button', 'rivoframe' ); ?></a></div>
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="#"><?php echo esc_html_x( 'Start a project', 'Hero split-image button', 'brightfold' ); ?></a></div>
 <!-- /wp:button -->
 
 <!-- wp:button {"textColor":"foreground","className":"is-style-outline"} -->
-<div class="wp-block-button is-style-outline"><a class="wp-block-button__link has-foreground-color has-text-color wp-element-button" href="#"><?php echo esc_html_x( 'View our work', 'Hero split-image secondary button', 'rivoframe' ); ?></a></div>
+<div class="wp-block-button is-style-outline"><a class="wp-block-button__link has-foreground-color has-text-color wp-element-button" href="#"><?php echo esc_html_x( 'View our work', 'Hero split-image secondary button', 'brightfold' ); ?></a></div>
 <!-- /wp:button --></div>
 <!-- /wp:buttons -->
 
@@ -80,32 +80,32 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 <!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|40"}},"layout":{"type":"grid","columnCount":3,"minimumColumnWidth":"7rem"}} -->
 <div class="wp-block-group"><!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|10"}},"layout":{"type":"default"}} -->
-<div class="wp-block-group"><!-- wp:paragraph {"className":"rivoframe-stat","style":{"typography":{"fontWeight":"800","letterSpacing":"-0.02em","lineHeight":"1.1"}},"textColor":"foreground","fontSize":"xx-large"} -->
-<p class="rivoframe-stat has-foreground-color has-text-color has-xx-large-font-size" style="font-weight:800;letter-spacing:-0.02em;line-height:1.1"><?php echo esc_html_x( '12', 'Inline stat number', 'rivoframe' ); ?></p>
+<div class="wp-block-group"><!-- wp:paragraph {"className":"brightfold-stat","style":{"typography":{"fontWeight":"800","letterSpacing":"-0.02em","lineHeight":"1.1"}},"textColor":"foreground","fontSize":"xx-large"} -->
+<p class="brightfold-stat has-foreground-color has-text-color has-xx-large-font-size" style="font-weight:800;letter-spacing:-0.02em;line-height:1.1"><?php echo esc_html_x( '12', 'Inline stat number', 'brightfold' ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"textColor":"foreground-light","fontSize":"small"} -->
-<p class="has-foreground-light-color has-text-color has-small-font-size"><?php echo esc_html_x( 'Years of practice', 'Inline stat label', 'rivoframe' ); ?></p>
+<p class="has-foreground-light-color has-text-color has-small-font-size"><?php echo esc_html_x( 'Years of practice', 'Inline stat label', 'brightfold' ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
 <!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|10"}},"layout":{"type":"default"}} -->
-<div class="wp-block-group"><!-- wp:paragraph {"className":"rivoframe-stat","style":{"typography":{"fontWeight":"800","letterSpacing":"-0.02em","lineHeight":"1.1"}},"textColor":"foreground","fontSize":"xx-large"} -->
-<p class="rivoframe-stat has-foreground-color has-text-color has-xx-large-font-size" style="font-weight:800;letter-spacing:-0.02em;line-height:1.1"><?php echo esc_html_x( '96%', 'Inline stat number', 'rivoframe' ); ?></p>
+<div class="wp-block-group"><!-- wp:paragraph {"className":"brightfold-stat","style":{"typography":{"fontWeight":"800","letterSpacing":"-0.02em","lineHeight":"1.1"}},"textColor":"foreground","fontSize":"xx-large"} -->
+<p class="brightfold-stat has-foreground-color has-text-color has-xx-large-font-size" style="font-weight:800;letter-spacing:-0.02em;line-height:1.1"><?php echo esc_html_x( '96%', 'Inline stat number', 'brightfold' ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"textColor":"foreground-light","fontSize":"small"} -->
-<p class="has-foreground-light-color has-text-color has-small-font-size"><?php echo esc_html_x( 'Client retention', 'Inline stat label', 'rivoframe' ); ?></p>
+<p class="has-foreground-light-color has-text-color has-small-font-size"><?php echo esc_html_x( 'Client retention', 'Inline stat label', 'brightfold' ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
 <!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|10"}},"layout":{"type":"default"}} -->
-<div class="wp-block-group"><!-- wp:paragraph {"className":"rivoframe-stat","style":{"typography":{"fontWeight":"800","letterSpacing":"-0.02em","lineHeight":"1.1"}},"textColor":"foreground","fontSize":"xx-large"} -->
-<p class="rivoframe-stat has-foreground-color has-text-color has-xx-large-font-size" style="font-weight:800;letter-spacing:-0.02em;line-height:1.1"><?php echo esc_html_x( '180+', 'Inline stat number', 'rivoframe' ); ?></p>
+<div class="wp-block-group"><!-- wp:paragraph {"className":"brightfold-stat","style":{"typography":{"fontWeight":"800","letterSpacing":"-0.02em","lineHeight":"1.1"}},"textColor":"foreground","fontSize":"xx-large"} -->
+<p class="brightfold-stat has-foreground-color has-text-color has-xx-large-font-size" style="font-weight:800;letter-spacing:-0.02em;line-height:1.1"><?php echo esc_html_x( '180+', 'Inline stat number', 'brightfold' ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"textColor":"foreground-light","fontSize":"small"} -->
-<p class="has-foreground-light-color has-text-color has-small-font-size"><?php echo esc_html_x( 'Projects delivered', 'Inline stat label', 'rivoframe' ); ?></p>
+<p class="has-foreground-light-color has-text-color has-small-font-size"><?php echo esc_html_x( 'Projects delivered', 'Inline stat label', 'brightfold' ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></div>

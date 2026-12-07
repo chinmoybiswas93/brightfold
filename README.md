@@ -1,4 +1,4 @@
-# RivoFrame
+# Brightfold
 
 A clean, modern WordPress block theme with Full Site Editing (FSE) support and optional WooCommerce styling.
 
@@ -18,7 +18,7 @@ A clean, modern WordPress block theme with Full Site Editing (FSE) support and o
 ## Theme Structure
 
 ```
-rivoframe/
+brightfold/
 ├── assets/
 │   ├── css/
 │   │   ├── theme.css           # Supplementary styles (avatars, content safety)
@@ -27,7 +27,7 @@ rivoframe/
 │   └── images/                 # CC0 photos used by patterns (credits in readme.txt)
 ├── bin/build-zip.sh            # Release zip builder (excluded from the zip)
 ├── context/                    # Internal docs for contributors (excluded)
-├── languages/rivoframe.pot     # Translation template
+├── languages/brightfold.pot     # Translation template
 ├── parts/
 │   ├── header.html             # Default site header
 │   ├── header-centered.html    # Centered logo + nav variant
@@ -69,13 +69,13 @@ rivoframe/
 ## Page Layouts
 
 The **Page Layouts** pattern category holds six full pages. Each one is a list of
-references to the section patterns (`<!-- wp:pattern {"slug":"rivoframe/…"} /-->`),
+references to the section patterns (`<!-- wp:pattern {"slug":"brightfold/…"} /-->`),
 so a fix to a section reaches every page that uses it. When creating a new page,
 WordPress offers these in the "Choose a pattern" modal.
 
 ## Front page
 
-`templates/front-page.html` renders `rivoframe/hidden-front-page`, a landing page
+`templates/front-page.html` renders `brightfold/hidden-front-page`, a landing page
 assembled from the section patterns with a real latest-posts grid. The
 `frontpage_template_hierarchy` filter in `functions.php` drops it whenever
 **Settings → Reading** has a static front page, so that page renders through
@@ -84,7 +84,7 @@ assembled from the section patterns with a real latest-posts grid. The
 ## Building a release
 
 `bin/build-zip.sh` checks that the version matches in `style.css`, `readme.txt`
-and `functions.php`, lints PHP, then writes `dist/rivoframe-<version>.zip`
+and `functions.php`, lints PHP, then writes `dist/brightfold-<version>.zip`
 using `.distignore`.
 
 ## Style Variations
@@ -131,10 +131,10 @@ Buttons are deliberately not styled here — WooCommerce defers to the theme's
 
 ### From a Plugin
 
-Use the `rivoframe_custom_templates` filter:
+Use the `brightfold_custom_templates` filter:
 
 ```php
-add_filter( 'rivoframe_custom_templates', function( $templates ) {
+add_filter( 'brightfold_custom_templates', function( $templates ) {
     $templates[] = array(
         'name'      => 'single-listing',
         'title'     => 'Single Listing',

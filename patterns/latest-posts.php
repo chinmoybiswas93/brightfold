@@ -1,12 +1,12 @@
 <?php
 /**
  * Title: Latest Posts
- * Slug: rivoframe/latest-posts
- * Categories: rivoframe, rivoframe-cards
+ * Slug: brightfold/latest-posts
+ * Categories: brightfold, brightfold-cards
  * Keywords: blog, posts, news, articles, latest
  * Description: A section intro above the three most recent posts as cards.
  *
- * @package RivoFrame
+ * @package Brightfold
  */
 
 if ( ! defined( 'ABSPATH' ) ) {
@@ -18,17 +18,17 @@ if ( ! defined( 'ABSPATH' ) ) {
 <div class="wp-block-group alignwide"><!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|40"}},"layout":{"type":"flex","flexWrap":"wrap","verticalAlignment":"bottom","justifyContent":"space-between"}} -->
 <div class="wp-block-group"><!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"layout":{"type":"default"}} -->
 <div class="wp-block-group"><!-- wp:paragraph {"className":"is-style-pill"} -->
-<p class="is-style-pill"><?php echo esc_html_x( 'From the blog', 'Latest posts eyebrow', 'rivoframe' ); ?></p>
+<p class="is-style-pill"><?php echo esc_html_x( 'From the blog', 'Latest posts eyebrow', 'brightfold' ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:heading -->
-<h2 class="wp-block-heading"><?php echo esc_html_x( 'Latest articles', 'Latest posts heading', 'rivoframe' ); ?></h2>
+<h2 class="wp-block-heading"><?php echo esc_html_x( 'Latest articles', 'Latest posts heading', 'brightfold' ); ?></h2>
 <!-- /wp:heading --></div>
 <!-- /wp:group -->
 
 <!-- wp:buttons {"style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"layout":{"type":"flex"}} -->
 <div class="wp-block-buttons"><!-- wp:button {"textColor":"foreground","className":"is-style-outline"} -->
-<div class="wp-block-button is-style-outline"><a class="wp-block-button__link has-foreground-color has-text-color wp-element-button" href="#"><?php echo esc_html_x( 'View all posts', 'Latest posts button', 'rivoframe' ); ?></a></div>
+<div class="wp-block-button is-style-outline"><a class="wp-block-button__link has-foreground-color has-text-color wp-element-button" href="#"><?php echo esc_html_x( 'View all posts', 'Latest posts button', 'brightfold' ); ?></a></div>
 <!-- /wp:button --></div>
 <!-- /wp:buttons --></div>
 <!-- /wp:group -->
@@ -50,7 +50,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 <!-- wp:query-no-results -->
 <!-- wp:paragraph {"style":{"typography":{"textAlign":"center"}},"textColor":"foreground-light"} -->
-<p class="has-text-align-center has-foreground-light-color has-text-color"><?php echo esc_html_x( 'Your first posts will appear here.', 'No posts message', 'rivoframe' ); ?></p>
+<p class="has-text-align-center has-foreground-light-color has-text-color"><?php echo esc_html_x( 'Your first posts will appear here.', 'No posts message', 'brightfold' ); ?></p>
 <!-- /wp:paragraph -->
 <!-- /wp:query-no-results --></div>
 <!-- /wp:query --></div>

@@ -1,4 +1,4 @@
-=== RivoFrame ===
+=== Brightfold ===
 Contributors: chinmoy709
 Requires at least: 7.1
 Tested up to: 7.1
@@ -11,7 +11,7 @@ A clean, modern block theme for Full Site Editing, with optional styling for Woo
 
 == Description ==
 
-RivoFrame is a block theme built for the Site Editor. Its design lives in theme.json: a self-hosted Inter typeface, a fixed type scale, a calm blue palette and consistent spacing. Every template, header and footer can be edited visually.
+Brightfold is a block theme built for the Site Editor. Its design lives in theme.json: a self-hosted Inter typeface, a fixed type scale, a calm blue palette and consistent spacing. Every template, header and footer can be edited visually.
 
 * Three style variations (Default, Forest, Midnight), plus System Sans and Serif Headings typography presets.
 * A ready-made landing page on the front page of a new site, built from the theme's own patterns, with your latest posts.
@@ -20,11 +20,11 @@ RivoFrame is a block theme built for the Site Editor. Its design lives in theme.
 * Default, centered and minimal headers, with a multi-column footer and a slim footer to swap between.
 * "Content width, no title" and "Full width, no title" page templates.
 
-RivoFrame needs no plugins. When WooCommerce is active, the theme styles the shop, product, cart, checkout, order confirmation and My Account screens with the same design tokens, so each style variation re-colours the store too. Without WooCommerce, none of that code runs.
+Brightfold needs no plugins. When WooCommerce is active, the theme styles the shop, product, cart, checkout, order confirmation and My Account screens with the same design tokens, so each style variation re-colours the store too. Without WooCommerce, none of that code runs.
 
 == Frequently Asked Questions ==
 
-= Does RivoFrame require any plugins? =
+= Does Brightfold require any plugins? =
 
 No. Every feature works with WordPress alone. WooCommerce is supported but optional.
 
@@ -34,7 +34,7 @@ Go to Appearance → Editor → Styles. Pick a style variation, or change indivi
 
 = Why does my front page show a sample landing page? =
 
-On a site that shows its latest posts on the front page, RivoFrame displays a landing page made from its patterns, with your newest posts in the "Latest articles" section. To replace it, set a static front page under Settings → Reading, or edit the Front Page template in Appearance → Editor → Templates. With a static front page set, your page's own content is shown.
+On a site that shows its latest posts on the front page, Brightfold displays a landing page made from its patterns, with your newest posts in the "Latest articles" section. To replace it, set a static front page under Settings → Reading, or edit the Front Page template in Appearance → Editor → Templates. With a static front page set, your page's own content is shown.
 
 = How do I switch the header or footer? =
 
@@ -42,7 +42,7 @@ Go to Appearance → Editor → Patterns → Template Parts, open the header or 
 
 = Can plugins add page templates? =
 
-Yes. A plugin can add entries through the `rivoframe_custom_templates` filter. Each entry is an array with `name`, `title` and an optional `postTypes`.
+Yes. A plugin can add entries through the `brightfold_custom_templates` filter. Each entry is an array with `name`, `title` and an optional `postTypes`.
 
 = Which languages does the bundled font cover? =
 
@@ -55,8 +55,8 @@ The bundled Inter file covers Latin characters. For other scripts, switch to the
 
 == Copyright ==
 
-RivoFrame WordPress Theme, (C) 2026 Chinmoy Biswas.
-RivoFrame is distributed under the terms of the GNU GPL.
+Brightfold WordPress Theme, (C) 2026 Chinmoy Biswas.
+Brightfold is distributed under the terms of the GNU GPL.
 
 This program is free software: you can redistribute it and/or modify
 it under the terms of the GNU General Public License as published by

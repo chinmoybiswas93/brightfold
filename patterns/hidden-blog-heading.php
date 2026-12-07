@@ -1,11 +1,11 @@
 <?php
 /**
  * Title: Blog heading
- * Slug: rivoframe/hidden-blog-heading
+ * Slug: brightfold/hidden-blog-heading
  * Inserter: no
  * Description: Page title shown above the posts page.
  *
- * @package RivoFrame
+ * @package Brightfold
  */
 
 if ( ! defined( 'ABSPATH' ) ) {
@@ -13,5 +13,5 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 ?>
 <!-- wp:heading {"level":1,"style":{"spacing":{"margin":{"top":"0","bottom":"0"}}}} -->
-<h1 class="wp-block-heading" style="margin-top:0;margin-bottom:0"><?php esc_html_e( 'Blog', 'rivoframe' ); ?></h1>
+<h1 class="wp-block-heading" style="margin-top:0;margin-bottom:0"><?php esc_html_e( 'Blog', 'brightfold' ); ?></h1>
 <!-- /wp:heading -->

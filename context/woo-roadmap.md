@@ -6,10 +6,10 @@ These features changed how WooCommerce *behaves*, beyond how it looks. They were
 
 | Feature | Was | Notes for re-adding |
 |---|---|---|
-| AJAX single-product add-to-cart | `assets/js/single-add-to-cart.js`, `rivoframe_ajax_add_to_cart()` | Add a nonce, or at least `wp_unslash`/`sanitize_key` on the `$_REQUEST` flag, before re-shipping. |
+| AJAX single-product add-to-cart | `assets/js/single-add-to-cart.js`, `brightfold_ajax_add_to_cart()` | Add a nonce, or at least `wp_unslash`/`sanitize_key` on the `$_REQUEST` flag, before re-shipping. |
 | Archive "Add to cart" → "View cart" fold-in plus spinner | `assets/js/product-button-cart.js` | Depends on WooCommerce Blocks' **private** Interactivity markup (`data-wp-text`, `hidden`). Re-verify against the current `ProductButton.php`. |
 | Quantity −/+ stepper | `assets/js/quantity-stepper.js` | For v1 the native number spinners were restored (the `::-webkit-*-spin-button` hide rules were removed) and the field widened to 72px. |
-| "Sold Out" badge text | `rivoframe_availability_text()` on `woocommerce_get_availability_text` | v1 shows Woo's own "Out of stock" text. Check that it fits the badge box in `woocommerce.css` §17. |
+| "Sold Out" badge text | `brightfold_availability_text()` on `woocommerce_get_availability_text` | v1 shows Woo's own "Out of stock" text. Check that it fits the badge box in `woocommerce.css` §17. |
 | My Account title stays "My account" on endpoints | `remove_filter( 'the_title', 'wc_page_endpoint_title' )` on `wp` | v1 shows Woo's default titles ("Orders", "Addresses" and so on). |
 
 ## Precedent: Blocksy 2.1.64 (WordPress.org approved)

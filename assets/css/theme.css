@@ -1,5 +1,5 @@
 /**
- * RivoFrame - Custom Styles
+ * Brightfold - Custom Styles
  *
  * Additional styles that complement theme.json settings.
  * Keep this file minimal — prefer using theme.json for styling.
@@ -43,7 +43,7 @@ body.archive .wp-block-cover.alignwide {
  * drift onto different axes - which is exactly what happened when they were
  * aligned independently. The children are already max-width capped with auto
  * margins by the constrained layout, so only the inline alignment is needed. */
-.rivoframe-page-header {
+.brightfold-page-header {
     text-align: center;
     display: flex;
     flex-direction: column;
@@ -107,7 +107,7 @@ header .wp-block-search__button svg,
 
 /* Page header band.
  *
- * Every template that shows a title band uses `.rivoframe-page-header`, and
+ * Every template that shows a title band uses `.brightfold-page-header`, and
  * the geometry used to be written into each template's block attributes —
  * which is how the product archives drifted to a 250px band while `page`,
  * `index`, `home`, `search` and `archive` stayed at 133px. The templates now
@@ -119,7 +119,7 @@ header .wp-block-search__button svg,
  * specificity, so a class selector overrides exactly the sides it names.
  * The flex column is what centres a short title inside the 150px, which
  * `min-height` alone would leave sitting at the top. */
-.rivoframe-page-header {
+.brightfold-page-header {
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -132,28 +132,28 @@ header .wp-block-search__button svg,
  * inline width set by the block, so its dimensions are constrained here too
  * for saved header variations. An empty logo block is removed entirely, which
  * means a site without a logo does not retain an unexplained blank space. */
-.rivoframe-branding {
+.brightfold-branding {
     gap: 0.75rem;
     min-width: 0;
 }
 
-.rivoframe-branding .wp-block-site-logo {
+.brightfold-branding .wp-block-site-logo {
     flex: 0 0 48px;
     width: 48px !important;
     margin: 0;
     line-height: 0;
 }
 
-.rivoframe-branding .wp-block-site-logo:not(:has(img)) {
+.brightfold-branding .wp-block-site-logo:not(:has(img)) {
     display: none;
 }
 
-.rivoframe-branding .wp-block-site-logo a {
+.brightfold-branding .wp-block-site-logo a {
     display: block;
     line-height: 0;
 }
 
-.rivoframe-branding .wp-block-site-logo img {
+.brightfold-branding .wp-block-site-logo img {
     display: block;
     width: 100%;
     max-width: 100%;
@@ -163,7 +163,7 @@ header .wp-block-search__button svg,
     object-fit: contain;
 }
 
-.rivoframe-branding .wp-block-site-title {
+.brightfold-branding .wp-block-site-title {
     margin: 0;
     line-height: 1.15;
 }
@@ -251,7 +251,7 @@ a {
 /* Initial-circle avatars used by the social-proof, checklist and testimonial
    patterns in place of portrait photos. A paragraph block carries the
    initials; this turns it into a fixed circle. */
-.rivoframe-avatar {
+.brightfold-avatar {
     display: inline-flex;
     flex: 0 0 auto;
     align-items: center;
@@ -268,18 +268,18 @@ a {
     letter-spacing: 0.02em;
 }
 
-.rivoframe-avatar.is-small {
+.brightfold-avatar.is-small {
     width: 28px;
     height: 28px;
     font-size: 10px;
 }
 
-.rivoframe-avatar.is-large {
+.brightfold-avatar.is-large {
     width: 60px;
     height: 60px;
 }
 
-.rivoframe-avatar.has-accent-ring {
+.brightfold-avatar.has-accent-ring {
     border: 3px solid var(--wp--preset--color--accent);
 }
 
@@ -334,15 +334,15 @@ video {
     margin-inline: auto;
 }
 
-.rivoframe-stat {
+.brightfold-stat {
     font-variant-numeric: tabular-nums;
 }
 
-.rivoframe-avatar-stack > .rivoframe-avatar + .rivoframe-avatar {
+.brightfold-avatar-stack > .brightfold-avatar + .brightfold-avatar {
     margin-inline-start: -12px;
 }
 
-.rivoframe-avatar-stack > .rivoframe-avatar {
+.brightfold-avatar-stack > .brightfold-avatar {
     border: 3px solid var(--wp--preset--color--background);
 }
 
@@ -377,74 +377,74 @@ video {
     box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--wp--preset--color--primary) 22%, transparent);
 }
 
-.rivoframe-avatar.is-xl {
+.brightfold-avatar.is-xl {
     width: 72px;
     height: 72px;
     font-size: var(--wp--preset--font-size--large);
 }
 
-.rivoframe-avatar-stack.is-on-ink > .rivoframe-avatar {
+.brightfold-avatar-stack.is-on-ink > .brightfold-avatar {
     border-color: var(--wp--preset--color--ink);
 }
 
 /* Plain link lists in the footer columns. */
-.is-style-rivoframe-plain {
+.is-style-brightfold-plain {
     list-style: none;
     margin: 0;
     padding-inline-start: 0;
 }
 
-.is-style-rivoframe-plain li + li {
+.is-style-brightfold-plain li + li {
     margin-block-start: var(--wp--preset--spacing--20);
 }
 
-.is-style-rivoframe-plain a,
+.is-style-brightfold-plain a,
 .wp-block-template-part p a {
     color: var(--wp--preset--color--foreground-light);
 }
 
-.is-style-rivoframe-plain a:hover,
+.is-style-brightfold-plain a:hover,
 .wp-block-template-part p a:hover {
     color: var(--wp--preset--color--primary);
 }
 
 /* FAQ accordion: each question is a bordered row with a roomy toggle. */
-.rivoframe-faq .wp-block-accordion-item {
+.brightfold-faq .wp-block-accordion-item {
     border: 1px solid var(--wp--preset--color--line);
     border-radius: var(--wp--custom--radius--card);
     background: var(--wp--preset--color--background);
     padding: 0 var(--wp--preset--spacing--40);
 }
 
-.rivoframe-faq .wp-block-accordion-item + .wp-block-accordion-item {
+.brightfold-faq .wp-block-accordion-item + .wp-block-accordion-item {
     margin-block-start: var(--wp--preset--spacing--30);
 }
 
-.rivoframe-faq .wp-block-accordion-heading {
+.brightfold-faq .wp-block-accordion-heading {
     margin: 0;
     font-size: var(--wp--preset--font-size--medium);
     letter-spacing: normal;
 }
 
-.rivoframe-faq .wp-block-accordion-heading__toggle {
+.brightfold-faq .wp-block-accordion-heading__toggle {
     padding-block: var(--wp--preset--spacing--40);
     color: var(--wp--preset--color--foreground);
     font-weight: 600;
 }
 
-.rivoframe-faq .wp-block-accordion-heading__toggle-icon {
+.brightfold-faq .wp-block-accordion-heading__toggle-icon {
     color: var(--wp--preset--color--primary);
     font-size: 1.25em;
 }
 
-.rivoframe-faq .wp-block-accordion-panel {
+.brightfold-faq .wp-block-accordion-panel {
     padding-block-end: var(--wp--preset--spacing--40);
 }
 
 /* The header button hides on small screens, where the overlay menu takes over. */
 @media (max-width: 599px) {
-    .wp-block-template-part .rivoframe-header-cta,
-    header .rivoframe-header-cta {
+    .wp-block-template-part .brightfold-header-cta,
+    header .brightfold-header-cta {
         display: none;
     }
 }
@@ -455,7 +455,7 @@ video {
     background-color: var(--wp--preset--color--background);
 }
 
-.rivoframe-avatar-stack > .rivoframe-avatar.is-small {
+.brightfold-avatar-stack > .brightfold-avatar.is-small {
     width: 32px;
     height: 32px;
     border-width: 2px;
@@ -483,11 +483,11 @@ p {
 }
 
 /* Single post header: everything on one centred axis. */
-.rivoframe-post-header {
+.brightfold-post-header {
     text-align: center;
 }
 
-.rivoframe-post-header .wp-block-breadcrumbs ol {
+.brightfold-post-header .wp-block-breadcrumbs ol {
     justify-content: center;
 }
 
@@ -504,21 +504,21 @@ p {
 
 /* Author card: the text column takes the remaining width and the avatar
    never squashes. */
-.rivoframe-author-card > .is-vertical {
+.brightfold-author-card > .is-vertical {
     flex: 1 1 0;
     min-width: 0;
 }
 
-.rivoframe-author-card .wp-block-avatar {
+.brightfold-author-card .wp-block-avatar {
     flex-shrink: 0;
 }
 
-.rivoframe-author-card .wp-block-avatar img {
+.brightfold-author-card .wp-block-avatar img {
     display: block;
 }
 
 @media (max-width: 599px) {
-    .rivoframe-author-card {
+    .brightfold-author-card {
         align-items: flex-start;
     }
 }

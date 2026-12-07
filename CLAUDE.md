@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this is
 
-RivoFrame — a standalone, independent WordPress block theme (Full Site Editing). No plugin dependency, no CPT coupling. Text domain: `rivoframe`. No build step, no package manager — pure PHP/HTML/JSON, edit files directly.
+Brightfold — a standalone, independent WordPress block theme (Full Site Editing). No plugin dependency, no CPT coupling. Text domain: `brightfold`. No build step, no package manager — pure PHP/HTML/JSON, edit files directly.
 
 ## Commands
 

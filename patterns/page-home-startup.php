@@ -1,8 +1,8 @@
 <?php
 /**
  * Title: Startup Home Page
- * Slug: rivoframe/page-home-startup
- * Categories: rivoframe-pages
+ * Slug: brightfold/page-home-startup
+ * Categories: brightfold-pages
  * Keywords: home, startup, saas, product, landing
  * Block Types: core/post-content
  * Post Types: page
@@ -10,23 +10,23 @@
  * Template Types: front-page, home
  * Description: A product home page: dark hero with figures, client logos, features, how it works, pricing, questions and a call to action.
  *
- * @package RivoFrame
+ * @package Brightfold
  */
 
 if ( ! defined( 'ABSPATH' ) ) {
     exit;
 }
 ?>
-<!-- wp:pattern {"slug":"rivoframe/hero-stats"} /-->
+<!-- wp:pattern {"slug":"brightfold/hero-stats"} /-->
 
-<!-- wp:pattern {"slug":"rivoframe/logo-strip"} /-->
+<!-- wp:pattern {"slug":"brightfold/logo-strip"} /-->
 
-<!-- wp:pattern {"slug":"rivoframe/card-grid"} /-->
+<!-- wp:pattern {"slug":"brightfold/card-grid"} /-->
 
-<!-- wp:pattern {"slug":"rivoframe/features-alternating"} /-->
+<!-- wp:pattern {"slug":"brightfold/features-alternating"} /-->
 
-<!-- wp:pattern {"slug":"rivoframe/pricing"} /-->
+<!-- wp:pattern {"slug":"brightfold/pricing"} /-->
 
-<!-- wp:pattern {"slug":"rivoframe/faq"} /-->
+<!-- wp:pattern {"slug":"brightfold/faq"} /-->
 
-<!-- wp:pattern {"slug":"rivoframe/call-to-action"} /-->
+<!-- wp:pattern {"slug":"brightfold/call-to-action"} /-->

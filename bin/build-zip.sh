@@ -1,17 +1,17 @@
 #!/usr/bin/env bash
 #
-# Build the WordPress.org release zip: dist/rivoframe-<version>.zip.
+# Build the WordPress.org release zip: dist/brightfold-<version>.zip.
 # Copies the theme minus everything in .distignore, lints every PHP file,
 # checks the style.css and functions.php versions agree, then zips.
 #
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
-SLUG="rivoframe"
+SLUG="brightfold"
 cd "$ROOT"
 
 VERSION="$(sed -n 's/^Version: *//p' style.css | tr -d '[:space:]')"
-CONST_VERSION="$(sed -n "s/.*define( 'RIVOFRAME_VERSION', '\([^']*\)' ).*/\1/p" functions.php)"
+CONST_VERSION="$(sed -n "s/.*define( 'BRIGHTFOLD_VERSION', '\([^']*\)' ).*/\1/p" functions.php)"
 
 if [ -z "$VERSION" ] || [ "$VERSION" != "$CONST_VERSION" ]; then
     echo "Version mismatch: style.css='$VERSION' functions.php='$CONST_VERSION'" >&2

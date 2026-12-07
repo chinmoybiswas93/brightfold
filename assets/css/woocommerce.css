@@ -1,5 +1,5 @@
 /**
- * RivoFrame - WooCommerce Styles
+ * Brightfold - WooCommerce Styles
  *
  * The theme drops WooCommerce's three classic stylesheets
  * (woocommerce-layout, woocommerce-smallscreen, woocommerce-general) and styles
@@ -43,17 +43,17 @@
     --wc-blue: var(--wp--custom--status--info);
     --wc-destructive: var(--wp--custom--status--error);
 
-    /* RivoFrame-local Woo tokens. */
-    --rivoframe-wc-gap: var(--wp--preset--spacing--40);
-    --rivoframe-wc-radius: var(--wp--custom--border--radius);
-    --rivoframe-wc-border: 1px solid var(--wp--preset--color--line);
+    /* Brightfold-local Woo tokens. */
+    --brightfold-wc-gap: var(--wp--preset--spacing--40);
+    --brightfold-wc-radius: var(--wp--custom--border--radius);
+    --brightfold-wc-border: 1px solid var(--wp--preset--color--line);
 
     /* Used height of .woocommerce form .form-row input.input-text (section 4):
        7px padding top and bottom, 1px border top and bottom, medium/1.5 text
        — 40px in total. Derived rather than hardcoded so it tracks the
        font-size preset, and so section 13's select2 re-skin stays the same
        height as a native field without repeating the arithmetic. */
-    --rivoframe-wc-field-height: calc(
+    --brightfold-wc-field-height: calc(
         (7px * 2) + 2px + (var(--wp--preset--font-size--medium) * 1.5)
     );
 }
@@ -194,7 +194,7 @@ p.no-comments {
     list-style: none;
     background-color: var(--wp--preset--color--background-alt);
     border-inline-start: 3px solid var(--wp--preset--color--primary);
-    border-radius: var(--rivoframe-wc-radius);
+    border-radius: var(--brightfold-wc-radius);
     font-size: var(--wp--preset--font-size--small);
     color: var(--wp--preset--color--foreground);
 }
@@ -263,7 +263,7 @@ p.demo_store a {
     padding: 15px 20px !important;
     background-color: var(--wp--preset--color--surface);
     border: 0;
-    border-radius: var(--rivoframe-wc-radius);
+    border-radius: var(--brightfold-wc-radius);
     color: var(--wp--preset--color--foreground);
     font-size: var(--wp--preset--font-size--small);
 }
@@ -272,7 +272,7 @@ p.demo_store a {
    on every one of them: wc-blocks.css colours the bar through
    `.wc-block-components-notice-banner.is-info` (0-2-0) and outlines it through
    the bare class (0-1-0), both of which would otherwise win on source order —
-   `rivoframe-woocommerce` declares no dependency on the Woo block sheets, so
+   `brightfold-woocommerce` declares no dependency on the Woo block sheets, so
    their relative order is not guaranteed. */
 
 /* Woo's own icon is a filled disc — a white glyph knocked out of a status
@@ -325,7 +325,7 @@ p.demo_store a {
  *    `.…notice-banner > .…__content .wc-forward` (0-3-0), which outranks the
  *    obvious `.…__content > .button` (0-2-0) and pins a 20px left margin. The
  *    class name is doubled below to reach 0-4-0 and win outright, rather than
- *    relying on stylesheet order — `rivoframe-woocommerce` declares no
+ *    relying on stylesheet order — `brightfold-woocommerce` declares no
  *    dependency on the Woo block sheets, so their relative order is not
  *    actually guaranteed.
  *  - Colour and padding. That same rule sets `background: transparent` and
@@ -405,8 +405,8 @@ p.demo_store a {
     padding: 7px 16px;
     color: var(--wp--preset--color--foreground);
     background-color: var(--wp--preset--color--background-alt);
-    border: var(--rivoframe-wc-border);
-    border-radius: var(--rivoframe-wc-radius);
+    border: var(--brightfold-wc-border);
+    border-radius: var(--brightfold-wc-radius);
     font-family: inherit;
     font-size: var(--wp--preset--font-size--medium);
     line-height: 1.5;
@@ -478,7 +478,7 @@ p.demo_store a {
     margin: 0 0 var(--wp--preset--spacing--40);
     padding: 24px 30px 30px;
     border: 1px dashed var(--wp--preset--color--line);
-    border-radius: var(--rivoframe-wc-radius);
+    border-radius: var(--brightfold-wc-radius);
 }
 
 .woocommerce form fieldset legend {
@@ -543,7 +543,7 @@ p.demo_store a {
 
 .woocommerce-password-strength {
     padding: var(--wp--preset--spacing--20) var(--wp--preset--spacing--30);
-    border-radius: var(--rivoframe-wc-radius);
+    border-radius: var(--brightfold-wc-radius);
     font-size: var(--wp--preset--font-size--small);
     font-weight: 600;
     text-align: center;
@@ -579,8 +579,8 @@ p.demo_store a {
     width: 100%;
     border-collapse: collapse;
     margin: 0 0 var(--wp--preset--spacing--50);
-    border: var(--rivoframe-wc-border);
-    border-radius: var(--rivoframe-wc-radius);
+    border: var(--brightfold-wc-border);
+    border-radius: var(--brightfold-wc-radius);
     overflow: hidden;
     font-size: var(--wp--preset--font-size--small);
 }
@@ -591,13 +591,13 @@ p.demo_store a {
     font-weight: 600;
     padding: var(--wp--preset--spacing--30) var(--wp--preset--spacing--40);
     background-color: var(--wp--preset--color--background-alt);
-    border-bottom: var(--rivoframe-wc-border);
+    border-bottom: var(--brightfold-wc-border);
 }
 
 .woocommerce table.shop_table td,
 .woocommerce table.shop_attributes td {
     padding: var(--wp--preset--spacing--30) var(--wp--preset--spacing--40);
-    border-bottom: var(--rivoframe-wc-border);
+    border-bottom: var(--brightfold-wc-border);
     vertical-align: middle;
 }
 
@@ -634,7 +634,7 @@ p.demo_store a {
 .woocommerce table.shop_attributes th,
 .woocommerce table.shop_attributes td {
     padding: 10px 16px;
-    border-bottom: var(--rivoframe-wc-border);
+    border-bottom: var(--brightfold-wc-border);
     background-color: transparent;
     font-weight: 400;
     vertical-align: middle;
@@ -644,7 +644,7 @@ p.demo_store a {
    the reference draws the attributes as a full grid, not as banded rows. */
 .woocommerce table.shop_attributes th {
     width: 30%;
-    border-inline-end: var(--rivoframe-wc-border);
+    border-inline-end: var(--brightfold-wc-border);
     font-weight: 400;
 }
 
@@ -665,14 +665,14 @@ p.demo_store a {
 .woocommerce table.shop_table img {
     width: 3.5rem;
     height: auto;
-    border-radius: var(--rivoframe-wc-radius);
+    border-radius: var(--brightfold-wc-radius);
 }
 
 .woocommerce .cart-collaterals .cart_totals,
 .woocommerce-checkout #order_review {
     padding: var(--wp--preset--spacing--40);
-    border: var(--rivoframe-wc-border);
-    border-radius: var(--rivoframe-wc-radius);
+    border: var(--brightfold-wc-border);
+    border-radius: var(--brightfold-wc-radius);
     background-color: var(--wp--preset--color--background-alt);
 }
 
@@ -720,9 +720,9 @@ p.demo_store a {
    outranks the constrained-layout rule that supplies the 1200px cap, so
    `none` would release the title to the full viewport instead of realigning
    it. */
-.rivoframe-page-header .wp-block-post-title,
-.rivoframe-page-header .wp-block-query-title,
-.rivoframe-page-header .wp-block-heading {
+.brightfold-page-header .wp-block-post-title,
+.brightfold-page-header .wp-block-query-title,
+.brightfold-page-header .wp-block-heading {
     max-width: var(--wp--style--global--wide-size);
 }
 
@@ -801,8 +801,8 @@ p.demo_store a {
     margin: 0;
     padding: 0;
     background-color: var(--wp--preset--color--background);
-    border: var(--rivoframe-wc-border);
-    border-radius: var(--rivoframe-wc-radius);
+    border: var(--brightfold-wc-border);
+    border-radius: var(--brightfold-wc-radius);
     overflow: hidden;
 }
 
@@ -817,7 +817,7 @@ p.demo_store a {
 }
 
 .woocommerce-account .woocommerce-MyAccount-navigation li + li {
-    border-top: var(--rivoframe-wc-border);
+    border-top: var(--brightfold-wc-border);
 }
 
 /* `display: flex` on the anchor (not the li) is what makes the whole row
@@ -942,7 +942,7 @@ p.demo_store a {
     margin-bottom: 0;
     padding: 24px 30px 30px;
     border: 1px dashed var(--wp--preset--color--line);
-    border-radius: var(--rivoframe-wc-radius);
+    border-radius: var(--brightfold-wc-radius);
 }
 
 .woocommerce-account .woocommerce-Address address {
@@ -1027,7 +1027,7 @@ body .wp-block-woocommerce-breadcrumbs.is-style-eyebrow,
     text-decoration: underline;
 }
 
-.rivoframe-breadcrumb-sep {
+.brightfold-breadcrumb-sep {
     margin: 0 2px;
     color: var(--wp--preset--color--foreground-light);
 }
@@ -1046,8 +1046,8 @@ body .wp-block-woocommerce-breadcrumbs.is-style-eyebrow,
 
 .woocommerce .woocommerce-ordering select {
     padding: 0.4rem 0.6rem;
-    border: var(--rivoframe-wc-border);
-    border-radius: var(--rivoframe-wc-radius);
+    border: var(--brightfold-wc-border);
+    border-radius: var(--brightfold-wc-radius);
     background-color: var(--wp--preset--color--background);
     color: var(--wp--preset--color--foreground);
     font-size: var(--wp--preset--font-size--small);
@@ -1083,8 +1083,8 @@ body .wp-block-woocommerce-breadcrumbs.is-style-eyebrow,
     min-width: 2.25rem;
     height: 2.25rem;
     padding: 0 0.5rem;
-    border: var(--rivoframe-wc-border);
-    border-radius: var(--rivoframe-wc-radius);
+    border: var(--brightfold-wc-border);
+    border-radius: var(--brightfold-wc-radius);
     color: var(--wp--preset--color--foreground);
     text-decoration: none;
     font-size: var(--wp--preset--font-size--small);
@@ -1111,7 +1111,7 @@ body .wp-block-woocommerce-breadcrumbs.is-style-eyebrow,
 .woocommerce ul.products {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
-    gap: var(--rivoframe-wc-gap);
+    gap: var(--brightfold-wc-gap);
     list-style: none;
     margin: 0 0 var(--wp--preset--spacing--50);
     padding: 0;
@@ -1124,8 +1124,8 @@ body .wp-block-woocommerce-breadcrumbs.is-style-eyebrow,
     gap: var(--wp--preset--spacing--20);
     margin: 0;
     padding: var(--wp--preset--spacing--40);
-    border: var(--rivoframe-wc-border);
-    border-radius: var(--rivoframe-wc-radius);
+    border: var(--brightfold-wc-border);
+    border-radius: var(--brightfold-wc-radius);
     position: relative;
     text-align: start;
 }
@@ -1135,7 +1135,7 @@ body .wp-block-woocommerce-breadcrumbs.is-style-eyebrow,
     width: 100%;
     height: auto;
     margin-bottom: var(--wp--preset--spacing--20);
-    border-radius: var(--rivoframe-wc-radius);
+    border-radius: var(--brightfold-wc-radius);
 }
 
 .woocommerce ul.products li.product .woocommerce-loop-product__title {
@@ -1230,7 +1230,7 @@ body .wp-block-woocommerce-breadcrumbs.is-style-eyebrow,
     list-style: none;
     margin: 0 0 var(--wp--preset--spacing--50);
     padding: 0 0 var(--wp--preset--spacing--20);
-    border-bottom: var(--rivoframe-wc-border);
+    border-bottom: var(--brightfold-wc-border);
 }
 
 .woocommerce div.product .woocommerce-tabs ul.tabs li {
@@ -1269,7 +1269,7 @@ body .wp-block-woocommerce-breadcrumbs.is-style-eyebrow,
 html body .wp-block-woocommerce-product-details.is-style-minimal
     ul.tabs.wc-tabs.wc-tabs {
     padding-bottom: 0;
-    border-bottom: var(--rivoframe-wc-border);
+    border-bottom: var(--brightfold-wc-border);
 }
 
 /* The underline moves from the <a> to the <li> so it lands on the rail rather
@@ -1376,8 +1376,8 @@ html body .wp-block-woocommerce-product-details.is-style-minimal
     display: flex;
     gap: var(--wp--preset--spacing--30);
     padding: var(--wp--preset--spacing--40);
-    border: var(--rivoframe-wc-border);
-    border-radius: var(--rivoframe-wc-radius);
+    border: var(--brightfold-wc-border);
+    border-radius: var(--brightfold-wc-radius);
 }
 
 .woocommerce #reviews #comments ol.commentlist li img.avatar {
@@ -1403,8 +1403,8 @@ html body .wp-block-woocommerce-product-details.is-style-minimal
     display: inline-flex;
     align-items: stretch;
     height: 48px;
-    border: var(--rivoframe-wc-border);
-    border-radius: var(--rivoframe-wc-radius);
+    border: var(--brightfold-wc-border);
+    border-radius: var(--brightfold-wc-radius);
     overflow: hidden;
     background-color: var(--wp--preset--color--background-alt);
 }
@@ -1481,8 +1481,8 @@ html body .wp-block-woocommerce-product-details.is-style-minimal
     padding: 0 16px;
     color: var(--wp--preset--color--foreground);
     background-color: var(--wp--preset--color--background-alt);
-    border: var(--rivoframe-wc-border);
-    border-radius: var(--rivoframe-wc-radius);
+    border: var(--brightfold-wc-border);
+    border-radius: var(--brightfold-wc-radius);
     font-size: var(--wp--preset--font-size--medium);
 }
 
@@ -1525,7 +1525,7 @@ html body .wp-block-woocommerce-product-details.is-style-minimal
     font-size: var(--wp--preset--font-size--small);
     color: var(--wp--preset--color--foreground-light);
     padding-top: var(--wp--preset--spacing--30);
-    border-top: var(--rivoframe-wc-border);
+    border-top: var(--brightfold-wc-border);
 }
 
 /* -------------------------------------------------------------------------
@@ -1554,7 +1554,7 @@ html body .wp-block-woocommerce-product-details.is-style-minimal
 .woocommerce ul.product_list_widget li img {
     width: 3rem;
     height: auto;
-    border-radius: var(--rivoframe-wc-radius);
+    border-radius: var(--brightfold-wc-radius);
     flex-shrink: 0;
 }
 
@@ -1636,11 +1636,11 @@ html body .wp-block-woocommerce-product-details.is-style-minimal
     display: block;
     width: 100%;
     height: auto;
-    border-radius: var(--rivoframe-wc-radius);
+    border-radius: var(--brightfold-wc-radius);
 }
 
 .woocommerce-product-gallery__image--placeholder img {
-    border: var(--rivoframe-wc-border);
+    border: var(--brightfold-wc-border);
 }
 
 /* flexslider viewport. `.flex-viewport` is added by the slider script; until
@@ -1649,8 +1649,8 @@ html body .wp-block-woocommerce-product-details.is-style-minimal
    the script clears it, and forcing it visible causes a flash of
    unpositioned slides. */
 .woocommerce-product-gallery .flex-viewport {
-    margin-bottom: var(--rivoframe-wc-gap);
-    border-radius: var(--rivoframe-wc-radius);
+    margin-bottom: var(--brightfold-wc-gap);
+    border-radius: var(--brightfold-wc-radius);
     overflow: hidden;
 }
 
@@ -1686,7 +1686,7 @@ html body .wp-block-woocommerce-product-details.is-style-minimal
     height: auto;
     margin: 0;
     border: 1px solid transparent;
-    border-radius: var(--rivoframe-wc-radius);
+    border-radius: var(--brightfold-wc-radius);
     opacity: 0.55;
     cursor: pointer;
     transition: opacity 0.15s ease, border-color 0.15s ease;
@@ -1713,7 +1713,7 @@ html body .wp-block-woocommerce-product-details.is-style-minimal
     height: 2.5rem;
     padding: 0;
     background-color: var(--wp--preset--color--background);
-    border: var(--rivoframe-wc-border);
+    border: var(--brightfold-wc-border);
     border-radius: 50%;
     box-shadow: var(--wp--custom--shadow--small);
     color: var(--wp--preset--color--foreground);
@@ -1814,13 +1814,13 @@ html body .wp-block-woocommerce-product-details.is-style-minimal
     display: flex;
     align-items: center;
     box-sizing: border-box;
-    height: var(--rivoframe-wc-field-height);
+    height: var(--brightfold-wc-field-height);
     margin: 0;
     padding: 0 2.25rem 0 0.75rem;
     color: var(--wp--preset--color--foreground);
     background-color: var(--wp--preset--color--background);
-    border: var(--rivoframe-wc-border);
-    border-radius: var(--rivoframe-wc-radius);
+    border: var(--brightfold-wc-border);
+    border-radius: var(--brightfold-wc-radius);
     font-family: inherit;
     font-size: var(--wp--preset--font-size--medium);
     line-height: 1.5;
@@ -1900,7 +1900,7 @@ html body .wp-block-woocommerce-product-details.is-style-minimal
     background-color: var(--wp--preset--color--background);
     color: var(--wp--preset--color--foreground);
     border: 1px solid var(--wp--preset--color--primary);
-    border-radius: var(--rivoframe-wc-radius);
+    border-radius: var(--brightfold-wc-radius);
     box-shadow: var(--wp--custom--shadow--medium);
     font-size: var(--wp--preset--font-size--medium);
 }
@@ -1925,8 +1925,8 @@ html body .wp-block-woocommerce-product-details.is-style-minimal
     padding: 0.4rem 0.6rem;
     color: var(--wp--preset--color--foreground);
     background-color: var(--wp--preset--color--background);
-    border: var(--rivoframe-wc-border);
-    border-radius: var(--rivoframe-wc-radius);
+    border: var(--brightfold-wc-border);
+    border-radius: var(--brightfold-wc-radius);
     font-family: inherit;
     font-size: var(--wp--preset--font-size--small);
 }
@@ -1996,7 +1996,7 @@ html body .wp-block-woocommerce-product-details.is-style-minimal
  * Woo's selector is `.wc-block-components-form .wc-block-components-text-input
  * input[type="email"]` and friends, at 0-3-1. The class is doubled below to
  * clear it outright rather than tie and depend on stylesheet order —
- * `rivoframe-woocommerce` declares no dependency on the Woo block sheets. */
+ * `brightfold-woocommerce` declares no dependency on the Woo block sheets. */
 .wc-block-components-form .wc-block-components-text-input.wc-block-components-text-input input,
 .wc-block-components-form .wc-block-components-textarea.wc-block-components-textarea,
 .wc-block-components-form .wc-blocks-components-select__select.wc-blocks-components-select__select,
@@ -2109,8 +2109,8 @@ html body .wp-block-woocommerce-product-details.is-style-minimal
     .woocommerce table.shop_table_responsive tr {
         display: block;
         margin-bottom: var(--wp--preset--spacing--40);
-        border: var(--rivoframe-wc-border);
-        border-radius: var(--rivoframe-wc-radius);
+        border: var(--brightfold-wc-border);
+        border-radius: var(--brightfold-wc-radius);
     }
 
     .woocommerce table.shop_table_responsive tr td {
@@ -2118,7 +2118,7 @@ html body .wp-block-woocommerce-product-details.is-style-minimal
         justify-content: space-between;
         gap: var(--wp--preset--spacing--30);
         text-align: end;
-        border-bottom: var(--rivoframe-wc-border);
+        border-bottom: var(--brightfold-wc-border);
     }
 
     .woocommerce table.shop_table_responsive tr td:last-child {
@@ -2221,7 +2221,7 @@ html body .wp-block-woocommerce-product-details.is-style-minimal
     height: 28px;
     margin: 3px 0 0 3px; /* the image inner container already pads 12px; 12 + 3 = 15 */
     padding: 5px 10px;
-    border-radius: var(--rivoframe-wc-radius);
+    border-radius: var(--brightfold-wc-radius);
     background-color: var(--wp--custom--badge--background);
     color: var(--wp--custom--badge--text);
     font-size: var(--wp--preset--font-size--x-small);
@@ -2259,7 +2259,7 @@ html body .wp-block-woocommerce-product-details.is-style-minimal
     box-sizing: border-box;
     height: 40px;
     border: 2px solid transparent;
-    border-radius: var(--rivoframe-wc-radius);
+    border-radius: var(--brightfold-wc-radius);
     color: var(--wp--preset--color--foreground-light);
     text-decoration: none;
     transition: var(--wp--custom--transition);
@@ -2434,7 +2434,7 @@ html body .wp-block-woocommerce-product-details.is-style-minimal
 .wc-block-grid.wc-block-grid .wc-block-grid__product-image {
     display: block;
     margin: 0 0 10px;
-    border-radius: var(--rivoframe-wc-radius);
+    border-radius: var(--brightfold-wc-radius);
     overflow: hidden;
 }
 
@@ -2476,7 +2476,7 @@ html body .wp-block-woocommerce-product-details.is-style-minimal
     text-decoration: none;
 }
 
-/* The category eyebrow, added by `rivoframe_product_grid_item_categories()`
+/* The category eyebrow, added by `brightfold_product_grid_item_categories()`
    in functions.php — this markup is not a block, so the `is-style-eyebrow`
    variation cannot reach it and its type spec is repeated here. */
 .wc-block-grid.wc-block-grid .wc-block-grid__product-categories {
@@ -2624,7 +2624,7 @@ html body .wp-block-woocommerce-product-details.is-style-minimal
 }
 
 .wc-block-product-filters .wc-block-product-filters__overlay-content > .wp-block-heading:first-child {
-    border-bottom: var(--rivoframe-wc-border);
+    border-bottom: var(--brightfold-wc-border);
     color: var(--wp--preset--color--foreground-light);
     font-size: var(--wp--preset--font-size--xx-small);
     font-weight: 600;
@@ -2654,7 +2654,7 @@ html body .wp-block-woocommerce-product-details.is-style-minimal
 
 .wc-block-product-filters [data-block-name^="woocommerce/product-filter-"]:not([hidden]):not(.wc-block-product-filter--hidden)
     ~ [data-block-name^="woocommerce/product-filter-"]:not([hidden]):not(.wc-block-product-filter--hidden) {
-    border-top: var(--rivoframe-wc-border);
+    border-top: var(--brightfold-wc-border);
     padding-top: var(--wp--preset--spacing--40);
 }
 
@@ -2698,7 +2698,7 @@ html body .wp-block-woocommerce-product-details.is-style-minimal
 }
 
 .wc-block-product-filters input[type="checkbox"].wc-block-product-filter-checkbox-list__input {
-    border-radius: var(--rivoframe-wc-radius);
+    border-radius: var(--brightfold-wc-radius);
     transition: var(--wp--custom--transition);
 }
 
@@ -2762,8 +2762,8 @@ html body .wp-block-woocommerce-product-details.is-style-minimal
    four-figure amount once the currency suffix is appended. */
 .wc-block-product-filters .wc-block-product-filter-price-slider .text input[type="text"] {
     background: var(--wp--preset--color--background);
-    border: var(--rivoframe-wc-border);
-    border-radius: var(--rivoframe-wc-radius);
+    border: var(--brightfold-wc-border);
+    border-radius: var(--brightfold-wc-radius);
     color: var(--wp--preset--color--foreground);
     font-size: var(--wp--preset--font-size--small);
     max-width: 96px;
@@ -2790,8 +2790,8 @@ html body .wp-block-woocommerce-product-details.is-style-minimal
 .wc-block-product-filters .wc-block-product-filter-removable-chips__item {
     align-items: center;
     background: var(--wp--preset--color--surface);
-    border: var(--rivoframe-wc-border);
-    border-radius: var(--rivoframe-wc-radius);
+    border: var(--brightfold-wc-border);
+    border-radius: var(--brightfold-wc-radius);
     color: var(--wp--preset--color--foreground-light);
     display: inline-flex;
     font-size: var(--wp--preset--font-size--x-small);
@@ -2834,8 +2834,8 @@ html body .wp-block-woocommerce-product-details.is-style-minimal
 
 @media (max-width: 600.98px) {
     .wc-block-product-filters .wc-block-product-filters__open-overlay {
-        border: var(--rivoframe-wc-border);
-        border-radius: var(--rivoframe-wc-radius);
+        border: var(--brightfold-wc-border);
+        border-radius: var(--brightfold-wc-radius);
         color: var(--wp--preset--color--foreground);
         font-size: var(--wp--preset--font-size--small);
         font-weight: 600;
@@ -2844,12 +2844,12 @@ html body .wp-block-woocommerce-product-details.is-style-minimal
     }
 
     .wc-block-product-filters .wc-block-product-filters__overlay-dialog {
-        border-top-left-radius: var(--rivoframe-wc-radius);
-        border-top-right-radius: var(--rivoframe-wc-radius);
+        border-top-left-radius: var(--brightfold-wc-radius);
+        border-top-right-radius: var(--brightfold-wc-radius);
     }
 
     .wc-block-product-filters .wc-block-product-filters__overlay-header {
-        border-bottom: var(--rivoframe-wc-border);
+        border-bottom: var(--brightfold-wc-border);
         padding-bottom: var(--wp--preset--spacing--30);
     }
 
@@ -2880,7 +2880,7 @@ html body .wp-block-woocommerce-product-details.is-style-minimal
 }
 
 .woocommerce div.product form.cart .woocommerce-grouped-product-list tr {
-    border-bottom: var(--rivoframe-wc-border);
+    border-bottom: var(--brightfold-wc-border);
 }
 
 .woocommerce div.product form.cart .woocommerce-grouped-product-list tr:last-child {

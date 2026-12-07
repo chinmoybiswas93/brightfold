@@ -1,12 +1,12 @@
 <?php
 /**
  * Title: Store Features
- * Slug: rivoframe/store-features
- * Categories: rivoframe, rivoframe-cards
+ * Slug: brightfold/store-features
+ * Categories: brightfold, brightfold-cards
  * Keywords: store, shop, shipping, returns, payment, support, features
  * Description: A band of four store promises, each with an icon, title and one line of detail.
  *
- * @package RivoFrame
+ * @package Brightfold
  */
 
 if ( ! defined( 'ABSPATH' ) ) {
@@ -21,11 +21,11 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 <!-- wp:group {"style":{"spacing":{"blockGap":"2px"}},"layout":{"type":"flex","orientation":"vertical"}} -->
 <div class="wp-block-group"><!-- wp:paragraph {"style":{"typography":{"fontWeight":"600"}},"textColor":"foreground"} -->
-<p class="has-foreground-color has-text-color" style="font-weight:600"><?php echo esc_html_x( 'Free shipping', 'Store feature title', 'rivoframe' ); ?></p>
+<p class="has-foreground-color has-text-color" style="font-weight:600"><?php echo esc_html_x( 'Free shipping', 'Store feature title', 'brightfold' ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"textColor":"foreground-light","fontSize":"small"} -->
-<p class="has-foreground-light-color has-text-color has-small-font-size"><?php echo esc_html_x( 'On every order over $50', 'Store feature description', 'rivoframe' ); ?></p>
+<p class="has-foreground-light-color has-text-color has-small-font-size"><?php echo esc_html_x( 'On every order over $50', 'Store feature description', 'brightfold' ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group -->
@@ -35,11 +35,11 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 <!-- wp:group {"style":{"spacing":{"blockGap":"2px"}},"layout":{"type":"flex","orientation":"vertical"}} -->
 <div class="wp-block-group"><!-- wp:paragraph {"style":{"typography":{"fontWeight":"600"}},"textColor":"foreground"} -->
-<p class="has-foreground-color has-text-color" style="font-weight:600"><?php echo esc_html_x( 'Easy returns', 'Store feature title', 'rivoframe' ); ?></p>
+<p class="has-foreground-color has-text-color" style="font-weight:600"><?php echo esc_html_x( 'Easy returns', 'Store feature title', 'brightfold' ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"textColor":"foreground-light","fontSize":"small"} -->
-<p class="has-foreground-light-color has-text-color has-small-font-size"><?php echo esc_html_x( '30 days to change your mind', 'Store feature description', 'rivoframe' ); ?></p>
+<p class="has-foreground-light-color has-text-color has-small-font-size"><?php echo esc_html_x( '30 days to change your mind', 'Store feature description', 'brightfold' ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group -->
@@ -49,11 +49,11 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 <!-- wp:group {"style":{"spacing":{"blockGap":"2px"}},"layout":{"type":"flex","orientation":"vertical"}} -->
 <div class="wp-block-group"><!-- wp:paragraph {"style":{"typography":{"fontWeight":"600"}},"textColor":"foreground"} -->
-<p class="has-foreground-color has-text-color" style="font-weight:600"><?php echo esc_html_x( 'Secure payment', 'Store feature title', 'rivoframe' ); ?></p>
+<p class="has-foreground-color has-text-color" style="font-weight:600"><?php echo esc_html_x( 'Secure payment', 'Store feature title', 'brightfold' ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"textColor":"foreground-light","fontSize":"small"} -->
-<p class="has-foreground-light-color has-text-color has-small-font-size"><?php echo esc_html_x( 'Encrypted, trusted checkout', 'Store feature description', 'rivoframe' ); ?></p>
+<p class="has-foreground-light-color has-text-color has-small-font-size"><?php echo esc_html_x( 'Encrypted, trusted checkout', 'Store feature description', 'brightfold' ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group -->
@@ -63,11 +63,11 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 <!-- wp:group {"style":{"spacing":{"blockGap":"2px"}},"layout":{"type":"flex","orientation":"vertical"}} -->
 <div class="wp-block-group"><!-- wp:paragraph {"style":{"typography":{"fontWeight":"600"}},"textColor":"foreground"} -->
-<p class="has-foreground-color has-text-color" style="font-weight:600"><?php echo esc_html_x( 'Friendly support', 'Store feature title', 'rivoframe' ); ?></p>
+<p class="has-foreground-color has-text-color" style="font-weight:600"><?php echo esc_html_x( 'Friendly support', 'Store feature title', 'brightfold' ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"textColor":"foreground-light","fontSize":"small"} -->
-<p class="has-foreground-light-color has-text-color has-small-font-size"><?php echo esc_html_x( 'Real people, seven days a week', 'Store feature description', 'rivoframe' ); ?></p>
+<p class="has-foreground-light-color has-text-color has-small-font-size"><?php echo esc_html_x( 'Real people, seven days a week', 'Store feature description', 'brightfold' ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></div>
