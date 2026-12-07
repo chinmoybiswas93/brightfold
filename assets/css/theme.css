@@ -501,3 +501,24 @@ p {
 .wp-block-comment-template ol {
     padding-inline-start: clamp(0.5rem, 3vw, 2rem);
 }
+
+/* Author card: the text column takes the remaining width and the avatar
+   never squashes. */
+.rivoframe-author-card > .is-vertical {
+    flex: 1 1 0;
+    min-width: 0;
+}
+
+.rivoframe-author-card .wp-block-avatar {
+    flex-shrink: 0;
+}
+
+.rivoframe-author-card .wp-block-avatar img {
+    display: block;
+}
+
+@media (max-width: 599px) {
+    .rivoframe-author-card {
+        align-items: flex-start;
+    }
+}

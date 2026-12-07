@@ -32,6 +32,8 @@ Tracked list — check here before reporting something as newly discovered, and 
 
 ## Closed
 
+- ~~Single-post author card looked empty~~ — core `post-author` gave a small avatar, a plain name and a blank bio line in an oversized card. Replaced by `hidden-post-author`: 64px round avatar, "Written by" eyebrow, linked name, bio only when set.
+
 - ~~Text faded inside every bordered block~~ — the palette slug `border` produced `.has-border-color{color:#e1e8ed!important}`, the same class core adds to any block with a border colour. Renamed the slug to `line` everywhere (display name still "Border"). See the Design language note in `architecture.md`.
 - ~~Patterns and built-in designs looked unfinished~~ (thin corners, flat boxes, emoji icons, loose headings, empty logo placeholder in Centered header, open overlay in Minimal header preview, bare footer). Redesigned every pattern on new tokens and block styles, added `stats-band`, `latest-posts`, `features-alternating`, a landing-page `front-page.html`, and card-based archive/search/blog loops.
 - ~~Deeply nested comments overflowed the page~~ — the comment text column was a wrapping vertical flex group that sized to its content; it is now `nowrap` with `justifyContent: stretch`, and thread indents shrink on small screens.
